@@ -51,6 +51,7 @@ No fee unless we win. English · Español · Tiếng Việt.
 - Texas Personal Injury Statute of Limitations
 - Insurance Adjuster Tactics
 - How to Read a Texas Peace Officer's Crash Report (Form CR-3)
+- Hit and Run in Texas
 
 ## How to read a Texas crash report (CR-3).
 Source: https://nalawtx.com/guides/how-to-read-texas-crash-report
@@ -288,6 +289,95 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Texas Personal Injury Statute of Limitations
 - Insurance Adjuster Tactics
+
+## Hit and run in Texas: what to do, and what covers you.
+Source: https://nalawtx.com/guides/texas-hit-and-run
+
+Quick answer: If a driver hits you and leaves, call 911 and report it to police right away. Do not chase the other car. Write down everything you can about it, take photos, and get witness names. Texas law requires a driver in a crash to stop, give their name and insurance information, and help anyone who is hurt ( Texas Transportation Code §§550.021-550.023 ). Leaving is a crime. If the driver is never found, your own policy may still pay through uninsured motorist coverage and personal injury protection. The Texas Department of Insurance warns that uninsured motorist coverage will not pay for a hit and run that was not reported to police.
+
+### What to do in the first hour
+Get to a safe place and check for injuries. Call 911 if anyone is hurt.
+Call the police. The Texas Department of Insurance says in its guide on what to do after a wreck : "If someone was injured or the other driver drove away, call the police."
+Do not chase the driver. It puts you at risk, and it takes you away from the scene, the witnesses, and the evidence.
+Write down what you saw right now. The plate number, even part of it. The make, model, and color. Damage on the other car. Which way it went. What the driver looked like. Memory fades fast, so put it in your phone before you do anything else.
+Take photos. Your car, the damage, any paint the other car left behind, broken parts on the road, skid marks, and the area around you.
+Talk to witnesses. Get names and phone numbers. Ask if anyone caught the car on a dashcam or phone.
+Look for cameras. Stores, gas stations, apartment gates, and doorbell cameras may have recorded the car. Ask soon. Many systems record over old video.
+See a doctor. Do this even if you feel all right. Our first 24 hours guide explains why.
+Tell your own insurer. TDI's advice is to tell your company "as soon as possible," because most companies have deadlines for filing claims.
+
+### The driver's legal duty to stop
+Texas Transportation Code Chapter 550 spells out what a driver must do after a crash. The duty applies to any driver whose vehicle is involved. The statute does not ask who caused the crash.
+When someone is hurt or killed. Under §550.021, the driver must stop right away at the scene or as close to it as possible. A driver who did not stop must go back at once. The driver must find out whether anyone needs help and must stay until the duties below are done. This applies when a crash "results or is reasonably likely to result in injury to or death of a person."
+When only vehicles are damaged. Under §550.022, the driver must still stop and stay.
+What the driver must do before leaving. Under §550.023, the driver must give their name and address, the vehicle's registration number, and the name of their liability insurer. The driver must show a driver's license if asked. And the driver must give reasonable help to anyone who is hurt, which includes taking them or arranging for them to be taken to a doctor or hospital when it is clear they need treatment or they ask for it.
+Parked cars and property. A driver who hits an unattended car must find the owner or leave a note with a name and address and a short account of what happened ( §550.024 ). A driver who damages a fence, sign, or other fixture must take reasonable steps to notify the owner ( §550.025 ).
+
+### The penalties for leaving
+Under §550.021, the penalty depends on how badly someone was hurt:
+If someone died: a second-degree felony.
+If someone suffered serious bodily injury: a third-degree felony.
+For other injuries: up to five years in prison or up to one year in county jail, a fine of up to $5,000, or both.
+Under §550.022, leaving a crash that damaged only vehicles is a Class C misdemeanor if the damage to all vehicles is less than $200. It is a Class B misdemeanor if the damage is $200 or more.
+The criminal case belongs to the state. It is separate from your claim for your injuries and your car.
+
+### Reporting to police
+Under Texas Transportation Code §550.026, a driver in a crash that injures or kills someone, or that leaves a vehicle unable to be driven safely, must report it to police right away "by the quickest means of communication." That duty applies to you too.
+An officer who investigates a crash must file a written report if someone was hurt or killed, or if one person's property damage appears to be $1,000 or more ( §550.062 ).
+The report is worth getting. It records the time, the place, your description of the other car, and the witnesses. Your insurer will ask for it. You can buy a copy through the Texas Department of Transportation for $6, or $8 for a certified copy. See TxDOT's crash reports page and our guide to reading a Texas crash report.
+
+### If the driver is never found: what covers you
+You cannot make a claim against a driver nobody can identify. So the question becomes what your own policy covers.
+
+#### Uninsured motorist coverage
+The Texas Department of Insurance says in its auto insurance guide that uninsured/underinsured motorist coverage "also pays if you're in a hit-and-run accident." Insurers must include this coverage in a Texas auto policy unless a person named on the policy rejected it in writing ( Texas Insurance Code §1952.101 ).
+Two conditions matter in a hit and run.
+You have to report it to police. TDI is direct about this: "Your uninsured motorist coverage won't pay for a hit-and-run accident if you didn't report it to police." We did not find an official source that sets a number of hours or days. Your own policy may. Report it the same day.
+There has to be physical contact. Under Texas Insurance Code §1952.104, when the driver is unknown, "actual physical contact must have occurred" between that driver's vehicle and you or your property.
+The Texas Supreme Court applied that rule strictly in Nationwide Insurance Co. v. Elchehimi, 249 S.W.3d 430 (Tex. 2008). An axle and wheel came off an unidentified truck, crossed the median, and hit a car. The court held there was no physical contact with the truck itself, so the coverage did not apply.
+This is why photos of paint transfer and damage matter. They are proof of contact.
+
+#### Damage to your car
+TDI explains in its article on hit-and-run crashes that collision coverage and uninsured motorist property damage coverage both pay for car repairs after a hit and run.
+The uninsured motorist property damage deductible is $250 ( Texas Insurance Code §1952.105 ). Collision deductibles are often higher. If you have both, §1952.107 lets you choose which one to use.
+
+#### Personal injury protection (PIP)
+PIP pays reasonable medical expenses and replaces lost income after a crash ( Texas Insurance Code §1952.151 ). It pays no matter who was at fault ( §1952.155 ). So it does not matter that the other driver was never found.
+Like uninsured motorist coverage, PIP comes with a Texas auto policy unless it was rejected in writing ( §1952.152 ). The law requires insurers to provide only $2,500 per person, though many people carry more ( §1952.153 ). The insurer must pay within 30 days after it receives satisfactory proof of the claim ( §1952.156 ).
+
+#### Medical payments coverage and health insurance
+Some policies have medical payments coverage in place of PIP or in addition to it. TDI says it "pays your and your passengers' medical bills" and "also pays if you're hurt while riding in someone else's car or while walking or biking." Your health insurance can also pay for treatment.
+
+#### Crime Victims' Compensation
+Leaving the scene of a crash that injures or kills someone is a crime, so the Texas Crime Victims' Compensation Program may help. The Attorney General's eligibility page lists hit and run among the crimes the program covers.
+The program pays last, after insurance and other sources (Texas Code of Criminal Procedure art. 56B.462). The crime must be reported to law enforcement within a reasonable time. The application is due within three years of the crime (art. 56B.052). It does not cover a hit and run that damaged only property.
+
+### If the driver is found
+Then you have a claim against that driver and their liability insurance, like any other crash.
+Texas requires drivers to carry at least $30,000 per person and $60,000 per crash for injuries, and $25,000 for property damage ( Texas Transportation Code §601.072 ). If the driver has no insurance, you are back to your uninsured motorist coverage. If the driver has too little, your underinsured coverage can apply.
+
+### Dealing with your own insurer
+A hit-and-run claim is a claim against your own company. You will need to show that the crash happened the way you say, that the other driver was at fault, and what your losses are.
+Keep the police report number, your photos, witness contacts, repair estimates, and medical records together. Our guide to insurance adjuster tactics applies to your own insurer as well.
+
+### Deadlines
+If the driver is identified, a lawsuit against them must be filed within two years ( Texas Civil Practice & Remedies Code §16.003 ). See our deadlines guide for exceptions.
+Your own policy sets its own time limits for giving notice and sending proof. Read it, and do not wait.
+For more, see our article for Houston hit-and-run victims, our car accident page, and our pedestrian accident page.
+
+### Frequently asked questions
+Get safe, call 911 if anyone is hurt, and report the crash to police right away. Do not chase the other driver. Write down the plate number, the make, model and color, and which way the car went. Take photos, get witness names and phone numbers, see a doctor, and tell your own insurer as soon as possible.
+Yes. Under Texas Transportation Code §550.021, a driver involved in a crash that injures or kills someone must stop, give information, and help anyone who is hurt. Leaving is a second-degree felony if someone died and a third-degree felony if someone suffered serious bodily injury. Under §550.022, leaving a crash with only vehicle damage is a misdemeanor.
+It may. The Texas Department of Insurance says uninsured motorist coverage also pays for hit-and-run crashes. Under Texas Insurance Code §1952.104, there must have been actual physical contact between the unknown vehicle and you or your property. Personal injury protection pays medical expenses and lost income no matter who was at fault.
+The Texas Department of Insurance says uninsured motorist coverage will not pay for a hit-and-run accident that was not reported to police. We did not find an official source that sets a specific number of hours, but your policy may. Report it the same day.
+Uninsured motorist coverage for an unknown driver requires actual physical contact under Texas Insurance Code §1952.104. In Nationwide Insurance Co. v. Elchehimi (Tex. 2008), the Texas Supreme Court held that a wheel and axle that came off an unidentified truck and hit a car was not contact with the truck. Other coverage, such as personal injury protection, collision, and health insurance, does not depend on contact.
+This guide is general information about Texas law, not legal advice for your specific case. Every case has different facts. For a free case-specific review, call (713) 842-9442 or start an online case review.
+
+#### Free case review.
+No fee unless we win. English · Español · Tiếng Việt.
+- What to Do in the First 24 Hours After a Houston Car Accident
+- How to Read a Texas Peace Officer's Crash Report (Form CR-3)
+- Texas Personal Injury Statute of Limitations
 
 ## Texas non-subscriber workers' comp, explained.
 Source: https://nalawtx.com/guides/texas-non-subscriber-workers-comp
