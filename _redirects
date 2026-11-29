@@ -1,0 +1,16 @@
+# Old-site URLs that Google still requests (Search Console "Not found" report, Nov 2026).
+# Existing files always win over these rules.
+/blogs                 /blog/                                   301
+/blogs/*               /blog/                                   301
+/lawyer/*              /attorneys/:splat                        301
+/about-us              /about                                   301
+/contact-us            /contact                                 301
+/practice/personal-injury     /practice/                        301
+/practice/personal-injury/*   /practice/                        301
+/blog/what-to-do-after-car-accident-texas        /guides/first-24-hours-after-accident   301
+/blog/what-to-do-after-car-accident-texas.html   /guides/first-24-hours-after-accident   301
+/blog/accidents-happen-but-be-prepared           /guides/first-24-hours-after-accident   301
+/blog/the-truth-about-recorded-statements-after-a-crash-in-houston-draft-2026-03-05T14-00-46-750Z   /blog/recorded-statement-insurance-adjuster-what-to-say   301
+/blog/why-you-still-need-a-lawyer-for-minor-workplace-injuries-in-houston-draft-2026-03-06T14-00-41-421Z   /blog/injured-at-work-in-texas-how-non-subscriber-claims-work   301
+/blog/why-you-still-need-a-lawyer-for-minor-workplace-injuries-in-texas-draft-2026-03-07T14-00-39-756Z     /blog/injured-at-work-in-texas-how-non-subscriber-claims-work   301
+/blog/understanding-medical-liens-in-texas-personal-injury-cases-what-houston-residents-need-to-know-draft-2026-03-03T14-00-26-198Z   /blog/   301
