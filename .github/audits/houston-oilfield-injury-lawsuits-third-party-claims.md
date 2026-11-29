@@ -41,11 +41,9 @@ Search queries used:
 
 ## Fact check (new laws and rulings)
 
-Status: HOLD
+Status: PASS
 
-The post's body contains no explicit time-sensitive statutory or case-law claims requiring fact-checking beyond long-standing rules. However, its assertion that nonsubscriber employers face a heavily tilted playing field — unable to point fingers at other parties — is materially incomplete in light of the April 2025 Texas Supreme Court ruling in In re East Texas Medical Center Athens, which confirmed that nonsubscribers retain the right to designate responsible third parties under Chapter 33, partially offsetting the § 406.033 defense restrictions the post describes. The linked sidebar referencing that 2025 ruling is real and accurately characterized as significant.
+Corrected automatically after a first check found errors, then re-checked. The post's one time-sensitive legal claim — the April 2025 Texas Supreme Court ruling in In re East Texas Medical Center Athens — is fully confirmed: the case exists, the court is correct, the date (April 25, 2025) is accurate, and the holding as described (nonsubscribers may use Chapter 33 to designate responsible third parties while still losing the § 406.033 defenses) matches multiple primary and secondary sources.
 
-- REVIEW: fact check CONTRADICTED: A nonsubscriber employer cannot use contributory negligence, assumption of the risk, or the fellow servant rule, and 'the deck is stacked in your favor' — the legal burden on the injured worker is substantially lower in a nonsubscriber lawsuit. (The April 25, 2025 Texas Supreme Court ruling in In re East Texas Medical Center Athens, 712 S.W.3d 88 (Tex. 2025), held that nonsubscribing employers CAN designate responsible third parties under Chapter 33's proportionate-responsibility statute, allowing them to shift fault to third parties and reduce their liability — a significant defensive mechanism the post's framing omits and that materially qualifies the claim that the burden is 'substantially lower.')
-  - Source: https://www.mwl-law.com/texas-supreme-court-clarifies-rules-for-suing-non-subscriber-employer/
-- Confirmed: Implied by a linked sidebar title: 'The 2025 Texas Supreme Court Ruling That Shifted the Ground Under Workplace Injury Lawsuits' — such a ruling exists.
-  - Source: https://www.fisherphillips.com/en/insights/insights/texas-supreme-court-lets-employers-shift-fault-to-third-parties-in-worker-injury-suits
+- Confirmed: In April 2025, the Texas Supreme Court ruled in In re East Texas Medical Center Athens that nonsubscriber employers can designate responsible third parties under Chapter 33 of the Texas Civil Practice & Remedies Code, allowing them to apportion fault to other parties and potentially reduce what the employer must pay.
+  - Source: https://law.justia.com/cases/texas/supreme-court/2025/23-1039.html
