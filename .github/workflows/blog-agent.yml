@@ -66,14 +66,15 @@ jobs:
         run: python .github/scripts/enrich_post.py "blog/${{ steps.ceo.outputs.slug }}.html"
 
       # Checks every claim about a new law or court ruling against live sources.
-      # HOLD means a claim is wrong or the post's main claim could not be confirmed.
+      # A post with a wrong claim gets one automatic correction and a second full check.
+      # HOLD means it still has a wrong claim, or its main claim could not be confirmed.
       - name: Fact-check new laws and rulings
         if: steps.ceo.outputs.slug != ''
         id: factcheck
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python .github/scripts/factcheck.py "blog/${{ steps.ceo.outputs.slug }}.html"
+        run: python .github/scripts/factcheck.py "blog/${{ steps.ceo.outputs.slug }}.html" --repair
 
       # Spanish and Vietnamese versions of the new post. Skipped when the fact check holds the post.
       - name: Translate the new post

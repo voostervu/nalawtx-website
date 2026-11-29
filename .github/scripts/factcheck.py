@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Fact-check a blog post's claims about new laws and court rulings.
 
-Usage: python .github/scripts/factcheck.py blog/<slug>.html [--no-audit]
+Usage: python .github/scripts/factcheck.py blog/<slug>.html [--no-audit] [--repair]
+
+With --repair, a HOLD post gets one correction pass: the passages the check
+found wrong are rewritten to match the sources it found, then the post is
+checked again from scratch. It only publishes if that second check clears it.
 
 Uses web search to check every time-sensitive legal claim in the post, then
 sets a status:
@@ -71,6 +75,52 @@ def ask_model(headline, body):
     return parse_json(final)
 
 
+def repair(path, claims):
+    """Rewrite the passages behind failed claims so they match the evidence. Returns edits applied."""
+    from anthropic import Anthropic
+
+    page = path.read_text(encoding="utf-8")
+    problems = "\n".join(
+        f"- {c['verdict']}{' (central)' if c['central'] else ''}: {c['claim']}\n  What the sources show: {c['evidence']} {c['source']}"
+        for c in claims if c["verdict"] != "CONFIRMED"
+    )
+    system = (
+        "You correct factual errors in a Texas personal injury law firm's blog post before it is published "
+        "under an attorney's name. A fact checker found the problems listed. Fix every place in the page that "
+        "states or relies on a wrong or unconfirmed claim: the title, meta description, headings, body, quick "
+        "answer, FAQ and the JSON-LD copies of them.\n\n"
+        "Rules:\n"
+        "- Use only facts given in 'What the sources show'. Never add a law, case, date, number or holding that is not there.\n"
+        "- If a claim is wrong and the sources give the correct fact, state the correct fact.\n"
+        "- If a claim cannot be confirmed, or a law the post describes does not exist, remove it and rewrite the "
+        "surrounding text around long-standing Texas law the post already relies on. A bill that did not pass may "
+        "only be described as a proposal that did not become law, or dropped.\n"
+        "- Remove arguments that depended on the wrong claim. Do not promise outcomes.\n"
+        "- Keep the post's voice, structure, links and HTML tags. Change as little as the fix needs.\n\n"
+        "Return ONLY a JSON object: {\"edits\": [{\"find\": \"exact text copied from the page\", "
+        "\"replace\": \"corrected text\"}]}. Each find must be copied character for character from the page "
+        "(including any HTML tags inside it) and be long enough to be unique. Every occurrence is replaced."
+    )
+    response = Anthropic().messages.create(
+        model=MODEL,
+        max_tokens=16000,
+        system=system,
+        messages=[{"role": "user", "content": f"## Problems found\n{problems}\n\n## Page HTML\n{page}"}],
+    )
+    text = "".join(b.text for b in response.content if getattr(b, "type", "") == "text")
+    applied = 0
+    for edit in parse_json(text).get("edits") or []:
+        find, replace = str(edit.get("find", "")), str(edit.get("replace", ""))
+        if len(find) >= 12 and find in page and find != replace:
+            page = page.replace(find, replace)
+            applied += 1
+        else:
+            print(f"[factcheck] repair: could not place an edit starting {find[:70]!r}")
+    if applied:
+        path.write_text(page, encoding="utf-8")
+    return applied
+
+
 def decide(result):
     """Turn the list of checked claims into PASS, WARN or HOLD."""
     claims = []
@@ -135,6 +185,24 @@ def main():
         result = ask_model(headline, body)
         status, claims = decide(result)
         summary = " ".join(str(result.get("summary", "")).split())
+        if status == "HOLD" and "--repair" in sys.argv:
+            print(f"[factcheck] first check: HOLD. {summary}")
+            for c in claims:
+                if c["verdict"] != "CONFIRMED":
+                    print(f"[factcheck]   first check {c['verdict']}: {c['claim']} | {c['evidence']} {c['source']}")
+            try:
+                applied = repair(path, claims)
+            except Exception as exc:
+                print(f"[factcheck] repair could not run: {exc}", file=sys.stderr)
+                applied = 0
+            print(f"[factcheck] repair: {applied} passage(s) corrected")
+            if applied:
+                headline, body = post_text(path)
+                result = ask_model(headline, body)
+                status, claims = decide(result)
+                summary = "Corrected automatically after a first check found errors, then re-checked. " + \
+                    " ".join(str(result.get("summary", "")).split())
+                set_output("repaired", "true")
     except Exception as exc:  # the check itself failed: publish, but say so
         print(f"[factcheck] could not run: {exc}", file=sys.stderr)
         status, claims = "WARN", []
