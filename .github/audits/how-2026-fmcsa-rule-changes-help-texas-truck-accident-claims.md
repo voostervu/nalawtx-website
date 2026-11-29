@@ -42,17 +42,15 @@ Search queries used:
 
 Status: PASS
 
-Corrected automatically after a first check found errors, then re-checked. All time-sensitive legal claims in the post check out against current sources. The FMCSA electronic medical certification rollout (2025–2026), the SMS approval-without-launch-date status as of late 2026, and the Broker and Freight Forwarder Financial Responsibility Rule effective January 16, 2026 are each confirmed; the post's characterization of that broker rule as targeting financial security and identity (not SMS vetting) is also accurate.
+All five time-sensitive legal claims in the post are confirmed by reliable sources. The electronic medical certification rule (effective June 23, 2025), the Broker and Freight Forwarder Financial Responsibility Rule (effective January 16, 2026), and the SMS overhaul status (approved but not yet live as of late 2026) are all accurately described; the post's caution that no federal rule currently mandates broker vetting of SMS scores is also consistent with available sources.
 
-- Confirmed: Starting in 2025 and fully implemented through 2026, FMCSA moved to a fully electronic medical certification system tied directly to the CDL database
+- Confirmed: Starting in 2025 and fully in place by late 2026, FMCSA replaced paper-based driver medical records with a centralized electronic system tied to the CDL database
   - Source: https://gomotive.com/blog/fmcsas-digital-shift-for-modernized-medical-certification/
-- Confirmed: Before 2025, truck drivers carried a physical medical examiner's certificate and self-certified separately with their state DMV, with the two systems not connected
-  - Source: https://www.seubert.com/blog/fmcsas-medical-certification-integration-now-in-effect/
-- Confirmed: FMCSA approved SMS methodology improvements but they had not yet gone live as of late 2026
+- Confirmed: FMCSA has approved SMS methodology improvements, but they had not yet gone live as of late 2026, and no launch date had been published
   - Source: https://lucideld.com/news/fmcsa-csa-changes-2026
-- Confirmed: SMS grades carriers across seven safety categories
-  - Source: https://trucksafe.com/post/fmcsa-signals-new-round-of-sms-proposals-where-the-csa-overhaul-stands-today
 - Confirmed: A 2026 FMCSA rule — the Broker and Freight Forwarder Financial Responsibility Rule — tightened broker financial security and identity requirements, effective January 16, 2026
   - Source: https://www.fmcsa.dot.gov/registration/broker-and-freight-forwarder-financial-responsibility-rule-overview-and-compliance
-- Confirmed: The 2026 broker rule does not explicitly require brokers to verify a carrier's SMS safety scores before placing loads, and no federal regulation imposes that specific vetting obligation
-  - Source: https://cdllife.com/2026/fmcsa-rule-to-crack-down-on-freight-brokers-who-dont-pay-truckers-now-in-effect/
+- Confirmed: No 2026 federal regulation explicitly requires brokers to verify a carrier's SMS safety scores before placing loads; that duty has been the subject of pending Congressional proposals that have not yet become law
+  - Source: https://www.fmcsa.dot.gov/registration/broker-and-freight-forwarder-financial-responsibility-rule-overview-and-compliance
+- Confirmed: The SMS grades carriers across seven safety categories
+  - Source: https://lucideld.com/news/fmcsa-csa-changes-2026
