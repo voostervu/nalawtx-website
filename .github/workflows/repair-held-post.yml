@@ -1,0 +1,62 @@
+name: Correct a Held Post
+
+# For a post the fact check held: corrects the wrong passages on its draft branch,
+# checks it again, and adds the Spanish and Vietnamese versions if it now clears.
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Post file name without .html"
+        required: true
+        type: string
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout the draft branch
+        uses: actions/checkout@v4
+        with:
+          ref: blog-agent/${{ inputs.slug }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Use the current scripts from main
+        run: |
+          git fetch -q origin main
+          git checkout origin/main -- .github/scripts .github/prompts
+          pip install -q -r .github/scripts/requirements.txt
+
+      - name: Correct and re-check
+        id: factcheck
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SLUG: ${{ inputs.slug }}
+        run: python .github/scripts/factcheck.py "blog/$SLUG.html" --repair
+
+      - name: Translate if it cleared
+        if: steps.factcheck.outputs.status != 'HOLD'
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SLUG: ${{ inputs.slug }}
+        run: python .github/scripts/translate_page.py "$SLUG" --section blog
+
+      - name: Commit
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: |
+          git config user.name "blog-agent[bot]"
+          git config user.email "blog-agent@nalawtx.com"
+          git reset -q .github/scripts .github/prompts
+          git add "blog/$SLUG.html" ".github/audits/$SLUG.md"
+          [ -d es ] && git add es/ vi/ sitemap.xml
+          git diff --cached --quiet || git commit -q -m "Correct fact-check findings: $SLUG (fact check now ${{ steps.factcheck.outputs.status }})"
+          git push -q origin HEAD
+          echo "::notice::Fact check after correction: ${{ steps.factcheck.outputs.status }}"
