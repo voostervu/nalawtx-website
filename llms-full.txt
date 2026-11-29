@@ -180,6 +180,7 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Texas Personal Injury Statute of Limitations
 - Texas Modified Comparative Fault
+- Hit by an Uninsured or Underinsured Driver in Texas
 
 ## Texas comparative fault and the 51% bar.
 Source: https://nalawtx.com/guides/texas-comparative-fault
@@ -391,6 +392,81 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Insurance Adjuster Tactics
 - Texas Modified Comparative Fault
+
+## Hit by a driver with no insurance? Check your own policy.
+Source: https://nalawtx.com/guides/texas-uninsured-underinsured-motorist-coverage
+
+Quick answer: If the driver who hit you has no insurance, or not enough, your own auto policy may pay. The coverage is called uninsured/underinsured motorist coverage, or UM/UIM. Under Texas Insurance Code §1952.101, an insurer cannot issue a Texas auto liability policy without it unless a person named on the policy turned it down in writing. So you may have it even if you do not remember buying it. A UM/UIM claim is made against your own insurance company, and you still have to show that the other driver was at fault and what your losses are.
+
+### How common is this in Texas?
+The Texas Department of Motor Vehicles estimates that 11.87 percent of Texas drivers were uninsured as of September 2025. That figure is on the state's TexasSure insurance verification page.
+Many more drivers carry only the legal minimum. Under Texas Transportation Code §601.072, that minimum is $30,000 for injury to one person, $60,000 for injuries to two or more people in one crash, and $25,000 for property damage. A hospital stay can cost more than $30,000. When it does, the at-fault driver is insured but still cannot cover your losses.
+
+### What UM/UIM coverage is
+The Texas Department of Insurance describes it this way in its auto insurance guide : the coverage "pays if you're hit by someone who didn't have insurance or didn't have enough to pay your medical and car repair bills. It also pays if you're in a hit-and-run accident."
+TDI's page on uninsured motorist coverage lists what it can pay for: your and your passengers' medical bills, pain and suffering, car repairs, a rental car, and the lost value of your car after repairs.
+There are two parts. One covers injuries. The other covers damage to your car and other property. The property damage part has a $250 deductible under Texas Insurance Code §1952.105. The injury part does not.
+
+### The written-rejection rule
+This is the part most people do not know. Texas law does not leave UM/UIM as an add-on you have to ask for. Section 1952.101 says an insurer may not issue an auto liability policy unless it provides this coverage "in the policy or supplemental to the policy."
+The only way out is a written rejection. The statute says the coverage does not apply "if any insured named in the insurance policy rejects the coverage in writing."
+Two things follow from that:
+You may have coverage you did not know about. Look at your declarations page. That is the summary page at the front of your policy. UM/UIM will be listed with its limits if you have it.
+A rejection sticks. Under the same section, if you rejected the coverage once, the insurer does not have to add it back when the policy renews. That stays true until you ask for it in writing. If you signed a rejection years ago to save a few dollars, it is probably still in effect.
+If your insurer says you rejected the coverage and you do not remember doing that, ask for a copy of the signed rejection.
+
+### How much coverage you can have
+Under §1952.105, the insurer must offer UM/UIM limits in the amount you want, up to the liability limits on your own policy. It cannot offer less than the state minimum. So a driver with $100,000 in liability coverage can carry up to $100,000 in UM/UIM coverage for injuries.
+
+### Uninsured and underinsured are not the same claim
+Uninsured means the at-fault driver had no liability insurance that applies. It also covers a hit-and-run driver who is never identified, with one condition covered below.
+Underinsured means the driver had insurance, but not enough. The Texas Supreme Court explained the idea in Stracener v. United Services Automobile Association, 777 S.W.2d 378 (Tex. 1989): a driver is underinsured when the money available from their liability insurance is not enough to pay for the injured person's actual damages.
+Under Texas Insurance Code §1952.106, underinsured coverage pays what you are legally entitled to recover from the other driver. It stops at your policy limit. It is reduced by what you recovered, or could recover, from the other driver's insurer.
+Here is an example with made-up numbers. Say your losses add up to $100,000. The other driver has the $30,000 minimum, and that insurer pays it. You carry $50,000 in underinsured coverage. You are still $70,000 short, so your own coverage can pay up to its $50,000 limit.
+
+### How a claim against your own insurer works
+You are making a claim on a policy you paid for. But on this kind of claim, your insurer stands in the place of the driver who hit you. It pays only what that driver would legally owe you. That means it can question who was at fault and how badly you were hurt, the same way the other driver's insurer would.
+In practice, a claim usually goes like this:
+1. Tell your insurer early. TDI's advice: "Tell your company about the accident as soon as possible. Most companies have deadlines for filing claims." Your policy has its own notice rules. Read them.
+2. Show the other driver was at fault. The crash report, photos, and witness names matter here just as they would in a claim against the other driver.
+3. Show the other driver was uninsured or underinsured. For an underinsured claim, you need the other driver's policy limits. If there is a dispute about whether a vehicle was uninsured, §1952.109 puts the burden of proof on the insurer.
+4. Document your losses. Medical records and bills, proof of lost pay, and repair estimates.
+5. Ask before you settle with the other driver. Many auto policies say the insurer does not owe UM/UIM benefits if you settle with the at-fault driver without its written consent. In Hernandez v. Gulf Group Lloyds, 875 S.W.2d 691 (Tex. 1994), the Texas Supreme Court held that an insurer can use that kind of clause to avoid paying only when the settlement actually harmed the insurer. The safe course is to get consent in writing first.
+
+### What happens when you and your insurer disagree
+Most people expect their own insurer to pay once they send in the bills. Texas law gives the insurer more room than that.
+In Brainard v. Trinity Universal Insurance Co., 216 S.W.3d 809 (Tex. 2006), the Texas Supreme Court held that a UIM insurer "is under no contractual duty to pay benefits until the insured obtains a judgment establishing the liability and underinsured status of the other motorist."
+That does not mean every claim goes to court. Many are settled by agreement. It also does not mean you must first sue the driver who hit you. The same opinion says you can settle with that driver and then take up the coverage question with your insurer.
+If you cannot agree, a court can decide who was at fault and what your damages are. In Allstate Insurance Co. v. Irwin (Tex. 2021), the court approved using a declaratory judgment lawsuit for that purpose. It also said attorney's fees may be awarded in that kind of case. A fee award is up to the court.
+
+### The hit-and-run overlap
+UM coverage can apply when the driver leaves and is never found. Texas law adds a condition. Under Texas Insurance Code §1952.104, when the at-fault driver is unknown, there must have been "actual physical contact" between that driver's vehicle and you or your property.
+The Texas Supreme Court read that rule strictly in Nationwide Insurance Co. v. Elchehimi, 249 S.W.3d 430 (Tex. 2008). An axle and wheel came off an unidentified truck and hit a car. The court held that was not contact with the truck itself, so the coverage did not apply.
+Reporting matters too. TDI's guide says: "Your uninsured motorist coverage won't pay for a hit-and-run accident if you didn't report it to police."
+
+### Personal injury protection can pay first
+Personal injury protection, or PIP, is a separate coverage on your own policy. It follows the same rule as UM/UIM. Under Texas Insurance Code §1952.152, it comes with the policy unless a named insured rejects it in writing.
+PIP pays reasonable medical expenses and replaces lost income for you, people in your household, and passengers in your car ( §1952.151 ). It pays no matter who caused the crash ( §1952.155 ). The law requires insurers to provide only $2,500 per person, though you can buy more ( §1952.153 ). The insurer must pay within 30 days after it receives satisfactory proof of the claim ( §1952.156 ).
+PIP is small, but it is fast, and it does not depend on proving fault.
+
+### Deadlines
+A lawsuit against the driver who hit you must be filed within two years under Texas Civil Practice & Remedies Code §16.003. Our guide to Texas injury deadlines covers the exceptions.
+A claim against your own insurer is a contract claim. The Texas Supreme Court applied a four-year limitations period to it in Franco v. Allstate Insurance Co., 505 S.W.2d 789 (Tex. 1974). Do not plan around four years. Your policy has its own notice and proof requirements, and an underinsured claim depends on the claim against the other driver, which has the two-year deadline.
+For a closer look at how this plays out for Houston drivers, see our article on Texas uninsured motorist coverage and our car accident page.
+
+### Frequently asked questions
+You may. Under Texas Insurance Code §1952.101, an insurer cannot issue a Texas auto liability policy without uninsured/underinsured motorist coverage unless a person named on the policy rejected it in writing. Check your declarations page, or ask your insurer for a copy of any signed rejection.
+Yes, if you have underinsured motorist coverage. Under Texas Insurance Code §1952.106, it pays what you are legally entitled to recover from the other driver, up to your policy limit, reduced by what you recovered or could recover from the other driver's insurer.
+No. In Brainard v. Trinity Universal Insurance Co. (Tex. 2006), the Texas Supreme Court said you are not required to get a judgment against the other driver. You can settle with that driver and then resolve the coverage question with your own insurer. If you and your insurer cannot agree, a court can decide fault and damages.
+Often yes, but check your policy first. Many policies require your insurer's written consent before you settle with the at-fault driver. In Hernandez v. Gulf Group Lloyds (Tex. 1994), the Texas Supreme Court held that an insurer can rely on that clause only when the settlement actually harmed it. The safe course is to get consent in writing before you sign.
+It can. Under Texas Insurance Code §1952.104, when the driver is unknown there must have been actual physical contact between that driver's vehicle and you or your property. The Texas Department of Insurance also says the coverage will not pay for a hit and run that was not reported to police.
+This guide is general information about Texas law, not legal advice for your specific case. Every case has different facts. For a free case-specific review, call (713) 842-9442 or start an online case review.
+
+#### Free case review.
+No fee unless we win. English · Español · Tiếng Việt.
+- What to Do in the First 24 Hours After a Houston Car Accident
+- Insurance Adjuster Tactics
+- Texas Personal Injury Statute of Limitations
 
 ## How Uber and Lyft insurance really works after a crash.
 Source: https://nalawtx.com/guides/uber-lyft-insurance-explained
