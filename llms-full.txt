@@ -544,6 +544,9 @@ Quick answer: If another driver caused your Houston car accident, Texas law allo
 - Rental car during repairs
 - Exemplary damages in drunk-driving cases
 
+### Watch: What's my car accident case worth?
+Vu Nguyen walks through the damages Texas law allows, what makes a case strong or weak, the 2-year deadline, and how long a claim usually takes.
+
 #### One firm. One promise. No fee unless we win.
 - ✓ 24/7 real-person intake
 - ✓ English · Spanish · Vietnamese
@@ -1352,6 +1355,75 @@ Negligence per se means that when a defendant violates a safety regulation desig
 Yes. Carriers are federally required to audit driver logs, monitor hours compliance, and refuse to dispatch an over-hours driver. When a company pressures drivers to push past legal limits, it can bear liability alongside the driver. Federal law also requires carriers to carry minimum liability insurance of $750,000 for most freight and $1,000,000 or more for hazardous materials.
 Under Texas Civil Practice & Remedies Code § 16.003, you generally have two years from the date of your injury to file a personal injury lawsuit. However, critical evidence like ELD data disappears after six months, and dashcam footage can be overwritten within weeks. Waiting until the legal deadline can mean losing your strongest evidence long before you file.
 
+## Hit by an Amazon, FedEx, or UPS Truck in Texas? Who Actually Pays
+Source: https://nalawtx.com/blog/hit-by-amazon-fedex-ups-delivery-truck-in-texas-who-pays
+
+The logo on the side of the van is not always the company that pays your claim. Who is responsible depends on which delivery network the driver works in, and each one is set up differently.
+By Vu Nguyen, Founder & Managing Partner · Published November 26, 2026
+If a delivery van hits you in Texas, the company whose logo is on the van may or may not be legally responsible. Amazon, FedEx Ground, and Amazon Flex use contractor networks; UPS and FedEx Express mostly use their own employees; and U.S. Postal Service crashes follow federal rules. Identifying the right company, and every insurance policy that applies, is the first and most important step in your claim.
+- Most Amazon-branded vans are driven by employees of separate Delivery Service Partner companies.
+- Amazon Flex coverage applies only while the driver is actively on a delivery block.
+- FedEx Ground uses independent contractor companies; FedEx Express and UPS mostly use employees.
+- A USPS crash requires a federal administrative claim within two years before you can sue.
+Delivery vans are everywhere in Texas neighborhoods now. They stop suddenly, double-park, back out of driveways, and run tight routes against the clock. When one of them hits you, most people assume the claim is simple: Amazon (or FedEx, or UPS) is a huge company, so Amazon pays.
+It is rarely that simple. These companies have built their delivery networks in very different ways, and those choices decide who you can hold responsible and how much insurance is actually available. Here is how each one works, in plain language.
+
+### Why the logo on the van doesn't settle the question
+Texas law generally makes an employer responsible for the negligence of its employees while they are doing their jobs. That rule is called respondeat superior, or vicarious liability. But it usually does not apply to independent contractors, because the hiring company does not control how the contractor does the work.
+That distinction is the whole game in delivery truck cases. If the driver is the big company's employee, the big company is typically responsible. If the driver works for a separate contractor company, the big company will argue it is not responsible at all, and you may be left with a small company and a much smaller insurance policy unless your lawyer can show more.
+The first question in every delivery truck case is not "how bad was the crash?" It's "who did this driver really work for, and who controlled the work?"
+
+### Amazon: three different setups
+
+#### 1. Amazon Delivery Service Partners (the blue Amazon vans)
+Most of the Amazon-branded vans you see are operated by Delivery Service Partners (DSPs). These are separate small businesses that contract with Amazon and employ the drivers directly. The driver's paycheck comes from the DSP, not from Amazon.
+After a crash, Amazon typically takes the position that the DSP, not Amazon, is responsible for its drivers. But that is not the end of the analysis. Courts look at who had the right to control the work. Evidence that Amazon set the routes, the number of stops, the delivery pace, the training, the monitoring, and the discipline can support a claim that reaches Amazon itself. Amazon's own policies, such as unrealistic delivery quotas that push drivers to rush, can also support a direct negligence claim.
+Your attorney should also get the DSP's full insurance policy, not just a summary page, to see whether Amazon is listed as an additional insured, and review any contract terms that shift responsibility between the two companies.
+
+#### 2. Amazon Flex (personal cars, often no logo at all)
+Amazon Flex drivers are independent contractors who deliver in their own cars. According to Amazon, it provides commercial auto insurance, including liability coverage, to Flex delivery partners in Texas, but only while they are actively delivering during a scheduled delivery block.
+That timing detail matters. If the Flex driver was between blocks, running a personal errand, or already finished for the day, Amazon's coverage may not apply, and the driver's personal auto policy (which may exclude delivery work) becomes the main source. Screenshots of the delivery app, the time of the crash, and the driver's own statements at the scene can make or break this issue.
+
+#### 3. Amazon's own tractor-trailers
+Larger Amazon trailers moving freight between warehouses on highways like I-10 and I-45 may be run by Amazon's own trucking operations or by outside freight carriers. These are commercial motor vehicles subject to federal trucking rules, and they typically carry much larger insurance policies. The same questions apply: who owned the truck, who employed the driver, and who controlled the trip.
+
+### FedEx: Express vs. Ground makes a big difference
+FedEx runs two very different delivery systems.
+- FedEx Express drivers are generally FedEx employees. If an Express driver causes a crash while on the job, FedEx is typically responsible under respondeat superior.
+- FedEx Ground (including Home Delivery) uses independent service providers : separate companies that own or lease the trucks and employ their own drivers. FedEx Ground often argues that the contractor, not FedEx, is responsible for those drivers.
+In a FedEx Ground case, your attorney will want the contractor agreement, the contractor's insurance policies, and evidence of how much FedEx controlled the routes, schedules, equipment, and driver standards. Many FedEx Ground trucks are over 10,000 pounds, which can also bring federal motor carrier safety rules and higher insurance requirements into play.
+
+### UPS: usually the simplest of the three
+UPS package car drivers (the brown trucks) are generally UPS employees. That usually makes the liability question more straightforward: if the driver was negligent while making deliveries, UPS is typically responsible. UPS has its own claims operation and insurance program, and like every large company, it will investigate quickly and look for ways to shift blame to you.
+
+### USPS: federal rules and a special deadline
+If a U.S. Postal Service vehicle hits you, the rules change completely. Claims against USPS fall under the Federal Tort Claims Act. Before you can file a lawsuit, you must submit a written administrative claim to USPS, usually on Standard Form 95, that states a specific dollar amount, within two years of the crash. You generally cannot sue until USPS denies the claim or six months pass without a decision. Federal cases are tried to a judge, not a jury.
+Some mail in Texas is also delivered by private contractors under USPS contracts, and those cases may follow the normal Texas rules instead. Identifying who actually owned and operated the vehicle comes first.
+A USPS claim with the wrong dollar amount, or filed after two years, can be fatal to your case. This is one of the few situations where the paperwork itself can decide the outcome.
+
+### How much insurance is really available?
+Texas only requires drivers to carry $30,000 per person and $60,000 per crash in bodily injury liability coverage ( Texas Transportation Code § 601.072 ). For a serious injury, that does not go far.
+Delivery companies and their contractors usually carry more than the state minimum, and interstate for-hire carriers operating vehicles over 10,000 pounds must meet federal minimum insurance levels. But many delivery vans fall under that weight line, and small contractor companies may carry only what their contract requires. That is why finding every policy matters: the contractor's policy, any policy that names the larger company as an insured, umbrella or excess policies, and your own uninsured/underinsured motorist coverage.
+
+### What to do after a delivery truck hits you
+Photograph the vehicle from every side. Capture the company name, any DSP or contractor name on the door, the license plate, and any USDOT number. Contractor names are often small and easy to miss.
+Get the driver's information and ask who they work for. Write down exactly what they say. "I drive for Amazon" can mean a DSP employee, a Flex contractor, or a freight carrier.
+Call 911 and get a police report. The report will usually identify the vehicle owner and insurer, which is often the fastest way to identify the right company.
+Get medical care right away and keep every record and bill. Gaps in treatment are one of the first things a corporate insurer will use against you.
+Don't give a recorded statement to the delivery company or its insurer before you talk to a lawyer. You are not required to, and their adjusters are trained to look for anything that shifts fault to you.
+Act quickly on evidence. Delivery vehicles often have telematics, GPS, and cameras, and companies track every stop. That data can show speed, braking, and whether the driver was rushing. It may not be kept forever, so your attorney should send a preservation letter early.
+
+### Fault still matters
+Texas uses a modified comparative fault rule ( Texas Civil Practice & Remedies Code § 33.001 ). If you are found partly at fault, your recovery is reduced by your percentage. If you are found more than 50% at fault, you recover nothing. Delivery companies know this, and they will argue you were speeding, distracted, or should have seen the van stopped in the road.
+Our attorneys handle truck accident and car accident cases across Texas, including crashes involving delivery vans and commercial fleets. If a delivery vehicle hit you, a free case review will tell you who is likely responsible and what coverage may be available.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+Often you can bring a claim that reaches Amazon, but it depends on who was driving. Most Amazon-branded vans are operated by Delivery Service Partners (DSPs), separate companies that employ the drivers. Amazon usually argues it is not responsible for the DSP's drivers. Your attorney can still pursue Amazon where evidence shows Amazon controlled the driver's routes, pace, training, or discipline, or where Amazon's own policies contributed to the crash. The DSP's insurance and any policy that lists Amazon as an additional insured should also be examined.
+Amazon says it provides commercial auto insurance, including liability coverage, to Flex delivery partners in Texas, but only while they are actively delivering during a scheduled delivery block. If the driver was between blocks or had finished deliveries, that coverage may not apply and the driver's personal policy becomes the main source. That is why the exact time of the crash matters.
+It depends on which FedEx company was involved. FedEx Express drivers are generally FedEx employees, so FedEx is typically responsible for their on-the-job negligence. FedEx Ground packages are delivered by independent service providers, separate companies that employ their own drivers. FedEx Ground often argues those contractors, not FedEx, are responsible, so the contracts, the contractor's insurance, and FedEx's level of control all become important.
+For most delivery truck crashes, Texas gives you two years from the date of the crash to file a lawsuit under Texas Civil Practice & Remedies Code § 16.003. If a U.S. Postal Service vehicle hit you, the claim falls under the Federal Tort Claims Act, and you must first file a written administrative claim (usually Standard Form 95) with USPS within two years. Missing either deadline can end your claim.
+
 ## Houston Bicycle Accident Claims: What Texas Law Actually Does for Cyclists
 Source: https://nalawtx.com/blog/houston-bicycle-accident-claims-what-texas-law-actually
 
@@ -1719,6 +1791,111 @@ Texas generally imposes a two-year statute of limitations on personal injury and
 Under Texas Civil Practice & Remedies Code Chapter 74, once a health care liability lawsuit is filed, you must serve a qualified expert report on every defendant within 120 days. The report must identify the applicable standard of care, explain how the facility breached it, and connect that breach to the resident's injuries. Missing the deadline by even one day can result in dismissal of the case and an award of attorney's fees to the defendant.
 For a living resident, recoverable damages can include past and future medical expenses, pain and suffering, mental anguish, disfigurement, and physical impairment. If a resident dies, families may bring both a survival claim on behalf of the estate and a wrongful death claim covering grief, loss of companionship, and loss of financial support. In cases involving gross negligence, malice, or fraud, Texas law also permits exemplary damages, though Texas Civil Practice & Remedies Code § 41.008 caps those amounts in most civil cases.
 Reporting to the Texas Health and Human Services Commission or Adult Protective Services can trigger inspections, citations, and investigations, but those regulatory actions are separate from a civil lawsuit. HHSC can fine a facility or require corrective action, but it cannot compensate your family. If you want financial compensation for what happened to your loved one, you must file a separate civil case, though regulatory findings can serve as powerful evidence in that case.
+
+## Injured on a Texas Oilfield: How Third-Party Lawsuits and Nonsubscriber Claims Let Houston Oil Workers Recover More Than Workers' Comp Pays
+Source: https://nalawtx.com/blog/houston-oilfield-injury-lawsuits-third-party-claims
+
+Workers' comp rarely tells the whole story on a Texas oilfield. This post explains who else can be sued. and why that often matters far more than your comp claim.
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
+Texas is the largest crude oil producer in the country. The Permian Basin, the Eagle Ford Shale, and the refineries and tank farms lining the Houston Ship Channel together put tens of thousands of workers on some of the most dangerous job sites in the country, every single day. When something goes wrong out there. a blowout, a crane failure, a chemical release, an equipment rollover. the injuries are rarely minor.
+What happens next is where most workers get shortchanged. Many assume that filing a workers' comp claim is their only option. Some don't even get that, because their employer skipped workers' comp entirely. And almost none of them know about the third-party lawsuits that exist completely separate from comp. Lawsuits that can include pain and suffering, full lost wages, and other categories that workers' comp simply doesn't cover.
+This post lays out the full picture: how the Texas oilfield injury system actually works, who can be sued beyond your direct employer, and what a nonsubscriber claim means if your company opted out of workers' comp.
+
+### Why Texas Oilfield Injuries Are Legally Different From Other Workplace Accidents
+On a typical oilfield job site, whether it's a drilling pad in the Permian or a refinery complex near Pasadena, there are almost never just two parties present. There's the well operator. There's the company that owns the equipment. There's the drilling contractor. There's the wireline crew from a different company. There's the chemical supplier. There might be a transportation contractor hauling materials in and out.
+Each of those parties has its own legal identity. That matters enormously when you're injured. Your direct employer controls your workers' comp claim (if they have one). But the other companies on that site? They owe you a duty of care whether you work for them or not. If their negligence contributed to your injury, you have a potential lawsuit against them that is completely separate from anything your employer controls.
+That's the core idea behind a third-party claim : a civil lawsuit against someone other than your direct employer. In oilfield cases, these claims are more common than people realize, because the multi-party structure of energy work creates liability exposure across multiple companies at once.
+
+### What Workers' Comp Actually Covers. and What It Doesn't
+If your employer subscribes to Texas workers' compensation, meaning they have a policy through the Texas Department of Insurance Workers' Compensation Division, then workers' comp becomes the exclusive remedy against that employer. Under Texas law, you generally cannot sue a subscribing employer in civil court for a work injury, even if they were negligent.
+What workers' comp pays is real but limited:
+- A portion of your lost wages, typically around 70% of your average weekly wage, capped by state limits
+- Reasonable and necessary medical treatment
+- Impairment income benefits if you have a permanent impairment rating
+- Death benefits for surviving family members
+What it doesn't cover is significant. Workers' comp pays nothing for pain and suffering. It won't compensate you for the full value of your lost earning capacity. It doesn't account for how your injury changed your life, your relationships, or your ability to do the things you used to do. For serious oilfield injuries, spinal cord damage, crush injuries, severe burns, traumatic brain injury, that gap can be enormous.
+Workers' comp is designed to get you back to work. A civil lawsuit is designed to make you whole. Those are very different goals.
+Third-party claims exist in a completely different lane. Even if workers' comp is your only option against your employer, you can still pursue a full civil lawsuit against any other negligent party. That lawsuit can seek pain and suffering, full wage loss, and every other category of damages that comp excludes.
+
+### Who Can Be Sued in a Texas Oilfield Injury Case
+The list of potentially liable parties in an oilfield accident is longer than most injured workers expect. Each situation is different, but here are the categories that come up most often.
+
+#### The Well Operator or Lease Operator
+The company that operates the well, the entity holding the lease, typically controls the job site. Under Texas law, premises owners and operators owe a duty of care to workers on their property, including workers employed by subcontractors. If the operator created an unsafe condition, failed to warn about known hazards, or inadequately supervised work on the site, they can face civil liability even though you don't work directly for them.
+
+#### Oilfield Contractors and Subcontractors
+Drilling contractors, well service companies, cementing crews, wireline companies. all of these may be working alongside your crew without being your employer. If a drilling contractor's crew acted negligently and that negligence caused your injury, you have a potential claim against that contractor. Their comp coverage (or lack of it) doesn't protect them from your lawsuit. You are a third party to them.
+
+#### Equipment Manufacturers
+Oilfield work relies on complex, high-pressure equipment: drawworks, blowout preventers, pipe handling systems, forklifts, pumping units. When a piece of equipment fails because it was defectively designed or manufactured, the manufacturer can face a products liability claim. That's a civil lawsuit that doesn't require you to prove anyone was careless, only that the product was unreasonably dangerous. These claims exist entirely outside the workers' comp framework.
+
+#### Chemical and Product Suppliers
+Oilfield workers handle hydrogen sulfide, drilling fluids, chemical additives, and a range of other hazardous substances. If a chemical supplier provided a product without adequate warnings, or if the product was defective, that supplier can face liability for resulting injuries, including respiratory damage, chemical burns, and long-term occupational disease.
+
+#### Transportation and Trucking Companies
+Getting to and from remote job sites often involves employer-arranged transportation. Getting injured on the road while in a company vehicle or during work-related travel can create liability for the transport company, the driver, or both. Houston-area oilfield workers traveling on State Highway 6, US-59 south toward the Eagle Ford corridor, or routes into Galveston County industrial facilities are exposed to transportation-related risks that may involve multiple potentially liable parties.
+
+### Nonsubscriber Claims: When Your Employer Skipped Workers' Comp
+Texas is the only state in the country where workers' compensation is optional for most private employers. A company can legally opt out, becoming what Texas law calls a nonsubscriber. Some oilfield contractors and energy service companies do exactly that.
+If you work for a nonsubscriber and get hurt on the job, you lose the guaranteed (though limited) benefits of workers' comp. But you gain something the comp system takes away: the right to sue your own employer in civil court for negligence.
+And Texas law stacks the deck in your favor when you do. Under Texas Labor Code § 406.033, a nonsubscriber employer cannot use these three defenses in a workplace injury lawsuit:
+- Contributory negligence. the employer cannot argue that your own carelessness caused the accident
+- Assumption of the risk. the employer cannot argue that you knew the job was dangerous and accepted that risk
+- Fellow servant rule. the employer cannot blame a coworker's negligence to escape liability
+That's a dramatic shift. In a normal civil lawsuit, a defendant can point fingers at you, at your coworkers, and argue that you assumed the inherent risks of the job. A nonsubscriber can't do any of that. The legal burden on the injured worker is substantially lower.
+What you can recover in a nonsubscriber lawsuit is also broader than workers' comp. Full lost wages, not 70% with a cap. Pain and suffering. Mental anguish. Loss of earning capacity. Disfigurement. If the employer's conduct was egregious, potentially punitive damages under Texas law.
+If your employer opted out of workers' comp, losing those comp benefits may actually open the door to a more complete recovery. Not less of one.
+How do you find out if your employer is a nonsubscriber? Ask HR, or check with the Texas Department of Insurance. If your employer never gave you a DWC Form-5. the notice they're required to post and distribute if they're a nonsubscriber. that's worth flagging immediately. We've written separately about how nonsubscriber claims work in detail if you want to go deeper on that topic.
+
+### Common Causes of Oilfield Injuries. and Who's Usually Responsible
+Understanding who can be sued becomes more concrete when you match it to how accidents actually happen on oilfield sites. Here are the patterns that come up most often in Texas energy-sector cases.
+
+#### Blowouts and Well Control Failures
+A blowout occurs when formation pressure exceeds the pressure being applied to control it, often resulting in an uncontrolled release of oil, gas, or both. Workers near the wellhead can suffer catastrophic burns, blast injuries, and traumatic injuries from being thrown clear. Liability often falls on the operator for failure to maintain proper well control procedures, the blowout preventer manufacturer if the BOP failed, or the drilling contractor for crew training failures.
+
+#### Struck-By and Caught-In Accidents
+Pipe handling on a drilling rig involves heavy tubular goods moving across the rig floor. Workers are regularly injured by swinging pipe, dropped tools, and malfunctioning pipe handling equipment. These accidents frequently involve equipment defects. a claim against the manufacturer. alongside site safety failures that could involve the operator or drilling contractor.
+
+#### Falls from Height
+Derrick workers, crane operators, and workers climbing tanks or other elevated structures face serious fall risks. Fall protection equipment, harnesses, lanyards, anchor systems, can be defective, leading to products liability claims alongside standard negligence claims against whoever was responsible for the site's fall protection program.
+
+#### Toxic Exposure
+Hydrogen sulfide poisoning is a leading cause of sudden death in the Texas oilfield. Workers are also exposed to benzene, silica dust from fracking operations, and a range of other hazardous materials. Toxic exposure claims often involve chemical suppliers, well operators who failed to provide adequate monitoring equipment, and employers who didn't properly train workers on exposure risks.
+
+#### Transportation Accidents on Job Sites and Public Roads
+Moving equipment across a large pad site, or transporting workers between facilities, creates vehicle accident risks. When those accidents involve a third-party driver or a company vehicle with a defect, the injury moves entirely outside the workers' comp lane and into civil tort territory.
+
+### The Statute of Limitations: When You Have to File
+Texas law sets a two-year deadline for most personal injury lawsuits, including third-party oilfield claims. Under Texas Civil Practice & Remedies Code § 16.003, the clock generally starts running on the date of the injury. Miss that deadline and your civil claim is gone, regardless of how strong it is.
+Workers' comp claims have their own separate deadlines. You typically have one year from the date of injury to file a workers' comp claim with the Texas Department of Insurance. Missing that deadline affects your comp benefits but doesn't necessarily affect a third-party civil lawsuit. Don't treat those as interchangeable.
+There are limited situations where the two-year clock can be extended, for example when a worker doesn't discover that an injury was caused by toxic exposure until years later. But those exceptions are narrow and require legal analysis. The safe rule: talk to a personal injury attorney as soon as possible after any serious oilfield injury. Waiting "to see how things go" regularly costs injured workers their right to sue.
+
+### Evidence That Disappears Quickly on Oilfield Sites
+Oilfield accident scenes are industrial workplaces. Work resumes quickly. Equipment gets repaired or replaced. Witnesses scatter across different crews, different contractors, different states. The company's incident report gets written, often in a way that minimizes the company's own role.
+The evidence most critical to a third-party oilfield claim includes:
+- Maintenance and inspection records for the equipment involved
+- The company's written safety procedures and training logs
+- OSHA inspection records and any citations related to the site
+- Witness statements from coworkers, taken before they disperse
+- Photographs of the accident scene before it's altered
+- The defective product itself, if equipment failure was involved
+- Electronic data from monitoring systems or drilling control systems
+An attorney representing oilfield injury victims can send a spoliation letter, a formal legal notice that puts the responsible parties on notice to preserve this evidence. Without that letter, there's no legal obligation to keep anything. With it, destroying or "losing" that evidence can itself become evidence of fault at trial.
+This is one of the strongest reasons to get a Houston oilfield accident lawyer involved early. Not to rush to file. To lock down the evidence before it's gone.
+
+### What to Do If You Were Hurt on a Texas Oilfield
+The steps you take in the first days after an oilfield injury directly affect what you can recover later. Here's what matters most.
+Get medical attention immediately. Do not walk off the injury because you don't want to miss work or lose your position. Your health comes first, and a documented medical record is the foundation of any claim. If you're near the Houston area, Texas Medical Center has the trauma and specialized surgical resources to handle serious oilfield injuries.
+Report the accident to your supervisor, in writing if possible. You need a written record that the injury occurred at work, on that date, in that manner. Verbal reports disappear. Emails and written incident reports don't.
+Preserve what you can. Photographs of the scene, your injuries, the equipment involved. Names and contact information for every witness. Any written notices, safety warnings, or work orders you received. Keep copies of everything.
+Be careful about what you sign. After an oilfield injury, you may face pressure to sign forms, give recorded statements to the company's insurance carrier, or accept a quick settlement. The same tactics that insurance adjusters use in car accident cases, the recorded statement trap, are used aggressively in workplace injury cases too. A statement you give before you understand your legal rights can be used to minimize your claim.
+Talk to an attorney before making decisions about your comp claim or any settlement offer. A comp claim and a third-party civil lawsuit can run simultaneously. You don't have to choose one or the other. But the interaction between them involves legal nuances, including potential comp liens on your civil recovery, that require careful handling.
+
+### How Texas Fault Rules Apply to Oilfield Claims
+Texas uses a system called modified comparative fault. Basically, your recovery is reduced by whatever percentage of fault is assigned to you, and you're barred from recovering anything if you're found more than 51% at fault. We've covered that rule in detail in our post on Texas's 51% fault rule.
+In oilfield cases, defendants frequently try to place fault on the injured worker: they claim you weren't wearing proper PPE, you ignored a safety warning, you were in an area you weren't supposed to be in. These arguments are designed to reduce or eliminate your recovery.
+Remember: if your employer is a nonsubscriber, they cannot make contributory negligence arguments at all. And in a third-party case, the evidence about how the accident actually happened, who had actual control of the site, whose equipment failed, whose safety program was inadequate, is what determines how fault gets allocated. Building that factual record is where legal representation makes the biggest practical difference.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured on a Texas oilfield. in the Permian Basin, the Eagle Ford, along the Houston Ship Channel, or anywhere else in the state. talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
 
 ## Houston Rideshare Accidents: How Uber & Lyft Insurance Actually Works
 Source: https://nalawtx.com/blog/houston-rideshare-accidents-how-uber-amp-lyft-insurance
