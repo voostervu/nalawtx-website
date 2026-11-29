@@ -119,6 +119,7 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Insurance Adjuster Tactics
 - Texas Modified Comparative Fault
+- Evidence After an 18-Wheeler Crash in Texas
 
 ## Insurance adjuster tactics, and how to answer them.
 Source: https://nalawtx.com/guides/insurance-adjuster-tactics
@@ -180,6 +181,103 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Texas Personal Injury Statute of Limitations
 - Texas Modified Comparative Fault
+
+## After an 18-wheeler crash, the evidence has an expiration date.
+Source: https://nalawtx.com/guides/texas-18-wheeler-crash-evidence
+
+Quick answer: After a crash with an 18-wheeler, most of the evidence belongs to the trucking company: the driver's logs, the truck's electronic data, inspection and repair records, and the driver's hiring file. Federal rules say how long a company must keep many of these records, and some of those periods are short. Hours-of-service records must be kept for only six months under 49 CFR §395.8(k). We found no federal rule that sets a keeping period for engine "black box" data or dashcam video. A preservation letter tells the company in writing that a claim is coming and asks it to keep everything. Sending one early is the most useful first step in a truck case.
+
+### How often this happens in Texas
+The Texas Department of Transportation counted 38,533 crashes involving commercial motor vehicles in Texas in 2025. Those crashes killed 528 people. Harris County alone had 5,913 of them. The numbers come from TxDOT's 2025 commercial motor vehicle crash table. They count every crash a commercial vehicle was involved in, whoever was at fault.
+
+### Why a truck case is different from a car case
+In a crash between two cars, the evidence is mostly out in the open: the police report, the photos, the people who saw it.
+A truck crash adds a second layer. A trucking company is a regulated business. Federal rules make it keep records on its drivers and its trucks. Those records can show whether the driver had been on the road too long, whether the brakes were inspected, and whether the company checked the driver's history before hiring. You cannot see any of it from the roadside. The company has it, and the company decides what happens to it unless someone speaks up.
+
+### The driver's hours: logs and ELD data
+Truck drivers are limited in how long they can drive. Under 49 CFR §395.3, a driver hauling freight may drive up to 11 hours after 10 hours off duty. The driver may not drive past the 14th hour after coming on duty. The driver needs a 30-minute break from driving after 8 hours behind the wheel. There are also weekly limits of 60 hours in 7 days or 70 hours in 8 days.
+Trucks that stay inside Texas follow slightly different limits. Texas rules allow 12 hours of driving and 15 hours on duty (37 Texas Administrative Code §4.12).
+Most carriers must track these hours with an electronic logging device, or ELD ( 49 CFR §395.8(a) ). Under 49 CFR §395.26, the device records the date, the time, the truck's location, engine hours, vehicle miles, and who was driving.
+How long it must be kept: six months. The carrier must keep the driver's records and supporting documents for six months from the date it receives them (§395.8(k)). It must also keep a backup copy of the ELD records for six months on a separate device ( 49 CFR §395.22(i) ). A carrier may not alter or erase the original ELD data ( 49 CFR §395.30(f) ).
+
+### The paper trail behind the logs
+Logs can be checked against other records. Under 49 CFR §395.11, a carrier must keep supporting documents it creates or receives in the normal course of business. These include bills of lading, dispatch and trip records, expense receipts, messages sent through the company's fleet management system, and payroll records.
+If a log says the driver was resting but a fuel receipt puts the truck 200 miles away, the receipt matters. These documents fall under the same six-month rule.
+
+### Inspection and maintenance records
+A carrier must keep records on each truck it controls for 30 days or more. Under 49 CFR §396.3, that means a record of inspections, repairs, and maintenance, with dates and what was done.
+How long: one year while the truck is with the carrier, and six months after the truck leaves the carrier's control.
+Other inspection records have their own periods:
+Driver's daily inspection reports: three months ( 49 CFR §396.11 ). A driver has to write one only when a defect is found or reported, so there may not be a report for every day.
+The yearly inspection: a truck must pass a full inspection at least once every 12 months ( 49 CFR §396.17 ). The report is kept for 14 months ( 49 CFR §396.21 ).
+Roadside inspection reports: 12 months ( 49 CFR §396.9 ).
+
+### The driver's hiring file
+A carrier must keep a driver qualification file on every driver. Under 49 CFR §391.51, the file includes the job application, the driver's motor vehicle records, the road test certificate or its equivalent, and proof that the driver is medically qualified.
+Before hiring, the carrier must also look into the driver's safety history with previous employers for the past three years ( 49 CFR §391.23 ). And once a year it must pull and review the driver's motor vehicle record ( 49 CFR §391.25 ).
+How long: for as long as the driver works for the carrier, plus three years.
+This file answers a different question than the logs do. The logs show what the driver did that day. The file shows what the company knew when it put that driver on the road.
+
+### Drug and alcohol tests
+After some crashes, the carrier must test the driver. Under 49 CFR §382.303, a test is required when someone died. It is also required when the truck driver got a ticket and either someone needed medical care away from the scene or a vehicle had to be towed. The alcohol test should be done within 8 hours, and the drug test within 32 hours.
+If nobody died and the truck driver was not ticketed, federal rules do not require a test.
+How long: positive results and refusals are kept for five years. Negative drug test results are kept for one year ( 49 CFR §382.401 ).
+
+### The accident register
+Under 49 CFR §390.15, a carrier must keep a register of its accidents for three years. It lists the date, the place, the driver, and the number of injuries and deaths. The carrier must also keep copies of accident reports required by the state or by insurers.
+
+### Black box data and dashcam video
+Many trucks have an engine control module, often called a black box, that can store data about how the truck was operating. Many also have cameras facing the road, the driver, or both.
+We did not find a federal motor carrier rule that sets a keeping period for either one. The retention rules above cover logs, supporting documents, and maintenance and hiring records. They do not mention engine module data or video.
+That makes these two items the most at risk. Whether they survive depends on the company's own practices, and on its legal duty to keep evidence once it knows a claim is likely.
+
+### Why evidence disappears
+Often nobody has to act in bad faith for records to be lost.
+The clocks are short. Six months for logs and three months for daily inspection reports are minimums. A company that deletes records the day after the period ends has followed the retention rule.
+Systems clean up after themselves. Records kept only as long as a rule requires are cleared out on a schedule.
+The truck goes back to work. A damaged truck gets repaired or sold. Parts that could have been inspected are replaced.
+Injured people wait. Someone who spends three months in treatment before calling a lawyer has already used up half of the six-month log period.
+
+### What a preservation letter does
+A preservation letter is a written notice to the trucking company. It is sometimes called a spoliation letter. It says a claim is being made, lists the evidence that matters, and tells the company to keep all of it.
+The letter matters because of how Texas law treats lost evidence. In Brookshire Brothers, Ltd. v. Aldridge, 438 S.W.3d 9 (Tex. 2014), the Texas Supreme Court said the duty to preserve evidence "arises only when a party knows or reasonably should know that there is a substantial chance that a claim will be filed and that evidence in its possession or control will be material and relevant to that claim."
+A serious crash may put a company on notice by itself. A letter removes the doubt. After it arrives, the company cannot easily say it did not know a claim was coming or did not know which records mattered.
+A good letter is specific. It names the driver, the truck, the date, and each kind of record: ELD data and logs, supporting documents, engine module data, all video, inspection and repair records, the driver qualification file, test results, and the truck itself in its post-crash condition.
+Know what the letter does not do:
+It does not make the company hand anything over. That happens later, through requests made in a lawsuit.
+It does not guarantee a penalty if evidence is lost. Under Brookshire Brothers, the trial judge decides whether evidence was wrongly destroyed and what to do about it. An instruction telling the jury about the missing evidence is allowed only in narrow cases. The usual one is when the judge finds the company acted with the specific intent to conceal evidence and a lesser remedy would not be enough.
+It is not a separate lawsuit. Texas does not allow a stand-alone claim for destroying evidence ( Trevino v. Ortega, 969 S.W.2d 950 (Tex. 1998)). The issue is handled inside the injury case.
+So the goal is to stop the loss before it happens.
+
+### How this evidence is used at trial
+Texas has special trial rules for commercial vehicle crash cases, in Texas Civil Practice & Remedies Code §§72.052-72.054. A defendant can ask for a trial in two parts. The first part decides fault and the amount of compensatory damages. The second decides any punitive damages.
+These rules also limit when a jury hears about a company's safety violations and hiring decisions in the first part. For example, proof that a company broke a safety rule comes in during the first part only if the violation was a cause of the injury and the rule is a specific one that applied to the company or driver. The details are technical. The practical point is that this evidence still has to be collected, because it can matter in either part.
+
+### What you can do in the first days
+Get medical care first. Our first 24 hours guide covers the basics.
+Keep what you have. Photos of the truck, its license plate, the company name and the USDOT number on the door, and the scene.
+Write down witness names and phone numbers.
+Get the crash report. It identifies the driver and the carrier. Our crash report guide shows where to look.
+Do not give a recorded statement to the trucking company's insurer before you get advice. See our guide to insurance adjuster tactics.
+Get a preservation letter out. This is the step with a clock on it.
+
+### The legal deadline
+A Texas injury lawsuit must generally be filed within two years ( Texas Civil Practice & Remedies Code §16.003 ). In a truck case, that is not the deadline that matters most. The evidence runs on a schedule of months.
+For more, see our 18-wheeler accident page and our article on hours-of-service violations.
+
+### Frequently asked questions
+Six months. Under 49 CFR §395.8(k), a motor carrier must keep records of duty status and supporting documents for at least six months from the date it receives them. It must also keep a backup copy of electronic logging device records for six months under 49 CFR §395.22(i).
+We did not find a federal motor carrier rule that sets a keeping period for engine control module data or dashcam video. Whether they are kept depends on the company's practices and on its legal duty to preserve evidence once it knows a claim is likely. That is why a preservation letter should name both.
+It is a written notice to the trucking company that a claim is being made, with a list of the evidence the company must keep. Under Brookshire Brothers, Ltd. v. Aldridge (Tex. 2014), the duty to preserve evidence arises when a party knows or reasonably should know there is a substantial chance a claim will be filed. The letter removes any doubt about that.
+Yes. Nothing requires a lawyer to send one. The value of the letter is in being specific about the driver, the truck, the date, and each type of record, and in sending it early and in a way you can prove it was received.
+In Texas the trial judge decides whether evidence was wrongly destroyed and what the remedy should be. Under Brookshire Brothers, an instruction telling the jury about the missing evidence is allowed only in narrow cases. Texas does not allow a separate lawsuit for destroying evidence, so the issue is handled inside the injury case.
+This guide is general information about Texas law, not legal advice for your specific case. Every case has different facts. For a free case-specific review, call (713) 842-9442 or start an online case review.
+
+#### Free case review.
+No fee unless we win. English · Español · Tiếng Việt.
+- What to Do in the First 24 Hours After a Houston Car Accident
+- How to Read a Texas Peace Officer's Crash Report (Form CR-3)
+- Insurance Adjuster Tactics
 
 ## Texas comparative fault and the 51% bar.
 Source: https://nalawtx.com/guides/texas-comparative-fault
