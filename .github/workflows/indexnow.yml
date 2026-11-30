@@ -1,7 +1,28 @@
 name: Notify Bing (IndexNow)
 
+# Tells Bing (which ChatGPT search and Copilot rely on) about new or changed pages.
+#  - Every push to main that changes .html files: submits just those pages,
+#    after waiting for Netlify to finish deploying them.
+#  - Run by hand (Actions > Notify Bing (IndexNow) > Run workflow): submits every
+#    URL in sitemap.xml once.
+# No secrets are needed: the IndexNow key is public by design and lives in
+# ff14c766c093599c747b6ad069948ad8.txt at the site root.
+
 on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
   workflow_dispatch:
+    inputs:
+      submit_all:
+        description: "Submit every URL in sitemap.xml"
+        type: boolean
+        default: true
+
+concurrency:
+  group: indexnow-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   notify:
@@ -12,11 +33,41 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Work out which pages changed
+        id: pages
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          # A brand-new branch or a force push has no usable "before" commit.
+          if ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            BEFORE="$(git rev-parse "${AFTER}~1")"
+          fi
+          echo "before=${BEFORE}" >> "$GITHUB_OUTPUT"
+          COUNT="$(python .github/scripts/indexnow.py --dry-run --changed "${BEFORE}" "${AFTER}" | grep -c '^  https://' || true)"
+          echo "count=${COUNT}" >> "$GITHUB_OUTPUT"
+          echo "${COUNT} page(s) to submit"
+
+      - name: Wait for the Netlify deploy
+        if: github.event_name == 'push' && steps.pages.outputs.count != '0'
+        run: sleep 180
+
+      - name: Submit changed pages
+        if: github.event_name == 'push' && steps.pages.outputs.count != '0'
+        env:
+          BEFORE: ${{ steps.pages.outputs.before }}
+          AFTER: ${{ github.sha }}
+        run: python .github/scripts/indexnow.py --strict --changed "${BEFORE}" "${AFTER}"
+
       - name: Submit every page in the sitemap
-        run: python .github/scripts/indexnow.py
+        if: github.event_name == 'workflow_dispatch' && inputs.submit_all
+        run: python .github/scripts/indexnow.py --strict
