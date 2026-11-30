@@ -2119,6 +2119,75 @@ The Safety Measurement System (SMS) grades commercial carriers in seven categori
 Freight broker liability is an evolving area of federal law. A 2026 FMCSA rule addressed broker financial security and identity proofing, but as of late 2026 no federal regulation explicitly requires brokers to verify a carrier's SMS safety scores before placing loads—that duty has been the subject of pending Congressional proposals that have not yet become law. Texas negligence principles, however, may still support a claim against a broker who placed a load with a carrier whose poor safety profile was readily available in public federal records. If a broker hired a carrier with a poor safety profile and that carrier's truck injured you, the broker's vetting records become discoverable evidence in your case.
 Electronic logging device data, dashboard camera footage, and carrier maintenance files are not preserved indefinitely, so prompt action matters. An attorney can send a spoliation letter within days of the crash formally requiring the carrier to preserve evidence. If the carrier destroys records after receiving that letter, Texas courts can instruct a jury to infer the destroyed evidence was harmful to the carrier's case.
 
+## How Texas Divides Wrongful Death Damages Among Surviving Family. and Why Grandparents, Stepparents, and Siblings Get Nothing
+Source: https://nalawtx.com/blog/how-texas-divides-wrongful-death-damages-among-family
+
+Texas law names exactly three categories of people who can share in wrongful death damages. If you're not on that short list, it doesn't matter how close you were to the person who died. Here's how the money actually gets divided. and what families most often get wrong.
+By Vu Nguyen, Founder & Managing Partner · Updated November 30, 2026
+A family loses a father in a collision on I-10 near Katy. He leaves behind a wife, two adult children, a stepchild he raised for fifteen years, his elderly mother, and a brother who was his closest friend. Everyone grieves. Everyone's life is changed.
+Under Texas law, only three of those people have any legal right to wrongful death damages. The stepchild, no matter how long he lived in that house, gets nothing. The grandmother gets nothing. The brother gets nothing. That's not a loophole. It's the statute, and it applies to every family that loses someone in Texas.
+If you're in this situation right now, this post explains exactly who qualifies, what damages each person can claim, and how courts handle the split when multiple qualifying family members come forward. We also cover the situations that catch families off guard: common-law spouses, biological parents who weren't in the picture, and adult children who don't think they qualify.
+
+### Start Here: The Three Categories Texas Law Recognizes
+The Texas wrongful death statute, Texas Civil Practice & Remedies Code § 71.004, lists the people who can bring a wrongful death claim. The list is short and specific:
+- The surviving spouse
+- The deceased's children (biological or legally adopted)
+- The deceased's parents (biological or legally adoptive)
+That's it. The statute doesn't add grandparents, siblings, aunts, uncles, or stepfamily. If you don't fit one of those three categories by the strict legal definition, Texas law doesn't give you a path to wrongful death damages, regardless of your relationship in real life.
+Texas's wrongful death statute gives standing to exactly three groups. Everyone else, no matter how close, has no legal claim under it.
+This surprises a lot of families, especially in multi-generational Houston households where grandparents often co-raise grandchildren, or in blended families where stepparents and stepchildren have lived together for decades. The law doesn't account for emotional reality. It accounts for legal status.
+
+### Why Grandparents, Stepparents, and Siblings Are Excluded
+The exclusion isn't arbitrary. It reflects how the Texas Legislature originally wrote the statute, drawing a narrow circle around the people presumed to have the most direct financial and emotional dependency on the deceased.
+Grandparents don't qualify even when they raised the person who died. A grandmother in Harris County who raised her grandson from infancy has no wrongful death claim if he's killed at 25. His biological parents, though, even if they were absent for all 25 years, may still qualify. That outcome feels wrong to most people. It's still the law.
+Stepparents and stepchildren face the same wall. A stepparent who married the deceased's parent and lived with the family for twenty years has no claim under § 71.004. A stepchild the deceased raised from birth has no claim. Legal adoption is the only relationship that changes this. Once a stepparent legally adopts a child, that child becomes a legal child for all purposes, including wrongful death standing.
+Siblings are excluded entirely. An adult sibling who co-owned a business with the deceased, or who was their primary caretaker, cannot bring a wrongful death claim under Texas law. The statute simply doesn't reach them.
+
+### The Spouse: What "Surviving Spouse" Actually Means
+Texas is one of the states that recognizes common-law marriage, called an "informal marriage" under Texas Family Code § 2.401. A common-law spouse can qualify as a surviving spouse for wrongful death purposes, but only if the marriage can actually be proven.
+To establish a common-law marriage in Texas, three things must be true: the couple agreed to be married, they lived together in Texas as a married couple, and they represented to others that they were married. All three elements need to be established. A long-term relationship, even one with children and shared finances, doesn't automatically create a common-law marriage if the couple never held themselves out publicly as married.
+In practice, this becomes a contested issue. Insurance companies and defense lawyers often challenge common-law marriage claims hard. If you believe you were in a common-law marriage and your partner was killed, you'll need documentation: joint tax returns, shared accounts, statements from friends and family, any written references to the marriage. The burden falls on you to prove it existed.
+What about a spouse who was legally separated? Texas doesn't have legal separation as a formal status. If a divorce was not final at the time of death, the surviving spouse is still the legal spouse, and still has wrongful death standing, even if the relationship had effectively ended.
+
+### Children: Biological, Adopted, and the Stepchild Gap
+Biological children of the deceased qualify for wrongful death standing regardless of age. An adult child in their 50s has just as much legal standing as a toddler. The child doesn't need to have lived with the deceased, doesn't need to have been financially dependent, and doesn't need to have had a close relationship. Biological parentage is enough.
+Legally adopted children have identical standing to biological children. The adoption creates a full legal parent-child relationship, and that relationship controls for wrongful death purposes.
+Stepchildren, even those legally raised by the deceased, have no standing unless they were formally adopted. This gap catches families completely off guard. A man who married a woman with children, raised those children as his own for fifteen years, never legally adopted them, and is then killed in an accident on the Southwest Freeway has left those stepchildren with no wrongful death claim. His biological children from a previous relationship, whom he may barely know, have full standing.
+Children born outside of marriage qualify as the deceased's children, but paternity sometimes needs to be established. If the deceased was listed as the father on a birth certificate, that's usually sufficient. If paternity was never formally acknowledged, the child's representative may need to establish it through other evidence.
+
+### Parents: When Biological Parents Can Claim, Even Absent Ones
+The parents category is where outcomes feel most unjust to many families. Biological parents qualify under § 71.004 even if they were entirely absent from the deceased's life. A parent who abandoned their child at birth, never paid support, never maintained contact, and surfaces only after a wrongful death settlement becomes possible, that parent may still have legal standing under Texas law.
+Courts have discretion in how they allocate damages among claimants (more on that below), and juries can consider the actual relationship in awarding damages. But the threshold question of standing doesn't turn on the quality of the parent-child relationship. Biological parentage alone is the ticket in.
+Adoptive parents have full standing identical to biological parents. If a child was legally adopted, the adoptive parents qualify and the biological parents lose their standing. Adoption severs the legal relationship with biological parents for these purposes.
+Grandparents who legally adopted their grandchild, sometimes called a "grandparent adoption," qualify as the child's legal parents for wrongful death purposes. This is different from a grandparent simply raising a grandchild without formal adoption, which confers no standing at all.
+
+### How Damages Are Actually Divided
+When multiple qualifying family members exist, say a spouse and three adult children, Texas courts don't automatically split damages equally. Each claimant has an independent claim for their own losses.
+Each beneficiary can seek damages for:
+- Loss of financial support. what the deceased would have contributed economically
+- Loss of services. household work, childcare, and other practical contributions
+- Loss of companionship and society. the relational loss each person suffered
+- Mental anguish. the grief and emotional harm each person experienced
+A surviving spouse and young children will typically have different damage profiles than adult children who had already established independent households. A young widow with two small children will likely have significantly larger financial dependency claims than an adult son who lives out of state and was financially independent.
+When a wrongful death case goes to a jury in Harris County or any Texas court, the jury awards damages to each beneficiary separately based on the evidence presented about each person's specific loss. There's no formula. The spouse doesn't automatically get a share and children split the rest. Each person's circumstances drive their own recovery.
+Every qualifying beneficiary has an independent claim. What one person recovers doesn't automatically reduce what another recovers, but all claims arise from the same wrongful act and are typically resolved together.
+When cases settle rather than go to verdict, which is most of them, the allocation among beneficiaries becomes a negotiation among the family (and their attorneys). Texas courts retain oversight and must approve any wrongful death settlement that includes a minor child's share. That approval comes through the probate court or a guardianship proceeding, ensuring the minor's portion is protected.
+
+### The Survival Claim: A Separate Pot That Runs Through the Estate
+Wrongful death damages compensate the surviving family members for their losses. But Texas law also recognizes a separate "survival claim." This is a claim that belongs to the deceased person's estate, not to the beneficiaries personally.
+Under Texas Civil Practice & Remedies Code § 71.021, the survival claim covers what the deceased experienced and lost between the moment of injury and the moment of death: physical pain and suffering, medical expenses incurred before death, and lost earnings during that period.
+The survival claim passes through the estate and is distributed according to the will, or if there's no will, according to Texas intestacy law. This means someone who has no wrongful death standing (like a sibling or grandparent) could still receive survival claim proceeds if they're a named beneficiary under the will or if they inherit under intestacy rules.
+Families often mix up these two claims. The wrongful death claim belongs to the statutory beneficiaries personally. The survival claim belongs to the estate. They can run simultaneously, and in a serious case with significant pre-death suffering, the survival claim can be substantial on its own.
+
+### What Families in This Situation Need to Know Right Now
+If you've lost someone and you're trying to sort out who has standing and how damages would be divided, a few practical points matter immediately.
+First, the statute of limitations. Texas generally gives wrongful death claimants two years from the date of death to file suit, under Texas Civil Practice & Remedies Code § 16.003. That clock applies to all beneficiaries. Missing it means losing the claim entirely, regardless of your relationship to the deceased or the strength of the underlying case. See our earlier post on Texas wrongful death deadlines for the full breakdown.
+Second, all qualifying beneficiaries typically need to be part of the same proceeding. If some beneficiaries choose not to participate in the lawsuit, the estate's personal representative can file on their behalf after a 90-day waiting period under § 71.004(c). This matters when family members disagree about whether to pursue a claim at all.
+Third, being excluded from wrongful death standing doesn't mean you have zero role. A stepparent with no standing might still have information critical to the case, about the deceased's income, relationships, life plans. And if the deceased left a will that benefits them, the survival claim proceeds might flow their way through the estate.
+Finally, the actual allocation of a settlement among qualifying beneficiaries can become its own dispute. When a spouse and adult children disagree about how to divide proceeds, or when an absent biological parent asserts a claim that the family views as opportunistic, those disputes can delay resolution and reduce everyone's recovery. Getting an attorney involved early, before a settlement offer arrives, helps structure a process that protects all legitimate interests.
+Our wrongful death practice handles cases across Harris County, Fort Bend County, Montgomery County, and throughout the Houston metro. If you have questions about who qualifies in your specific family situation, a free case review is the right starting point. These fact patterns are rarely straightforward, and the wrong assumptions about standing can cost a family its entire claim.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
 ## Hurt in a Houston Construction Zone? Here's Who Can Be Held Liable Under Texas Law
 Source: https://nalawtx.com/blog/hurt-in-a-houston-construction-zone-who-can-be-liable
 
