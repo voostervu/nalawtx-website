@@ -51,6 +51,7 @@ No fee unless we win. English · Español · Tiếng Việt.
 - Texas Personal Injury Statute of Limitations
 - Insurance Adjuster Tactics
 - How to Read a Texas Peace Officer's Crash Report (Form CR-3)
+- Hit and Run in Texas
 
 ## How to read a Texas crash report (CR-3).
 Source: https://nalawtx.com/guides/how-to-read-texas-crash-report
@@ -119,6 +120,7 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Insurance Adjuster Tactics
 - Texas Modified Comparative Fault
+- Evidence After an 18-Wheeler Crash in Texas
 
 ## Insurance adjuster tactics, and how to answer them.
 Source: https://nalawtx.com/guides/insurance-adjuster-tactics
@@ -180,6 +182,104 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Texas Personal Injury Statute of Limitations
 - Texas Modified Comparative Fault
+- Hit by an Uninsured or Underinsured Driver in Texas
+
+## After an 18-wheeler crash, the evidence has an expiration date.
+Source: https://nalawtx.com/guides/texas-18-wheeler-crash-evidence
+
+Quick answer: After a crash with an 18-wheeler, most of the evidence belongs to the trucking company: the driver's logs, the truck's electronic data, inspection and repair records, and the driver's hiring file. Federal rules say how long a company must keep many of these records, and some of those periods are short. Hours-of-service records must be kept for only six months under 49 CFR §395.8(k). We found no federal rule that sets a keeping period for engine "black box" data or dashcam video. A preservation letter tells the company in writing that a claim is coming and asks it to keep everything. Sending one early is the most useful first step in a truck case.
+
+### How often this happens in Texas
+The Texas Department of Transportation counted 38,533 crashes involving commercial motor vehicles in Texas in 2025. Those crashes killed 528 people. Harris County alone had 5,913 of them. The numbers come from TxDOT's 2025 commercial motor vehicle crash table. They count every crash a commercial vehicle was involved in, whoever was at fault.
+
+### Why a truck case is different from a car case
+In a crash between two cars, the evidence is mostly out in the open: the police report, the photos, the people who saw it.
+A truck crash adds a second layer. A trucking company is a regulated business. Federal rules make it keep records on its drivers and its trucks. Those records can show whether the driver had been on the road too long, whether the brakes were inspected, and whether the company checked the driver's history before hiring. You cannot see any of it from the roadside. The company has it, and the company decides what happens to it unless someone speaks up.
+
+### The driver's hours: logs and ELD data
+Truck drivers are limited in how long they can drive. Under 49 CFR §395.3, a driver hauling freight may drive up to 11 hours after 10 hours off duty. The driver may not drive past the 14th hour after coming on duty. The driver needs a 30-minute break from driving after 8 hours behind the wheel. There are also weekly limits of 60 hours in 7 days or 70 hours in 8 days.
+Trucks that stay inside Texas follow slightly different limits. Texas rules allow 12 hours of driving and 15 hours on duty (37 Texas Administrative Code §4.12).
+Most carriers must track these hours with an electronic logging device, or ELD ( 49 CFR §395.8(a) ). Under 49 CFR §395.26, the device records the date, the time, the truck's location, engine hours, vehicle miles, and who was driving.
+How long it must be kept: six months. The carrier must keep the driver's records and supporting documents for six months from the date it receives them (§395.8(k)). It must also keep a backup copy of the ELD records for six months on a separate device ( 49 CFR §395.22(i) ). A carrier may not alter or erase the original ELD data ( 49 CFR §395.30(f) ).
+
+### The paper trail behind the logs
+Logs can be checked against other records. Under 49 CFR §395.11, a carrier must keep supporting documents it creates or receives in the normal course of business. These include bills of lading, dispatch and trip records, expense receipts, messages sent through the company's fleet management system, and payroll records.
+If a log says the driver was resting but a fuel receipt puts the truck 200 miles away, the receipt matters. These documents fall under the same six-month rule.
+
+### Inspection and maintenance records
+A carrier must keep records on each truck it controls for 30 days or more. Under 49 CFR §396.3, that means a record of inspections, repairs, and maintenance, with dates and what was done.
+How long: one year while the truck is with the carrier, and six months after the truck leaves the carrier's control.
+Other inspection records have their own periods:
+Driver's daily inspection reports: three months ( 49 CFR §396.11 ). A driver has to write one only when a defect is found or reported, so there may not be a report for every day.
+The yearly inspection: a truck must pass a full inspection at least once every 12 months ( 49 CFR §396.17 ). The report is kept for 14 months ( 49 CFR §396.21 ).
+Roadside inspection reports: 12 months ( 49 CFR §396.9 ).
+
+### The driver's hiring file
+A carrier must keep a driver qualification file on every driver. Under 49 CFR §391.51, the file includes the job application, the driver's motor vehicle records, the road test certificate or its equivalent, and proof that the driver is medically qualified.
+Before hiring, the carrier must also look into the driver's safety history with previous employers for the past three years ( 49 CFR §391.23 ). And once a year it must pull and review the driver's motor vehicle record ( 49 CFR §391.25 ).
+How long: for as long as the driver works for the carrier, plus three years.
+This file answers a different question than the logs do. The logs show what the driver did that day. The file shows what the company knew when it put that driver on the road.
+
+### Drug and alcohol tests
+After some crashes, the carrier must test the driver. Under 49 CFR §382.303, a test is required when someone died. It is also required when the truck driver got a ticket and either someone needed medical care away from the scene or a vehicle had to be towed. The alcohol test should be done within 8 hours, and the drug test within 32 hours.
+If nobody died and the truck driver was not ticketed, federal rules do not require a test.
+How long: positive results and refusals are kept for five years. Negative drug test results are kept for one year ( 49 CFR §382.401 ).
+
+### The accident register
+Under 49 CFR §390.15, a carrier must keep a register of its accidents for three years. It lists the date, the place, the driver, and the number of injuries and deaths. The carrier must also keep copies of accident reports required by the state or by insurers.
+
+### Black box data and dashcam video
+Many trucks have an engine control module, often called a black box, that can store data about how the truck was operating. Many also have cameras facing the road, the driver, or both.
+We did not find a federal motor carrier rule that sets a keeping period for either one. The retention rules above cover logs, supporting documents, and maintenance and hiring records. They do not mention engine module data or video.
+That makes these two items the most at risk. Whether they survive depends on the company's own practices, and on its legal duty to keep evidence once it knows a claim is likely.
+
+### Why evidence disappears
+Often nobody has to act in bad faith for records to be lost.
+The clocks are short. Six months for logs and three months for daily inspection reports are minimums. A company that deletes records the day after the period ends has followed the retention rule.
+Systems clean up after themselves. Records kept only as long as a rule requires are cleared out on a schedule.
+The truck goes back to work. A damaged truck gets repaired or sold. Parts that could have been inspected are replaced.
+Injured people wait. Someone who spends three months in treatment before calling a lawyer has already used up half of the six-month log period.
+
+### What a preservation letter does
+A preservation letter is a written notice to the trucking company. It is sometimes called a spoliation letter. It says a claim is being made, lists the evidence that matters, and tells the company to keep all of it.
+The letter matters because of how Texas law treats lost evidence. In Brookshire Brothers, Ltd. v. Aldridge, 438 S.W.3d 9 (Tex. 2014), the Texas Supreme Court said the duty to preserve evidence "arises only when a party knows or reasonably should know that there is a substantial chance that a claim will be filed and that evidence in its possession or control will be material and relevant to that claim."
+A serious crash may put a company on notice by itself. A letter removes the doubt. After it arrives, the company cannot easily say it did not know a claim was coming or did not know which records mattered.
+A good letter is specific. It names the driver, the truck, the date, and each kind of record: ELD data and logs, supporting documents, engine module data, all video, inspection and repair records, the driver qualification file, test results, and the truck itself in its post-crash condition.
+Know what the letter does not do:
+It does not make the company hand anything over. That happens later, through requests made in a lawsuit.
+It does not guarantee a penalty if evidence is lost. Under Brookshire Brothers, the trial judge decides whether evidence was wrongly destroyed and what to do about it. An instruction telling the jury about the missing evidence is allowed only in narrow cases. The usual one is when the judge finds the company acted with the specific intent to conceal evidence and a lesser remedy would not be enough.
+It is not a separate lawsuit. Texas does not allow a stand-alone claim for destroying evidence ( Trevino v. Ortega, 969 S.W.2d 950 (Tex. 1998)). The issue is handled inside the injury case.
+So the goal is to stop the loss before it happens.
+
+### How this evidence is used at trial
+Texas has special trial rules for commercial vehicle crash cases, in Texas Civil Practice & Remedies Code §§72.052-72.054. A defendant can ask for a trial in two parts. The first part decides fault and the amount of compensatory damages. The second decides any punitive damages.
+These rules also limit when a jury hears about a company's safety violations and hiring decisions in the first part. For example, proof that a company broke a safety rule comes in during the first part only if the violation was a cause of the injury and the rule is a specific one that applied to the company or driver. The details are technical. The practical point is that this evidence still has to be collected, because it can matter in either part.
+
+### What you can do in the first days
+Get medical care first. Our first 24 hours guide covers the basics.
+Keep what you have. Photos of the truck, its license plate, the company name and the USDOT number on the door, and the scene.
+Write down witness names and phone numbers.
+Get the crash report. It identifies the driver and the carrier. Our crash report guide shows where to look.
+Do not give a recorded statement to the trucking company's insurer before you get advice. See our guide to insurance adjuster tactics.
+Get a preservation letter out. This is the step with a clock on it.
+
+### The legal deadline
+A Texas injury lawsuit must generally be filed within two years ( Texas Civil Practice & Remedies Code §16.003 ). In a truck case, that is not the deadline that matters most. The evidence runs on a schedule of months.
+For more, see our 18-wheeler accident page and our article on hours-of-service violations.
+
+### Frequently asked questions
+Six months. Under 49 CFR §395.8(k), a motor carrier must keep records of duty status and supporting documents for at least six months from the date it receives them. It must also keep a backup copy of electronic logging device records for six months under 49 CFR §395.22(i).
+We did not find a federal motor carrier rule that sets a keeping period for engine control module data or dashcam video. Whether they are kept depends on the company's practices and on its legal duty to preserve evidence once it knows a claim is likely. That is why a preservation letter should name both.
+It is a written notice to the trucking company that a claim is being made, with a list of the evidence the company must keep. Under Brookshire Brothers, Ltd. v. Aldridge (Tex. 2014), the duty to preserve evidence arises when a party knows or reasonably should know there is a substantial chance a claim will be filed. The letter removes any doubt about that.
+Yes. Nothing requires a lawyer to send one. The value of the letter is in being specific about the driver, the truck, the date, and each type of record, and in sending it early and in a way you can prove it was received.
+In Texas the trial judge decides whether evidence was wrongly destroyed and what the remedy should be. Under Brookshire Brothers, an instruction telling the jury about the missing evidence is allowed only in narrow cases. Texas does not allow a separate lawsuit for destroying evidence, so the issue is handled inside the injury case.
+This guide is general information about Texas law, not legal advice for your specific case. Every case has different facts. For a free case-specific review, call (713) 842-9442 or start an online case review.
+
+#### Free case review.
+No fee unless we win. English · Español · Tiếng Việt.
+- What to Do in the First 24 Hours After a Houston Car Accident
+- How to Read a Texas Peace Officer's Crash Report (Form CR-3)
+- Insurance Adjuster Tactics
 
 ## Texas comparative fault and the 51% bar.
 Source: https://nalawtx.com/guides/texas-comparative-fault
@@ -289,6 +389,95 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Texas Personal Injury Statute of Limitations
 - Insurance Adjuster Tactics
+
+## Hit and run in Texas: what to do, and what covers you.
+Source: https://nalawtx.com/guides/texas-hit-and-run
+
+Quick answer: If a driver hits you and leaves, call 911 and report it to police right away. Do not chase the other car. Write down everything you can about it, take photos, and get witness names. Texas law requires a driver in a crash to stop, give their name and insurance information, and help anyone who is hurt ( Texas Transportation Code §§550.021-550.023 ). Leaving is a crime. If the driver is never found, your own policy may still pay through uninsured motorist coverage and personal injury protection. The Texas Department of Insurance warns that uninsured motorist coverage will not pay for a hit and run that was not reported to police.
+
+### What to do in the first hour
+Get to a safe place and check for injuries. Call 911 if anyone is hurt.
+Call the police. The Texas Department of Insurance says in its guide on what to do after a wreck : "If someone was injured or the other driver drove away, call the police."
+Do not chase the driver. It puts you at risk, and it takes you away from the scene, the witnesses, and the evidence.
+Write down what you saw right now. The plate number, even part of it. The make, model, and color. Damage on the other car. Which way it went. What the driver looked like. Memory fades fast, so put it in your phone before you do anything else.
+Take photos. Your car, the damage, any paint the other car left behind, broken parts on the road, skid marks, and the area around you.
+Talk to witnesses. Get names and phone numbers. Ask if anyone caught the car on a dashcam or phone.
+Look for cameras. Stores, gas stations, apartment gates, and doorbell cameras may have recorded the car. Ask soon. Many systems record over old video.
+See a doctor. Do this even if you feel all right. Our first 24 hours guide explains why.
+Tell your own insurer. TDI's advice is to tell your company "as soon as possible," because most companies have deadlines for filing claims.
+
+### The driver's legal duty to stop
+Texas Transportation Code Chapter 550 spells out what a driver must do after a crash. The duty applies to any driver whose vehicle is involved. The statute does not ask who caused the crash.
+When someone is hurt or killed. Under §550.021, the driver must stop right away at the scene or as close to it as possible. A driver who did not stop must go back at once. The driver must find out whether anyone needs help and must stay until the duties below are done. This applies when a crash "results or is reasonably likely to result in injury to or death of a person."
+When only vehicles are damaged. Under §550.022, the driver must still stop and stay.
+What the driver must do before leaving. Under §550.023, the driver must give their name and address, the vehicle's registration number, and the name of their liability insurer. The driver must show a driver's license if asked. And the driver must give reasonable help to anyone who is hurt, which includes taking them or arranging for them to be taken to a doctor or hospital when it is clear they need treatment or they ask for it.
+Parked cars and property. A driver who hits an unattended car must find the owner or leave a note with a name and address and a short account of what happened ( §550.024 ). A driver who damages a fence, sign, or other fixture must take reasonable steps to notify the owner ( §550.025 ).
+
+### The penalties for leaving
+Under §550.021, the penalty depends on how badly someone was hurt:
+If someone died: a second-degree felony.
+If someone suffered serious bodily injury: a third-degree felony.
+For other injuries: up to five years in prison or up to one year in county jail, a fine of up to $5,000, or both.
+Under §550.022, leaving a crash that damaged only vehicles is a Class C misdemeanor if the damage to all vehicles is less than $200. It is a Class B misdemeanor if the damage is $200 or more.
+The criminal case belongs to the state. It is separate from your claim for your injuries and your car.
+
+### Reporting to police
+Under Texas Transportation Code §550.026, a driver in a crash that injures or kills someone, or that leaves a vehicle unable to be driven safely, must report it to police right away "by the quickest means of communication." That duty applies to you too.
+An officer who investigates a crash must file a written report if someone was hurt or killed, or if one person's property damage appears to be $1,000 or more ( §550.062 ).
+The report is worth getting. It records the time, the place, your description of the other car, and the witnesses. Your insurer will ask for it. You can buy a copy through the Texas Department of Transportation for $6, or $8 for a certified copy. See TxDOT's crash reports page and our guide to reading a Texas crash report.
+
+### If the driver is never found: what covers you
+You cannot make a claim against a driver nobody can identify. So the question becomes what your own policy covers.
+
+#### Uninsured motorist coverage
+The Texas Department of Insurance says in its auto insurance guide that uninsured/underinsured motorist coverage "also pays if you're in a hit-and-run accident." Insurers must include this coverage in a Texas auto policy unless a person named on the policy rejected it in writing ( Texas Insurance Code §1952.101 ).
+Two conditions matter in a hit and run.
+You have to report it to police. TDI is direct about this: "Your uninsured motorist coverage won't pay for a hit-and-run accident if you didn't report it to police." We did not find an official source that sets a number of hours or days. Your own policy may. Report it the same day.
+There has to be physical contact. Under Texas Insurance Code §1952.104, when the driver is unknown, "actual physical contact must have occurred" between that driver's vehicle and you or your property.
+The Texas Supreme Court applied that rule strictly in Nationwide Insurance Co. v. Elchehimi, 249 S.W.3d 430 (Tex. 2008). An axle and wheel came off an unidentified truck, crossed the median, and hit a car. The court held there was no physical contact with the truck itself, so the coverage did not apply.
+This is why photos of paint transfer and damage matter. They are proof of contact.
+
+#### Damage to your car
+TDI explains in its article on hit-and-run crashes that collision coverage and uninsured motorist property damage coverage both pay for car repairs after a hit and run.
+The uninsured motorist property damage deductible is $250 ( Texas Insurance Code §1952.105 ). Collision deductibles are often higher. If you have both, §1952.107 lets you choose which one to use.
+
+#### Personal injury protection (PIP)
+PIP pays reasonable medical expenses and replaces lost income after a crash ( Texas Insurance Code §1952.151 ). It pays no matter who was at fault ( §1952.155 ). So it does not matter that the other driver was never found.
+Like uninsured motorist coverage, PIP comes with a Texas auto policy unless it was rejected in writing ( §1952.152 ). The law requires insurers to provide only $2,500 per person, though many people carry more ( §1952.153 ). The insurer must pay within 30 days after it receives satisfactory proof of the claim ( §1952.156 ).
+
+#### Medical payments coverage and health insurance
+Some policies have medical payments coverage in place of PIP or in addition to it. TDI says it "pays your and your passengers' medical bills" and "also pays if you're hurt while riding in someone else's car or while walking or biking." Your health insurance can also pay for treatment.
+
+#### Crime Victims' Compensation
+Leaving the scene of a crash that injures or kills someone is a crime, so the Texas Crime Victims' Compensation Program may help. The Attorney General's eligibility page lists hit and run among the crimes the program covers.
+The program pays last, after insurance and other sources (Texas Code of Criminal Procedure art. 56B.462). The crime must be reported to law enforcement within a reasonable time. The application is due within three years of the crime (art. 56B.052). It does not cover a hit and run that damaged only property.
+
+### If the driver is found
+Then you have a claim against that driver and their liability insurance, like any other crash.
+Texas requires drivers to carry at least $30,000 per person and $60,000 per crash for injuries, and $25,000 for property damage ( Texas Transportation Code §601.072 ). If the driver has no insurance, you are back to your uninsured motorist coverage. If the driver has too little, your underinsured coverage can apply.
+
+### Dealing with your own insurer
+A hit-and-run claim is a claim against your own company. You will need to show that the crash happened the way you say, that the other driver was at fault, and what your losses are.
+Keep the police report number, your photos, witness contacts, repair estimates, and medical records together. Our guide to insurance adjuster tactics applies to your own insurer as well.
+
+### Deadlines
+If the driver is identified, a lawsuit against them must be filed within two years ( Texas Civil Practice & Remedies Code §16.003 ). See our deadlines guide for exceptions.
+Your own policy sets its own time limits for giving notice and sending proof. Read it, and do not wait.
+For more, see our article for Houston hit-and-run victims, our car accident page, and our pedestrian accident page.
+
+### Frequently asked questions
+Get safe, call 911 if anyone is hurt, and report the crash to police right away. Do not chase the other driver. Write down the plate number, the make, model and color, and which way the car went. Take photos, get witness names and phone numbers, see a doctor, and tell your own insurer as soon as possible.
+Yes. Under Texas Transportation Code §550.021, a driver involved in a crash that injures or kills someone must stop, give information, and help anyone who is hurt. Leaving is a second-degree felony if someone died and a third-degree felony if someone suffered serious bodily injury. Under §550.022, leaving a crash with only vehicle damage is a misdemeanor.
+It may. The Texas Department of Insurance says uninsured motorist coverage also pays for hit-and-run crashes. Under Texas Insurance Code §1952.104, there must have been actual physical contact between the unknown vehicle and you or your property. Personal injury protection pays medical expenses and lost income no matter who was at fault.
+The Texas Department of Insurance says uninsured motorist coverage will not pay for a hit-and-run accident that was not reported to police. We did not find an official source that sets a specific number of hours, but your policy may. Report it the same day.
+Uninsured motorist coverage for an unknown driver requires actual physical contact under Texas Insurance Code §1952.104. In Nationwide Insurance Co. v. Elchehimi (Tex. 2008), the Texas Supreme Court held that a wheel and axle that came off an unidentified truck and hit a car was not contact with the truck. Other coverage, such as personal injury protection, collision, and health insurance, does not depend on contact.
+This guide is general information about Texas law, not legal advice for your specific case. Every case has different facts. For a free case-specific review, call (713) 842-9442 or start an online case review.
+
+#### Free case review.
+No fee unless we win. English · Español · Tiếng Việt.
+- What to Do in the First 24 Hours After a Houston Car Accident
+- How to Read a Texas Peace Officer's Crash Report (Form CR-3)
+- Texas Personal Injury Statute of Limitations
 
 ## Texas non-subscriber workers' comp, explained.
 Source: https://nalawtx.com/guides/texas-non-subscriber-workers-comp
@@ -487,6 +676,81 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Insurance Adjuster Tactics
 - Texas Modified Comparative Fault
+
+## Hit by a driver with no insurance? Check your own policy.
+Source: https://nalawtx.com/guides/texas-uninsured-underinsured-motorist-coverage
+
+Quick answer: If the driver who hit you has no insurance, or not enough, your own auto policy may pay. The coverage is called uninsured/underinsured motorist coverage, or UM/UIM. Under Texas Insurance Code §1952.101, an insurer cannot issue a Texas auto liability policy without it unless a person named on the policy turned it down in writing. So you may have it even if you do not remember buying it. A UM/UIM claim is made against your own insurance company, and you still have to show that the other driver was at fault and what your losses are.
+
+### How common is this in Texas?
+The Texas Department of Motor Vehicles estimates that 11.87 percent of Texas drivers were uninsured as of September 2025. That figure is on the state's TexasSure insurance verification page.
+Many more drivers carry only the legal minimum. Under Texas Transportation Code §601.072, that minimum is $30,000 for injury to one person, $60,000 for injuries to two or more people in one crash, and $25,000 for property damage. A hospital stay can cost more than $30,000. When it does, the at-fault driver is insured but still cannot cover your losses.
+
+### What UM/UIM coverage is
+The Texas Department of Insurance describes it this way in its auto insurance guide : the coverage "pays if you're hit by someone who didn't have insurance or didn't have enough to pay your medical and car repair bills. It also pays if you're in a hit-and-run accident."
+TDI's page on uninsured motorist coverage lists what it can pay for: your and your passengers' medical bills, pain and suffering, car repairs, a rental car, and the lost value of your car after repairs.
+There are two parts. One covers injuries. The other covers damage to your car and other property. The property damage part has a $250 deductible under Texas Insurance Code §1952.105. The injury part does not.
+
+### The written-rejection rule
+This is the part most people do not know. Texas law does not leave UM/UIM as an add-on you have to ask for. Section 1952.101 says an insurer may not issue an auto liability policy unless it provides this coverage "in the policy or supplemental to the policy."
+The only way out is a written rejection. The statute says the coverage does not apply "if any insured named in the insurance policy rejects the coverage in writing."
+Two things follow from that:
+You may have coverage you did not know about. Look at your declarations page. That is the summary page at the front of your policy. UM/UIM will be listed with its limits if you have it.
+A rejection sticks. Under the same section, if you rejected the coverage once, the insurer does not have to add it back when the policy renews. That stays true until you ask for it in writing. If you signed a rejection years ago to save a few dollars, it is probably still in effect.
+If your insurer says you rejected the coverage and you do not remember doing that, ask for a copy of the signed rejection.
+
+### How much coverage you can have
+Under §1952.105, the insurer must offer UM/UIM limits in the amount you want, up to the liability limits on your own policy. It cannot offer less than the state minimum. So a driver with $100,000 in liability coverage can carry up to $100,000 in UM/UIM coverage for injuries.
+
+### Uninsured and underinsured are not the same claim
+Uninsured means the at-fault driver had no liability insurance that applies. It also covers a hit-and-run driver who is never identified, with one condition covered below.
+Underinsured means the driver had insurance, but not enough. The Texas Supreme Court explained the idea in Stracener v. United Services Automobile Association, 777 S.W.2d 378 (Tex. 1989): a driver is underinsured when the money available from their liability insurance is not enough to pay for the injured person's actual damages.
+Under Texas Insurance Code §1952.106, underinsured coverage pays what you are legally entitled to recover from the other driver. It stops at your policy limit. It is reduced by what you recovered, or could recover, from the other driver's insurer.
+Here is an example with made-up numbers. Say your losses add up to $100,000. The other driver has the $30,000 minimum, and that insurer pays it. You carry $50,000 in underinsured coverage. You are still $70,000 short, so your own coverage can pay up to its $50,000 limit.
+
+### How a claim against your own insurer works
+You are making a claim on a policy you paid for. But on this kind of claim, your insurer stands in the place of the driver who hit you. It pays only what that driver would legally owe you. That means it can question who was at fault and how badly you were hurt, the same way the other driver's insurer would.
+In practice, a claim usually goes like this:
+1. Tell your insurer early. TDI's advice: "Tell your company about the accident as soon as possible. Most companies have deadlines for filing claims." Your policy has its own notice rules. Read them.
+2. Show the other driver was at fault. The crash report, photos, and witness names matter here just as they would in a claim against the other driver.
+3. Show the other driver was uninsured or underinsured. For an underinsured claim, you need the other driver's policy limits. If there is a dispute about whether a vehicle was uninsured, §1952.109 puts the burden of proof on the insurer.
+4. Document your losses. Medical records and bills, proof of lost pay, and repair estimates.
+5. Ask before you settle with the other driver. Many auto policies say the insurer does not owe UM/UIM benefits if you settle with the at-fault driver without its written consent. In Hernandez v. Gulf Group Lloyds, 875 S.W.2d 691 (Tex. 1994), the Texas Supreme Court held that an insurer can use that kind of clause to avoid paying only when the settlement actually harmed the insurer. The safe course is to get consent in writing first.
+
+### What happens when you and your insurer disagree
+Most people expect their own insurer to pay once they send in the bills. Texas law gives the insurer more room than that.
+In Brainard v. Trinity Universal Insurance Co., 216 S.W.3d 809 (Tex. 2006), the Texas Supreme Court held that a UIM insurer "is under no contractual duty to pay benefits until the insured obtains a judgment establishing the liability and underinsured status of the other motorist."
+That does not mean every claim goes to court. Many are settled by agreement. It also does not mean you must first sue the driver who hit you. The same opinion says you can settle with that driver and then take up the coverage question with your insurer.
+If you cannot agree, a court can decide who was at fault and what your damages are. In Allstate Insurance Co. v. Irwin (Tex. 2021), the court approved using a declaratory judgment lawsuit for that purpose. It also said attorney's fees may be awarded in that kind of case. A fee award is up to the court.
+
+### The hit-and-run overlap
+UM coverage can apply when the driver leaves and is never found. Texas law adds a condition. Under Texas Insurance Code §1952.104, when the at-fault driver is unknown, there must have been "actual physical contact" between that driver's vehicle and you or your property.
+The Texas Supreme Court read that rule strictly in Nationwide Insurance Co. v. Elchehimi, 249 S.W.3d 430 (Tex. 2008). An axle and wheel came off an unidentified truck and hit a car. The court held that was not contact with the truck itself, so the coverage did not apply.
+Reporting matters too. TDI's guide says: "Your uninsured motorist coverage won't pay for a hit-and-run accident if you didn't report it to police."
+
+### Personal injury protection can pay first
+Personal injury protection, or PIP, is a separate coverage on your own policy. It follows the same rule as UM/UIM. Under Texas Insurance Code §1952.152, it comes with the policy unless a named insured rejects it in writing.
+PIP pays reasonable medical expenses and replaces lost income for you, people in your household, and passengers in your car ( §1952.151 ). It pays no matter who caused the crash ( §1952.155 ). The law requires insurers to provide only $2,500 per person, though you can buy more ( §1952.153 ). The insurer must pay within 30 days after it receives satisfactory proof of the claim ( §1952.156 ).
+PIP is small, but it is fast, and it does not depend on proving fault.
+
+### Deadlines
+A lawsuit against the driver who hit you must be filed within two years under Texas Civil Practice & Remedies Code §16.003. Our guide to Texas injury deadlines covers the exceptions.
+A claim against your own insurer is a contract claim. The Texas Supreme Court applied a four-year limitations period to it in Franco v. Allstate Insurance Co., 505 S.W.2d 789 (Tex. 1974). Do not plan around four years. Your policy has its own notice and proof requirements, and an underinsured claim depends on the claim against the other driver, which has the two-year deadline.
+For a closer look at how this plays out for Houston drivers, see our article on Texas uninsured motorist coverage and our car accident page.
+
+### Frequently asked questions
+You may. Under Texas Insurance Code §1952.101, an insurer cannot issue a Texas auto liability policy without uninsured/underinsured motorist coverage unless a person named on the policy rejected it in writing. Check your declarations page, or ask your insurer for a copy of any signed rejection.
+Yes, if you have underinsured motorist coverage. Under Texas Insurance Code §1952.106, it pays what you are legally entitled to recover from the other driver, up to your policy limit, reduced by what you recovered or could recover from the other driver's insurer.
+No. In Brainard v. Trinity Universal Insurance Co. (Tex. 2006), the Texas Supreme Court said you are not required to get a judgment against the other driver. You can settle with that driver and then resolve the coverage question with your own insurer. If you and your insurer cannot agree, a court can decide fault and damages.
+Often yes, but check your policy first. Many policies require your insurer's written consent before you settle with the at-fault driver. In Hernandez v. Gulf Group Lloyds (Tex. 1994), the Texas Supreme Court held that an insurer can rely on that clause only when the settlement actually harmed it. The safe course is to get consent in writing before you sign.
+It can. Under Texas Insurance Code §1952.104, when the driver is unknown there must have been actual physical contact between that driver's vehicle and you or your property. The Texas Department of Insurance also says the coverage will not pay for a hit and run that was not reported to police.
+This guide is general information about Texas law, not legal advice for your specific case. Every case has different facts. For a free case-specific review, call (713) 842-9442 or start an online case review.
+
+#### Free case review.
+No fee unless we win. English · Español · Tiếng Việt.
+- What to Do in the First 24 Hours After a Houston Car Accident
+- Insurance Adjuster Tactics
+- Texas Personal Injury Statute of Limitations
 
 ## How Uber and Lyft insurance really works after a crash.
 Source: https://nalawtx.com/guides/uber-lyft-insurance-explained
@@ -2214,6 +2478,75 @@ The new electronic system ties a driver's medical exam results directly to their
 The Safety Measurement System (SMS) grades commercial carriers in seven categories, including unsafe driving, hours-of-service compliance, and crash history. FMCSA has approved methodology changes—including more consistent recency weighting and consolidated categories—though those changes had not yet gone live as of late 2026. A carrier's existing SMS profile, pulled as of the crash date, can still support theories like negligent entrustment under Texas law by showing elevated risk scores before the crash.
 Freight broker liability is an evolving area of federal law. A 2026 FMCSA rule addressed broker financial security and identity proofing, but as of late 2026 no federal regulation explicitly requires brokers to verify a carrier's SMS safety scores before placing loads—that duty has been the subject of pending Congressional proposals that have not yet become law. Texas negligence principles, however, may still support a claim against a broker who placed a load with a carrier whose poor safety profile was readily available in public federal records. If a broker hired a carrier with a poor safety profile and that carrier's truck injured you, the broker's vetting records become discoverable evidence in your case.
 Electronic logging device data, dashboard camera footage, and carrier maintenance files are not preserved indefinitely, so prompt action matters. An attorney can send a spoliation letter within days of the crash formally requiring the carrier to preserve evidence. If the carrier destroys records after receiving that letter, Texas courts can instruct a jury to infer the destroyed evidence was harmful to the carrier's case.
+
+## How Texas Divides Wrongful Death Damages Among Surviving Family. and Why Grandparents, Stepparents, and Siblings Get Nothing
+Source: https://nalawtx.com/blog/how-texas-divides-wrongful-death-damages-among-family
+
+Texas law names exactly three categories of people who can share in wrongful death damages. If you're not on that short list, it doesn't matter how close you were to the person who died. Here's how the money actually gets divided. and what families most often get wrong.
+By Vu Nguyen, Founder & Managing Partner · Updated November 30, 2026
+A family loses a father in a collision on I-10 near Katy. He leaves behind a wife, two adult children, a stepchild he raised for fifteen years, his elderly mother, and a brother who was his closest friend. Everyone grieves. Everyone's life is changed.
+Under Texas law, only three of those people have any legal right to wrongful death damages. The stepchild, no matter how long he lived in that house, gets nothing. The grandmother gets nothing. The brother gets nothing. That's not a loophole. It's the statute, and it applies to every family that loses someone in Texas.
+If you're in this situation right now, this post explains exactly who qualifies, what damages each person can claim, and how courts handle the split when multiple qualifying family members come forward. We also cover the situations that catch families off guard: common-law spouses, biological parents who weren't in the picture, and adult children who don't think they qualify.
+
+### Start Here: The Three Categories Texas Law Recognizes
+The Texas wrongful death statute, Texas Civil Practice & Remedies Code § 71.004, lists the people who can bring a wrongful death claim. The list is short and specific:
+- The surviving spouse
+- The deceased's children (biological or legally adopted)
+- The deceased's parents (biological or legally adoptive)
+That's it. The statute doesn't add grandparents, siblings, aunts, uncles, or stepfamily. If you don't fit one of those three categories by the strict legal definition, Texas law doesn't give you a path to wrongful death damages, regardless of your relationship in real life.
+Texas's wrongful death statute gives standing to exactly three groups. Everyone else, no matter how close, has no legal claim under it.
+This surprises a lot of families, especially in multi-generational Houston households where grandparents often co-raise grandchildren, or in blended families where stepparents and stepchildren have lived together for decades. The law doesn't account for emotional reality. It accounts for legal status.
+
+### Why Grandparents, Stepparents, and Siblings Are Excluded
+The exclusion isn't arbitrary. It reflects how the Texas Legislature originally wrote the statute, drawing a narrow circle around the people presumed to have the most direct financial and emotional dependency on the deceased.
+Grandparents don't qualify even when they raised the person who died. A grandmother in Harris County who raised her grandson from infancy has no wrongful death claim if he's killed at 25. His biological parents, though, even if they were absent for all 25 years, may still qualify. That outcome feels wrong to most people. It's still the law.
+Stepparents and stepchildren face the same wall. A stepparent who married the deceased's parent and lived with the family for twenty years has no claim under § 71.004. A stepchild the deceased raised from birth has no claim. Legal adoption is the only relationship that changes this. Once a stepparent legally adopts a child, that child becomes a legal child for all purposes, including wrongful death standing.
+Siblings are excluded entirely. An adult sibling who co-owned a business with the deceased, or who was their primary caretaker, cannot bring a wrongful death claim under Texas law. The statute simply doesn't reach them.
+
+### The Spouse: What "Surviving Spouse" Actually Means
+Texas is one of the states that recognizes common-law marriage, called an "informal marriage" under Texas Family Code § 2.401. A common-law spouse can qualify as a surviving spouse for wrongful death purposes, but only if the marriage can actually be proven.
+To establish a common-law marriage in Texas, three things must be true: the couple agreed to be married, they lived together in Texas as a married couple, and they represented to others that they were married. All three elements need to be established. A long-term relationship, even one with children and shared finances, doesn't automatically create a common-law marriage if the couple never held themselves out publicly as married.
+In practice, this becomes a contested issue. Insurance companies and defense lawyers often challenge common-law marriage claims hard. If you believe you were in a common-law marriage and your partner was killed, you'll need documentation: joint tax returns, shared accounts, statements from friends and family, any written references to the marriage. The burden falls on you to prove it existed.
+What about a spouse who was legally separated? Texas doesn't have legal separation as a formal status. If a divorce was not final at the time of death, the surviving spouse is still the legal spouse, and still has wrongful death standing, even if the relationship had effectively ended.
+
+### Children: Biological, Adopted, and the Stepchild Gap
+Biological children of the deceased qualify for wrongful death standing regardless of age. An adult child in their 50s has just as much legal standing as a toddler. The child doesn't need to have lived with the deceased, doesn't need to have been financially dependent, and doesn't need to have had a close relationship. Biological parentage is enough.
+Legally adopted children have identical standing to biological children. The adoption creates a full legal parent-child relationship, and that relationship controls for wrongful death purposes.
+Stepchildren, even those legally raised by the deceased, have no standing unless they were formally adopted. This gap catches families completely off guard. A man who married a woman with children, raised those children as his own for fifteen years, never legally adopted them, and is then killed in an accident on the Southwest Freeway has left those stepchildren with no wrongful death claim. His biological children from a previous relationship, whom he may barely know, have full standing.
+Children born outside of marriage qualify as the deceased's children, but paternity sometimes needs to be established. If the deceased was listed as the father on a birth certificate, that's usually sufficient. If paternity was never formally acknowledged, the child's representative may need to establish it through other evidence.
+
+### Parents: When Biological Parents Can Claim, Even Absent Ones
+The parents category is where outcomes feel most unjust to many families. Biological parents qualify under § 71.004 even if they were entirely absent from the deceased's life. A parent who abandoned their child at birth, never paid support, never maintained contact, and surfaces only after a wrongful death settlement becomes possible, that parent may still have legal standing under Texas law.
+Courts have discretion in how they allocate damages among claimants (more on that below), and juries can consider the actual relationship in awarding damages. But the threshold question of standing doesn't turn on the quality of the parent-child relationship. Biological parentage alone is the ticket in.
+Adoptive parents have full standing identical to biological parents. If a child was legally adopted, the adoptive parents qualify and the biological parents lose their standing. Adoption severs the legal relationship with biological parents for these purposes.
+Grandparents who legally adopted their grandchild, sometimes called a "grandparent adoption," qualify as the child's legal parents for wrongful death purposes. This is different from a grandparent simply raising a grandchild without formal adoption, which confers no standing at all.
+
+### How Damages Are Actually Divided
+When multiple qualifying family members exist, say a spouse and three adult children, Texas courts don't automatically split damages equally. Each claimant has an independent claim for their own losses.
+Each beneficiary can seek damages for:
+- Loss of financial support. what the deceased would have contributed economically
+- Loss of services. household work, childcare, and other practical contributions
+- Loss of companionship and society. the relational loss each person suffered
+- Mental anguish. the grief and emotional harm each person experienced
+A surviving spouse and young children will typically have different damage profiles than adult children who had already established independent households. A young widow with two small children will likely have significantly larger financial dependency claims than an adult son who lives out of state and was financially independent.
+When a wrongful death case goes to a jury in Harris County or any Texas court, the jury awards damages to each beneficiary separately based on the evidence presented about each person's specific loss. There's no formula. The spouse doesn't automatically get a share and children split the rest. Each person's circumstances drive their own recovery.
+Every qualifying beneficiary has an independent claim. What one person recovers doesn't automatically reduce what another recovers, but all claims arise from the same wrongful act and are typically resolved together.
+When cases settle rather than go to verdict, which is most of them, the allocation among beneficiaries becomes a negotiation among the family (and their attorneys). Texas courts retain oversight and must approve any wrongful death settlement that includes a minor child's share. That approval comes through the probate court or a guardianship proceeding, ensuring the minor's portion is protected.
+
+### The Survival Claim: A Separate Pot That Runs Through the Estate
+Wrongful death damages compensate the surviving family members for their losses. But Texas law also recognizes a separate "survival claim." This is a claim that belongs to the deceased person's estate, not to the beneficiaries personally.
+Under Texas Civil Practice & Remedies Code § 71.021, the survival claim covers what the deceased experienced and lost between the moment of injury and the moment of death: physical pain and suffering, medical expenses incurred before death, and lost earnings during that period.
+The survival claim passes through the estate and is distributed according to the will, or if there's no will, according to Texas intestacy law. This means someone who has no wrongful death standing (like a sibling or grandparent) could still receive survival claim proceeds if they're a named beneficiary under the will or if they inherit under intestacy rules.
+Families often mix up these two claims. The wrongful death claim belongs to the statutory beneficiaries personally. The survival claim belongs to the estate. They can run simultaneously, and in a serious case with significant pre-death suffering, the survival claim can be substantial on its own.
+
+### What Families in This Situation Need to Know Right Now
+If you've lost someone and you're trying to sort out who has standing and how damages would be divided, a few practical points matter immediately.
+First, the statute of limitations. Texas generally gives wrongful death claimants two years from the date of death to file suit, under Texas Civil Practice & Remedies Code § 16.003. That clock applies to all beneficiaries. Missing it means losing the claim entirely, regardless of your relationship to the deceased or the strength of the underlying case. See our earlier post on Texas wrongful death deadlines for the full breakdown.
+Second, all qualifying beneficiaries typically need to be part of the same proceeding. If some beneficiaries choose not to participate in the lawsuit, the estate's personal representative can file on their behalf after a 90-day waiting period under § 71.004(c). This matters when family members disagree about whether to pursue a claim at all.
+Third, being excluded from wrongful death standing doesn't mean you have zero role. A stepparent with no standing might still have information critical to the case, about the deceased's income, relationships, life plans. And if the deceased left a will that benefits them, the survival claim proceeds might flow their way through the estate.
+Finally, the actual allocation of a settlement among qualifying beneficiaries can become its own dispute. When a spouse and adult children disagree about how to divide proceeds, or when an absent biological parent asserts a claim that the family views as opportunistic, those disputes can delay resolution and reduce everyone's recovery. Getting an attorney involved early, before a settlement offer arrives, helps structure a process that protects all legitimate interests.
+Our wrongful death practice handles cases across Harris County, Fort Bend County, Montgomery County, and throughout the Houston metro. If you have questions about who qualifies in your specific family situation, a free case review is the right starting point. These fact patterns are rarely straightforward, and the wrong assumptions about standing can cost a family its entire claim.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
 
 ## Hurt in a Houston Construction Zone? Here's Who Can Be Held Liable Under Texas Law
 Source: https://nalawtx.com/blog/hurt-in-a-houston-construction-zone-who-can-be-liable
