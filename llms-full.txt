@@ -334,6 +334,7 @@ No fee unless we win. English · Español · Tiếng Việt.
 - What to Do in the First 24 Hours After a Houston Car Accident
 - Texas Personal Injury Statute of Limitations
 - Insurance Adjuster Tactics
+- Injured in a Store or on Someone Else's Property in Texas
 
 ## Texas dram shop law, and how it multiplies recovery.
 Source: https://nalawtx.com/guides/texas-dram-shop-law
@@ -528,6 +529,101 @@ No fee unless we win. English · Español · Tiếng Việt.
 - Texas Personal Injury Statute of Limitations
 - Insurance Adjuster Tactics
 - Texas Modified Comparative Fault
+
+## Hurt in a store or on someone's property? What Texas law asks.
+Source: https://nalawtx.com/guides/texas-premises-liability
+
+Quick answer: In Texas, a property owner is not automatically responsible because you were hurt on the property. Two questions decide most cases. The first is why you were there, because the owner's duty is different for a customer, a guest, and a trespasser. The second is what the owner knew. A store customer generally has to show that the store knew about the hazard, or that the hazard was there long enough that the store should have found it. That makes early evidence important: the incident report, the names of witnesses, and above all the store's video, which may be recorded over within weeks. The deadline to file suit is generally two years under Texas Civil Practice & Remedies Code §16.003, and claims against a city or other government body have much shorter notice deadlines.
+
+### Why you were there matters
+Texas law sorts people on property into three groups. The owner owes each group a different duty.
+
+#### Invitee: a customer
+An invitee is someone who enters with the owner's knowledge and for the benefit of both sides. A shopper in a grocery store is the usual example. The Texas Supreme Court described the category in Austin v. Kroger Texas, L.P., 465 S.W.3d 193 (Tex. 2015).
+An owner owes an invitee the highest duty. The owner must use reasonable care to protect against dangerous conditions the owner knew about or would have found by using reasonable care. In practice that means fixing the hazard or giving an adequate warning.
+
+#### Licensee: there with permission, for your own purposes
+A licensee is on the property with permission but not for a shared business purpose. Texas courts have generally treated social guests as licensees.
+The duty is lower. Under Sampson v. University of Texas at Austin, 500 S.W.3d 380 (Tex. 2016), the owner must not injure a licensee through willful, wanton, or grossly negligent conduct. The owner must also warn of or make safe a dangerous condition the owner actually knows about and the licensee does not. "Should have known" is not enough for a licensee. The owner must have actually known.
+
+#### Trespasser: there without any right to be
+Under Texas Civil Practice & Remedies Code §75.007, an owner owes a trespasser no duty of care, with one exception. The owner must not injure a trespasser "wilfully, wantonly, or through gross negligence."
+The same statute has a narrow rule for children. An owner can be liable when a child is hurt by a highly dangerous artificial condition, if the owner knew children were likely to come onto the land and the other conditions in the statute are met.
+
+### What a store customer has to prove
+The Texas Supreme Court set out four things an invitee must prove in Keetch v. Kroger Co., 845 S.W.2d 262 (Tex. 1992):
+1. The owner had actual or constructive knowledge of a condition on the premises.
+2. The condition posed an unreasonable risk of harm.
+3. The owner did not use reasonable care to reduce or eliminate the risk.
+4. That failure caused the injury.
+In store cases, the first one is usually the hardest.
+
+### What the owner must have known
+That you fell is not enough. That there was water on the floor is not enough either. You have to connect the hazard to what the store knew.
+In Wal-Mart Stores, Inc. v. Reece, 81 S.W.3d 812 (Tex. 2002), the Texas Supreme Court said a person who slips and falls can prove knowledge in one of three ways:
+The store put the substance on the floor.
+The store actually knew it was there.
+It is more likely than not that the condition was there long enough to give the store a reasonable chance to find it.
+The third way is the common one, and it turns on time. The court said there must be "some proof of how long the hazard was there before liability can be imposed." An employee standing near a spill does not prove it by itself. Without evidence of how long the hazard had been there, a nearby employee shows only that the store could have found it. It does not show that the store should have.
+The court repeated the point in 2026 in H-E-B, LP v. Peterson : "Absent temporal evidence of the duration the danger existed, the law does not charge a premises owner with constructive notice."
+So the useful evidence is whatever shows how long the hazard was there. Video of the aisle before the fall. Dirt, footprints, or cart tracks through a spill. A witness who saw it earlier. An employee who was told about it. Inspection or sweep logs.
+
+### Not every hazard counts
+The condition has to be unreasonably dangerous. Texas courts have turned away some common ones.
+Small pavement flaws. In United Supermarkets, LLC v. McIntire (Tex. 2022), a divot in a parking lot about three-quarters of an inch deep was held not unreasonably dangerous as a matter of law.
+Natural ice and mud. In Scott & White Memorial Hospital v. Fair, 310 S.W.3d 411 (Tex. 2010), the court held that ice that builds up naturally outdoors is not an unreasonably dangerous condition that supports a premises claim.
+Hazards that are open and obvious. Under Austin v. Kroger, an owner generally has no duty to warn an invitee about a hazard that is open and obvious or that the invitee already knows about. There are narrow exceptions.
+None of this means a claim is hopeless. It means the details of the hazard matter, and they need to be recorded before the hazard is cleaned up or repaired.
+
+### Report it before you leave
+If you can, tell a manager what happened before you go. Ask them to write an incident report.
+The report helps in plain ways. It fixes the date, the time, and the place. It shows the store was told that day. It often names the employees on duty.
+Stick to facts. Say what happened and what hurt. Do not guess about how long the hazard was there. Do not say you are fine if you are not sure.
+Ask for a copy. The store may say no. Write down the manager's name, the date, and the time either way.
+Take your own photos. The hazard, the area around it, any warning signs or the lack of them, and your shoes and clothes.
+Get witness names and phone numbers.
+See a doctor the same day if you can. The medical record ties your injury to the date.
+
+### Video: why time matters most
+Most stores have cameras. Video can show the one thing these cases turn on: how long the hazard was there before you fell. It can also be gone in weeks.
+The best-known Texas case on lost evidence is a store fall. In Brookshire Brothers, Ltd. v. Aldridge, 438 S.W.3d 9 (Tex. 2014), a man slipped in a grocery store. The store saved about eight minutes of video, starting just before he walked in and ending about a minute after he fell. The cameras recorded over the rest about a month later. When his lawyer asked for more footage almost a year after the fall, it no longer existed.
+The Texas Supreme Court used the case to set the rules for lost evidence. A duty to preserve evidence arises "only when a party knows or reasonably should know that there is a substantial chance that a claim will be filed and that evidence in its possession or control will be material and relevant to that claim." The trial judge decides whether evidence was wrongly destroyed. An instruction telling the jury about the missing evidence is allowed only in narrow cases. The court held that the jury in his case should not have been given that instruction, and it ordered a new trial.
+The practical lesson is to ask early and in writing. A letter that says a claim is being made, and asks the store to keep all video from every camera for a set number of hours before and after the fall, makes it hard for the store to say later that it did not know the footage mattered.
+Such a letter is called a preservation letter. It does not make the store hand the video over. That comes later, in a lawsuit. It is meant to keep the video from being erased in the meantime.
+
+### Your own share of fault
+The store will often say you were not watching where you were going. Texas uses proportionate responsibility. Under Texas Civil Practice & Remedies Code §33.001, you cannot recover if your share of responsibility is greater than 50 percent. If it is 50 percent or less, your damages are reduced by your percentage ( §33.012 ). Our comparative fault guide explains how this works.
+
+### Apartments and other rented property
+A landlord who keeps control of part of the property, such as stairs, walkways, or parking lots, owes a duty of reasonable care for that part. The Texas Supreme Court applied that rule to a tenant's guest who fell on an unlit common stairway in Parker v. Highland Park, Inc., 565 S.W.2d 512 (Tex. 1978).
+
+### Crime on the property
+As a general rule, a property owner has no duty to protect people from crimes committed by others. Under Timberwalk Apartments, Partners, Inc. v. Cain, 972 S.W.2d 749 (Tex. 1998), there is an exception when the owner knows or has reason to know of an unreasonable and foreseeable risk of harm. Courts look at earlier crimes on or near the property: how recent, how frequent, how similar, and how well known they were.
+
+### Government property
+Different rules apply when you are hurt on property owned by a city, a county, a school district, or the state.
+The duty is lower. Under Texas Civil Practice & Remedies Code §101.022, for an ordinary premises defect the government owes you only the duty a private owner owes a licensee, unless you paid to use the premises.
+Notice is due fast. Under §101.101, the government body must receive notice of the claim within six months of the incident. The statute also approves shorter notice periods in city charters. The City of Houston requires written notice within 90 days. The city's claims page explains how to file it.
+Parks and outdoor recreation. Under Texas Civil Practice & Remedies Code §75.002, a person using government land for recreation is generally owed only the duty owed to a trespasser.
+
+### The deadline
+Most Texas injury lawsuits must be filed within two years of the injury (§16.003). Our deadlines guide covers the exceptions, including the rules for children.
+In a premises case, two years is not the number to watch. The video may be gone in about a month. A city may need notice in 90 days.
+For more, see our premises liability page, our slip and fall page, and our article on falls at Houston grocery and big-box stores.
+
+### Frequently asked questions
+No. Under Keetch v. Kroger Co. (Tex. 1992), a customer must prove the store knew or should have known about the condition, that the condition posed an unreasonable risk of harm, that the store did not use reasonable care to reduce or eliminate the risk, and that this caused the injury.
+Under Wal-Mart Stores, Inc. v. Reece (Tex. 2002), you can show that the store put the substance on the floor, that the store actually knew it was there, or that it was more likely than not there long enough for the store to have a reasonable chance to find it. Evidence of how long the hazard was there is usually the key, which is why video and witnesses matter.
+Yes, if you can. Report what happened to a manager before you leave and ask for an incident report. Stick to the facts, do not guess about how long the hazard was there, and ask for a copy. The store may not give you one, so write down the manager's name, the date and the time.
+No Texas law sets one period for every store. In Brookshire Brothers, Ltd. v. Aldridge (Tex. 2014), the store's cameras recorded over footage after about a month. Ask in writing, as early as you can, for the store to keep all video from before and after the incident.
+Shorter deadlines apply. Under Texas Civil Practice & Remedies Code §101.101, a government body must receive notice of a claim within six months, and city charters can set shorter periods. The City of Houston requires written notice within 90 days. For an ordinary premises defect, the government also owes a lower duty under §101.022 unless you paid to use the premises.
+This guide is general information about Texas law, not legal advice for your specific case. Every case has different facts. For a free case-specific review, call (713) 842-9442 or start an online case review.
+
+#### Free case review.
+No fee unless we win. English · Español · Tiếng Việt.
+- Texas Modified Comparative Fault
+- Texas Personal Injury Statute of Limitations
+- Insurance Adjuster Tactics
 
 ## Texas personal injury deadlines, explained.
 Source: https://nalawtx.com/guides/texas-statute-of-limitations

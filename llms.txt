@@ -68,6 +68,7 @@ These are in-depth guides on Texas personal injury law, written by firm attorney
 - [Texas personal injury statute of limitations](https://nalawtx.com/guides/texas-statute-of-limitations.html): Civil Practice & Remedies Code §16.003, exceptions, government-entity notice requirements.
 - [Hit and run in Texas](https://nalawtx.com/guides/texas-hit-and-run.html): Duty to stop under Texas Transportation Code §§550.021-550.026, police reporting, uninsured motorist coverage and PIP when the driver is not found.
 - [Texas comparative fault — the 51% bar](https://nalawtx.com/guides/texas-comparative-fault.html): CPRC Chapter 33, how fault allocation works in Texas.
+- [Injured in a store or on someone else's property in Texas](https://nalawtx.com/guides/texas-premises-liability.html): Premises liability basics, invitee/licensee/trespasser, what the owner must have known, incident reports, video, government notice deadlines.
 - [How to read a Texas crash report (CR-3)](https://nalawtx.com/guides/how-to-read-texas-crash-report.html): Field-by-field walkthrough of the Texas Peace Officer's Crash Report, including contributing-factor codes.
 - [Insurance adjuster tactics](https://nalawtx.com/guides/insurance-adjuster-tactics.html): The seven most common insurance tactics and how to counter them.
 
