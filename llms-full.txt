@@ -2369,6 +2369,90 @@ It is difficult but not impossible. Because drivers are classified as independen
 Phase 2 means the driver's app is on and they are waiting for a ride request but have not yet accepted one. During this phase, Uber or Lyft's contingent liability coverage—at least $50,000 per person, $100,000 per accident, and $25,000 in property damage—only kicks in if the driver's personal insurance denies the claim or doesn't cover the loss. This phase generates the most insurance disputes.
 Uber and Lyft maintain detailed, timestamped logs showing when the app was opened, when a ride was accepted, and when a trip ended. Those records are obtainable through a personal injury lawsuit via the discovery process. If you were a passenger, screenshot your own trip history in the app immediately after the crash.
 
+## Houston School Bus Accidents: Why Suing the ISD Is Nothing Like Suing a Regular Driver
+Source: https://nalawtx.com/blog/houston-school-bus-accidents-suing-the-isd-vs-a-regular
+
+Texas led all U.S. states in school bus crashes in 2024, and Harris County is one of the most dangerous counties in the country. If your child was hurt on a school bus in Houston, the rules that apply to your claim are completely different from a standard car accident. Here's what your family needs to know before the clock runs out.
+By Vu Nguyen, Founder & Managing Partner · Updated December 1, 2026
+School buses are supposed to be safe. They're big, they're yellow, they're hard to miss. But in 2024, TxDOT recorded 2,480 school bus crashes across Texas. more than any other state in the country. Eleven people died. Ninety-three suffered serious injuries. Harris County, which includes Houston, tied for the highest number of fatal school bus crashes in the entire United States between 2013 and 2022.
+Those numbers are troubling on their own. What makes them more complicated is what happens after the crash. Specifically, the legal path that families have to follow when the bus belongs to a school district, a charter school, or a private contractor. That path looks almost nothing like a standard car accident claim in Texas. The deadlines are shorter, the damages are capped, and missing one procedural step can wipe out a valid claim entirely.
+
+### First: Who Actually Owned That Bus?
+The answer determines everything. Houston-area school buses don't all belong to the same kind of entity, and the type of operator controls which legal rules apply to your claim.
+Houston ISD, Katy ISD, Cy-Fair ISD, Spring Branch ISD, and other public school districts are governmental entities. When their bus driver causes a crash, the district is shielded by governmental immunity. In plain terms, that doctrine says you can't sue the government unless the government says you can. Texas allows limited exceptions to that immunity under the Texas Tort Claims Act (TTCA), but those exceptions come with hard caps on what you can recover and strict procedural rules you have to follow first.
+Charter schools are a gray area. Some Texas courts have treated them as governmental entities; others have not. The classification can affect whether the TTCA applies, and it's one of the first legal questions an attorney needs to analyze in a charter school bus case.
+Private bus contractors. companies hired by a district to run transportation. operate under ordinary tort rules. If a private operator's driver caused your child's injury, you generally file the same kind of negligence claim you'd file against any driver. No governmental immunity. No TTCA caps. The full range of Texas personal injury damages can apply.
+So before anything else: find out who owned and operated the bus. That single fact shapes every step that follows.
+
+### The TTCA Damage Cap. and Why It Matters
+Under the Texas Tort Claims Act, specifically Texas Civil Practice & Remedies Code § 101.023, a school district's total liability for a single person's injuries is capped at $100,000. For a single incident involving multiple injured people, the total cap is $300,000.
+That sounds like real money until you think about what a serious school bus injury actually costs. A child with a traumatic brain injury may need years of therapy, specialized schooling, and ongoing medical care. Surgery alone can exceed six figures. The gap between what an injury actually costs and what the TTCA lets you recover from an ISD can be enormous.
+The $100,000 TTCA cap applies per person, per occurrence. Not per injury, not per year of treatment. For families dealing with serious long-term harm, that ceiling hits fast.
+This is one reason identifying every responsible party matters so much. If a private bus company was operating under contract with an ISD, that company may not be protected by the TTCA. If a defective seat belt or roof structure contributed to the injury, the bus manufacturer could face a separate products liability claim, also not subject to the TTCA cap. A thorough investigation doesn't just establish fault. It can determine how much your family can realistically recover.
+
+### The 6-Month Notice Deadline. the Rule That Kills the Most Claims
+Here's the procedural rule that catches families off guard more than any other.
+Before you can file a lawsuit against a Texas school district under the TTCA, you must first send a formal written notice to the district. Under Texas Civil Practice & Remedies Code § 101.101, that notice must be delivered within six months of the incident. Miss it. by one day, by one week. and the district can move to dismiss your lawsuit entirely.
+Six months sounds like a long time. It isn't, once you account for how long it takes for injuries to fully present, for medical bills to accumulate, for a family to realize the district isn't going to voluntarily compensate them, and for an attorney to investigate and draft proper notice. Many families spend the first two or three months simply focused on their child's recovery. By the time they think about legal action, the window is half gone.
+Compare this to the standard Texas personal injury statute of limitations: two years from the date of injury under Texas Civil Practice & Remedies Code § 16.003. The TTCA notice deadline cuts that down to six months. Not for filing a lawsuit, but just for sending notice. The lawsuit itself still has to be filed within the two-year window, but notice must come first.
+If you're in the first weeks after a school bus crash in Houston or anywhere in Harris County, the most important thing you can do. after getting your child medical care. is talk to an attorney about that notice deadline. A free case review takes less time than the notice drafting will.
+
+### What the Notice Has to Say
+The TTCA doesn't just require that you send notice. It requires that the notice contain specific information. Under Texas law, the written notice should include:
+- A description of the incident: where it happened, when it happened, what occurred
+- A description of the injuries sustained
+- The damages being claimed
+- The name and address of the person making the claim
+An incomplete or vague notice can be treated as no notice at all. Courts have dismissed claims where families sent letters to the district that described the accident but didn't include damages information, or described the child's injuries without naming the claimant properly.
+There is a narrow exception: if the district had "actual notice" of the death or injury, meaning district employees personally observed the injury or were directly involved in the crash, the formal written notice requirement may be waived. But relying on the actual-notice exception is risky. The safer path is always a properly drafted written notice, sent before the six-month mark.
+
+### Proving Negligence Against a School District
+Governmental immunity doesn't protect a school district from every lawsuit. It only protects them from claims that fall outside the TTCA's waiver of immunity. The TTCA waives immunity for personal injury caused by the negligent use or operation of a motor vehicle by an employee acting within the scope of employment.
+In plain terms: if the district's bus driver caused the crash through negligent driving, the district's immunity is waived and you can sue. What counts as negligent driving? The same things that count in any crash: following too closely, running a red light, failing to yield, distracted driving, driving under the influence, inadequate training.
+What doesn't automatically waive immunity? Negligent maintenance decisions, failure to hire, failure to supervise, or policy choices the district made about bus routes or driver schedules. Those categories get complicated quickly, and courts draw lines that aren't always predictable. It's another reason these cases need an attorney who understands both traffic accident law and governmental entity litigation.
+
+#### Evidence That Matters Most in School Bus Crash Cases
+School buses operated by Texas public school districts often have onboard cameras, both forward-facing and interior. That footage can show exactly what the driver did in the seconds before impact, and it can show what happened to children inside the bus during and after the crash.
+Districts are not obligated to preserve that footage indefinitely. If you don't send a preservation demand quickly, the footage may be overwritten on a routine basis, often within 30 to 90 days. This is another reason early legal action matters. An attorney can send a spoliation letter. a formal demand that the district preserve all evidence. before anything disappears.
+Other evidence worth securing: the driver's employment file and training records, any prior complaints or incidents involving the driver, maintenance logs for the specific bus, the district's own accident report, and police crash reports from HPD or the Harris County Sheriff's Office depending on where the crash occurred.
+
+### What Houston Families Can Actually Recover
+Assuming you've met the notice requirements, identified proper defendants, and established negligence, Texas law allows recovery for a range of damages, subject to the caps when a governmental entity is involved.
+Economic damages include medical expenses (past and future), rehabilitation costs, lost earning capacity if the child faces long-term impairment, and any other out-of-pocket financial losses tied to the injury.
+Non-economic damages include pain and suffering, mental anguish, disfigurement, and physical impairment. These are harder to quantify, and they're subject to the same TTCA caps when the defendant is an ISD.
+Parents can sometimes recover damages of their own: the medical expenses they paid, and their own mental anguish if the injury to the child was severe. Texas law on parental bystander claims has specific requirements, and not every situation qualifies.
+When a child dies in a school bus crash, Texas wrongful death law applies, allowing close family members to pursue a separate claim. If you're in that situation, the rules around Texas wrongful death claims are worth understanding alongside the TTCA framework.
+
+### When the Bus Was Run by a Private Company
+Some Houston-area districts contract with private transportation companies to operate school buses. This is more common for special education routes, extracurricular trips, and supplemental transportation needs.
+When a private contractor is at the wheel, the TTCA caps and notice requirements generally don't apply. You're filing a standard negligence claim against a private business. That means:
+- No $100,000 per-person cap on damages
+- No six-month notice requirement before filing suit
+- The full two-year statute of limitations under Texas law
+- Potential corporate liability: the company can be liable for the driver's negligence, inadequate training, negligent hiring, and more
+Private transportation companies operating school routes in Texas are required to carry commercial auto insurance. Policy limits in commercial cases are almost always higher than a personal auto policy, which matters when injuries are severe.
+One important note: if the district retained control over the driver's route or schedule even though a private company nominally employed the driver, an argument can sometimes be made that the district shares liability. These "borrowed servant" or joint-employer theories are contested, but they're worth exploring when the evidence supports them.
+
+### Houston-Specific Considerations: Where These Crashes Happen
+Harris County covers over 1,700 square miles. School bus routes cross everything from residential neighborhoods in Katy and Pearland to major arterials like I-10, Beltway 8, and US-290. Morning drop-off traffic on roads like Westheimer, Bellaire Boulevard, and FM 1960 creates real hazards. The Texas Medical Center, Memorial Hermann, and Children's Memorial Hermann Hospital are all well within the Houston metro. The region's trauma infrastructure is strong, but reaching those resources after a school bus crash can involve long transport times from outlying communities like Humble, Pasadena, or Tomball.
+Crashes near school zones sometimes involve other motorists, not just the bus driver. Drivers are legally required to slow to 20 mph during certain hours under the Texas Transportation Code. If another vehicle struck the bus, that driver's insurance becomes a primary target, and the TTCA caps may not come into play at all because the injury was caused by a third party, not the district's employee.
+Not every school bus crash is primarily the district's fault. When another driver caused or contributed to the crash, your claim may be against that driver, not the ISD. No TTCA caps. No six-month notice requirement.
+
+### What to Do in the Days After a Houston School Bus Crash
+The steps your family takes in the first days after the crash can directly affect what you're able to recover. Here's what matters most:
+- Get medical care documented. Even if your child seems okay, have them evaluated. Some injuries, including concussions and spinal trauma, don't present obvious symptoms immediately. A same-day visit to a pediatric emergency department or urgent care creates a medical record tied to the incident date.
+- Get a copy of the police report. If HPD or the Harris County Sheriff's Office responded, request the crash report as soon as it's available. It documents the official initial findings, the vehicles involved, witness names, and the responding officer's preliminary assessment.
+- Photograph everything. The bus, the crash scene, your child's visible injuries, and anything else relevant. If other parents were present and took photos or video, ask for copies.
+- Write down what your child says. Children's accounts of what happened can fade or change over time. A contemporaneous note, written the same day, has more evidentiary value than a memory recounted months later.
+- Don't sign anything the district sends you. Schools and districts sometimes send communications to families after a crash. Some of those documents can include release language. Have an attorney review anything before you sign.
+- Contact an attorney before the six-month mark. This is the most critical step. The notice deadline under the TTCA doesn't pause while you're deciding what to do.
+
+### A Word About Talking to the District Directly
+After a school bus crash, the district's risk management office or its insurance carrier may contact your family. They may seem helpful. They may express concern for your child. They may also ask questions designed to gather information that limits the district's exposure.
+Recorded statements, written accounts, and conversations with district representatives can all be used to minimize or deny your claim later. This isn't unique to school districts. It's the same dynamic that plays out in every insurance claim. If you've read about the recorded statement trap, the same principles apply here: don't give a statement about fault or damages without an attorney present.
+The district's interest and your family's interest are not the same. Treat communications accordingly.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If your child was injured in a Houston school bus accident. whether the bus belonged to HISD, Katy ISD, Cy-Fair ISD, a charter school, or a private contractor. the specific facts of your case determine which rules apply and what your family can recover. Talk with a licensed attorney about those facts. Free case review here, or call (713) 842-9442.
+
 ## Houston set a traffic death record in 2024. What that means now.
 Source: https://nalawtx.com/blog/houston-traffic-deaths-2024-record
 
@@ -3289,6 +3373,11 @@ Source: https://nalawtx.com/blog/texas-contingency-fees-how-personal-injury-lawy
 
 Texas personal injury lawyers typically work on contingency, meaning you pay nothing upfront and nothing if you don't recover. Here's exactly how that works, what gets deducted from your settlement, and what questions to ask before you sign.
 By Vu Nguyen, Founder & Managing Partner · Updated December 1, 2026
+In almost every Texas personal injury case, you pay your lawyer nothing upfront and nothing in attorney fees if you don't recover money. Your attorney takes a percentage of your settlement or verdict, and also recoups case costs from your recovery. Understanding exactly how fees and costs are calculated before you sign is essential.
+- Texas personal injury lawyers commonly charge 33⅓% before a lawsuit is filed, rising to 40% or more if litigation begins.
+- Case costs like expert fees and filing fees are separate from attorney fees and can reach $50,000 or more in complex cases.
+- Whether costs are deducted before or after the attorney fee is calculated can meaningfully change what you take home.
+- Some contracts require you to repay advanced costs even if you recover nothing — read this section carefully before signing.
 You've been hurt. Maybe it was a crash on I-10 near Katy. Maybe you slipped in a Westheimer parking lot. You need a lawyer but you have no idea how you'd pay one. Your car is wrecked, you're missing work, and the bills are already coming in.
 Here's the short answer: in almost every Texas personal injury case, you don't pay your lawyer unless you recover money. That arrangement is called a contingency fee. It's the reason injured people in Houston can hire experienced attorneys without putting a single dollar down.
 But "no fee unless we win" is not the whole story. There are costs, percentages, and contract details that vary by firm and by case. This post walks through all of it, plainly, without the sales pitch.
@@ -3306,8 +3395,7 @@ There is no single fixed percentage under Texas law. Rates vary, but common stru
 - 45% or higher in some cases that go to trial or involve appeals
 Why does the percentage go up once a lawsuit is filed? Because the workload increases dramatically. Filing in Harris County District Court, conducting depositions, responding to discovery requests, preparing witnesses. that's a different scale of effort than negotiating directly with an adjuster.
 Some firms use a flat percentage regardless of stage. Others use a sliding scale. The percentage is negotiable in some cases, though for routine accident claims you're unlikely to see firms deviate much from the one-third standard.
-One important carve-out: medical malpractice cases in Texas are governed by stricter fee rules under Texas Civil Practice & Remedies Code § 74.152, which caps contingency fees in those cases at a specific sliding scale. If your injury involves a hospital or physician's negligence, ask your attorney specifically about the fee structure. It's different from a standard car accident claim.
-Note for reviewer: The citation "Texas Civil Practice & Remedies Code § 74.152" in the paragraph immediately above this comment does not appear in the approved Statute Reference list. Please verify that this section number is correct and that it accurately governs contingency fee caps in Texas medical malpractice cases before this post is published.
+One important carve-out: medical malpractice cases involve additional complexity, including Chapter 74's caps on noneconomic damages, that can affect how a case is valued and how fees are structured in practice. Texas does not impose a statutory cap or sliding scale on contingency fees in medical malpractice cases, but the economics of those cases differ from a standard car accident claim. If your injury involves a hospital or physician's negligence, ask your attorney specifically about the fee structure and how Chapter 74's damages limits may affect your recovery.
 
 ### The Part Nobody Explains Up Front: Case Costs
 The attorney fee percentage is only part of what comes out of your recovery. There are also case costs, sometimes called litigation expenses, and this is where many clients are caught off guard.
@@ -3371,6 +3459,12 @@ Personal injury attorneys offer free consultations because the contingency model
 Use the consultation. Bring your accident report, your medical records if you have them, and your questions. A good consultation should leave you with a clear picture of how the firm works, what your case involves, and what the realistic path forward looks like, even before you decide to hire anyone.
 You can request a free case review here, or call (713) 842-9442. There's no obligation and no pressure. The goal is for you to have enough information to make a good decision, whatever that decision turns out to be.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+A contingency fee means your attorney only gets paid if you recover money. If the case settles or you win at trial, your lawyer takes an agreed percentage of that recovery. If the case produces nothing, your lawyer earns nothing in attorney fees.
+There is no single fixed percentage under Texas law. Common structures are 33⅓% if the case settles before a lawsuit is filed, 40% once a lawsuit is filed, and 45% or higher for cases that go to trial or involve appeals. Medical malpractice cases involve additional complexity under Chapter 74 — including caps on noneconomic damages — that can affect how fees are structured in practice, so ask your attorney specifically about the fee arrangement if your injury involves a hospital or physician's negligence.
+Most Texas personal injury firms charge no attorney fee if there is no recovery. However, case costs are a separate matter — some contracts require you to repay advanced expenses even if you recover nothing, while others only collect costs if there is a recovery. Read your contract carefully and ask your attorney to explain what happens if the case produces zero recovery.
+Case costs are the actual out-of-pocket expenses your attorney advances to build your case, such as filing fees, expert witness fees, medical record retrieval, and deposition costs. They are separate from the attorney fee percentage. Whether costs are deducted before or after the attorney fee is calculated affects how much money you actually take home.
 
 ## Texas Distracted Driving Laws and Your Injury Claim: What Houston Victims Need to Know About Negligence Per Se
 Source: https://nalawtx.com/blog/texas-distracted-driving-laws-your-injury-claim
