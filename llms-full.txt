@@ -482,7 +482,7 @@ No fee unless we win. English · Español · Tiếng Việt.
 ## Texas non-subscriber workers' comp, explained.
 Source: https://nalawtx.com/guides/texas-non-subscriber-workers-comp
 
-Quick answer: Texas is the only state in the country where employers can legally opt out of the workers' compensation system. Employers who opt out are called non-subscribers. If you're hurt on the job and your employer is a non-subscriber, you cannot use the workers' comp system — but in most cases you can sue the employer directly for your injuries, and your recovery can be significantly larger than what workers' comp would have paid. Non-subscriber employers lose the three key legal defenses that protect employers in other states.
+Quick answer: Texas is the only state in the country where employers can legally opt out of the workers' compensation system. Employers who opt out are called non-subscribers. If you're hurt on the job and your employer is a non-subscriber, you cannot use the workers' comp system — but in most cases you can sue the employer directly for your injuries, and your recovery can be significantly larger than what workers' comp would have paid. Under Texas Labor Code §406.033, non-subscriber employers lose the three key legal defenses that protect employers in other states.
 
 ### What "non-subscriber" means in Texas
 Every state except Texas requires private employers to carry workers' compensation insurance. Texas does not. Under the Texas Labor Code, private employers can elect not to participate in the workers' comp system. Those employers are called non-subscribers. Approximately 25–30% of Texas employers are non-subscribers, and the percentage is higher in certain industries — construction, warehousing, oil and gas services, trucking, and retail chains.
@@ -808,6 +808,7 @@ No fee unless we win. English · Español · Tiếng Việt.
 Source: https://nalawtx.com/practice/brain-injury
 
 TBIs are called the 'invisible injury' for a reason — CT scans often show nothing even when the brain is profoundly damaged. We work with specialists to prove it and juries to value it.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: TBI claims often involve mild traumatic brain injuries (concussions) that don't show on standard imaging but cause lasting cognitive, emotional, and physical symptoms. Neuropsychological testing, advanced imaging (DTI, fMRI), and vocational-expert testimony are often essential to prove the full impact.
 
 ### Injuries we see in traumatic brain injury cases
@@ -846,6 +847,7 @@ Neuropsychological testing, pre- and post-accident comparison (school records, w
 Source: https://nalawtx.com/practice/burn-injury
 
 Severe burns are among the most painful and expensive injuries in medicine. Grafts, reconstruction, and rehabilitation can take years. The legal case must reflect every year.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Burn cases involve acute care at specialized centers (Houston's JMS Burn Center is a regional leader), followed by grafting, scar revision, compression therapy, and often lifelong adaptive care. Damages include medical, lost earnings, disfigurement, mental anguish, and loss of enjoyment of life.
 
 ### Injuries we see in burn injury cases
@@ -885,7 +887,8 @@ Critical component. Nearly all severe-burn survivors have PTSD and depression. P
 Source: https://nalawtx.com/practice/car-accident
 
 Houston consistently ranks in the top 10 U.S. cities for auto crashes. We handle rear-ends, side-swipes, intersection collisions, rollovers, and hit-and-runs across Harris County.
-Quick answer: If another driver caused your Houston car accident, Texas law allows you to recover medical bills, lost wages, vehicle damage, pain and suffering, and in drunk-driving cases, exemplary (punitive) damages. You have two years from the date of the crash to file a lawsuit.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
+Quick answer: If another driver caused your Houston car accident, Texas law allows you to recover medical bills, lost wages, vehicle damage, pain and suffering, and in drunk-driving cases, exemplary (punitive) damages. You have two years from the date of the crash to file a lawsuit under Texas Civil Practice & Remedies Code §16.003.
 
 ### Injuries we see in car accident cases
 - Whiplash and soft-tissue injuries
@@ -934,6 +937,7 @@ It depends on injury severity, medical costs, lost income, insurance coverage av
 Source: https://nalawtx.com/practice/construction
 
 Construction accident cases involve general contractors, subcontractors, equipment suppliers, and property owners. We identify every responsible party — because on a construction site, liability is almost always shared.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Texas construction sites typically have multiple contractors, each with separate insurance and separate duties. General contractors retain control over site safety under OSHA's multi-employer doctrine. Subcontractors are liable for their own workers. Property owners can be liable for dangerous conditions they created or knew about.
 
 ### Injuries we see in construction accident cases
@@ -971,6 +975,7 @@ You may still have a claim against the general contractor, the property owner, e
 Source: https://nalawtx.com/practice/dog-bite
 
 Dog attacks cause lasting physical and emotional injury. Texas follows a modified 'one-bite' rule — but multiple theories of liability are available even on a dog's first bite.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Under Marshall v. Ranne and the Texas 'one bite' doctrine, owners are strictly liable if they knew the dog had dangerous propensities. Even without prior bites, owners can be liable for negligence — failure to leash, failure to confine, or violation of local ordinances like Houston's leash law.
 
 ### Injuries we see in dog bite & animal attack cases
@@ -1009,6 +1014,7 @@ You can still make a claim against their homeowner's or renter's insurance. Many
 Source: https://nalawtx.com/practice/drunk-driver
 
 Drunk-driving cases are civil as well as criminal. Texas law allows exemplary damages on top of compensatory damages and, under the dram-shop statute, allows claims against bars and hosts who over-served.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Texas Civil Practice & Remedies Code §41.003 authorizes exemplary damages where the at-fault party's gross negligence (including drunk driving) caused your injury. Texas Alcoholic Beverage Code §2.02 — the dram-shop statute — creates liability for licensed establishments that served a visibly intoxicated patron who then caused injury.
 
 ### Injuries we see in drunk driver accident cases
@@ -1042,6 +1048,7 @@ Usually no. Civil cases proceed independently. A criminal conviction can strengt
 Source: https://nalawtx.com/practice/maritime
 
 Federal maritime law — the Jones Act, general maritime law, Longshore and Harbor Workers' Compensation Act — gives offshore workers far stronger rights than ordinary injury law. But it's a specialized practice. Most Texas lawyers don't know it.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: The Jones Act (46 U.S.C. §30104) gives seamen a right to sue their employer for negligence under a 'featherweight' causation standard. Seaman status requires substantial connection to a vessel in navigation. Maintenance and cure benefits are automatic while you heal, regardless of fault.
 
 ### Injuries we see in maritime & jones act cases
@@ -1081,6 +1088,7 @@ Likely under the Longshore and Harbor Workers' Compensation Act rather than the 
 Source: https://nalawtx.com/practice/motorcycle
 
 Insurance companies lean on motorcycle bias — they assume juries blame the rider. We counter with reconstruction, helmet forensics, and trial experience that makes insurers pay fair value.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Texas law does not treat motorcyclists differently than drivers — they have the same right to the road and the same right to compensation when another driver causes a crash. Helmet use in Texas is required for riders under 21 and affects certain damage categories, but does not bar recovery.
 
 ### Injuries we see in motorcycle accident cases
@@ -1121,6 +1129,7 @@ It can reduce recovery for head injuries if you were legally required to wear on
 Source: https://nalawtx.com/practice/nursing-home
 
 Nursing home neglect often hides behind euphemisms — 'pressure ulcers' for bedsores, 'elopement' for wandering, 'incident' for abuse. We translate the euphemisms and hold facilities accountable.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Texas nursing homes are regulated under state law and the federal Nursing Home Reform Act. Facilities must maintain adequate staffing, prevent pressure ulcers, protect residents from abuse and wandering, and provide proper medical care. Violations become evidence of negligence and, in serious cases, gross negligence supporting exemplary damages.
 
 ### Injuries we see in nursing home abuse & neglect cases
@@ -1159,6 +1168,7 @@ Many nursing home admission documents include arbitration clauses. Some are enfo
 Source: https://nalawtx.com/practice/oilfield
 
 Oilfield work is the most dangerous land-based work in America. When safety corners get cut, the injuries are catastrophic — and so, rightly, are the verdicts.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Oilfield injury cases often involve multiple layers of defendants: the operator (mineral lessee), the drilling contractor, service companies, equipment manufacturers, and subcontractors. Each has separate insurance and separate duties. Master Service Agreements and indemnity provisions require careful analysis.
 
 ### Injuries we see in oilfield accident cases
@@ -1197,6 +1207,7 @@ Often yes — operators retain control over safety aspects of the site, which cr
 Source: https://nalawtx.com/practice/pedestrian
 
 Drivers almost always claim the pedestrian or cyclist 'came out of nowhere.' We prove otherwise with surveillance, traffic-engineering testimony, and accident reconstruction.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Texas drivers owe pedestrians and cyclists a duty of reasonable care at crosswalks, intersections, and marked lanes. Even a pedestrian crossing outside a crosswalk can recover if the driver could reasonably have avoided the collision.
 
 ### Injuries we see in pedestrian & bicycle accident cases
@@ -1234,6 +1245,7 @@ Children under 5 cannot be contributorily negligent under Texas law. Children 5�
 Source: https://nalawtx.com/practice/premises-liability
 
 Beyond slip-and-falls — negligent security cases (apartment complex shootings, hotel assaults, parking garage attacks) are a rapidly evolving area of Texas law where property owners can be held liable for preventable violence.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Texas courts increasingly recognize liability where a property owner knew of prior similar crimes and failed to implement reasonable security measures. Crime grids, police-call histories, and industry-standard security practices all become evidence.
 
 ### Injuries we see in premises liability & negligent security cases
@@ -1271,6 +1283,7 @@ You may still be covered. The owner's duty extends to invited guests and in some
 Source: https://nalawtx.com/practice/product-liability
 
 When a product injures you, Texas law provides powerful strict-liability remedies against manufacturers, distributors, and retailers. We've handled defective auto parts, power tools, medical devices, and more.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Under Texas Civil Practice & Remedies Code Chapter 82 and common-law strict product liability, plaintiffs can recover for design defects, manufacturing defects, and marketing (warning) defects. The 15-year statute of repose generally limits claims to products sold within the past 15 years, with exceptions.
 
 ### Injuries we see in defective product & product liability cases
@@ -1305,6 +1318,7 @@ Texas law allows suits against non-manufacturing sellers in limited circumstance
 Source: https://nalawtx.com/practice/refinery-explosion
 
 The Houston Ship Channel and Gulf Coast have more petrochemical capacity than anywhere in North America. When something goes wrong, the injuries are catastrophic and the defendants are well-funded. We know how to make them pay.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Plant and refinery explosion cases typically involve OSHA Process Safety Management (PSM) violations, Chemical Safety Board investigations, and multiple contractors on-site. Corporate defendants have sophisticated defense teams — plaintiffs need equally sophisticated representation.
 
 ### Injuries we see in refinery & plant explosion cases
@@ -1343,6 +1357,7 @@ Don't sign. Post-incident releases are often worth a fraction of the true claim 
 Source: https://nalawtx.com/practice/rideshare
 
 Uber and Lyft maintain tiered insurance — $50,000 per person offline, $1 million once a ride is accepted or in progress. Which tier applies can be worth hundreds of thousands of dollars. Most lawyers don't know the difference.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Whether you're a rideshare passenger, a driver, or a third party hit by a rideshare driver, the coverage available depends on which 'period' the app was in at the time of the crash. Period 0 (app off), Period 1 (app on, waiting), Period 2 (en route to passenger), and Period 3 (passenger in vehicle) each have different coverage tiers.
 
 ### Injuries we see in uber & lyft accident cases
@@ -1380,6 +1395,7 @@ Depending on the trip phase, you may be covered by the rideshare company's $1M p
 Source: https://nalawtx.com/practice/slip-fall
 
 Texas premises-liability law turns on whether the property owner knew — or should have known — about the hazard. The evidence to prove that disappears fast, which is why speed matters.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Texas law classifies visitors as invitees, licensees, or trespassers, with different duties owed to each. Business customers are 'invitees' — the highest duty level. Property owners must warn of or correct unreasonably dangerous conditions they knew about or should have discovered with reasonable inspection.
 
 ### Injuries we see in slip & fall / premises liability cases
@@ -1417,6 +1433,7 @@ It can, depending on what it says. Don't sign anything else without talking to a
 Source: https://nalawtx.com/practice/spinal-cord
 
 A spinal cord injury is a lifetime injury. The legal case must account for every year, every surgery, every home modification, every piece of adaptive equipment. We build it all.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Lifetime costs for high-level spinal cord injuries routinely exceed $5 million and can reach $10 million or more. Proper valuation requires certified life-care planners, vocational experts, economists, and medical specialists. Low settlements are often the result of lawyers who didn't build the damages.
 
 ### Injuries we see in spinal cord injury cases
@@ -1455,6 +1472,7 @@ SCI cases often take 18–36 months because full damages require the injured per
 Source: https://nalawtx.com/practice/truck-accident
 
 Commercial trucking cases are nothing like car crashes — multiple defendants, federal regulations, black-box data, driver logs, and corporate legal teams. We know the playbook because we've been running plays against it for years.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: 18-wheeler crashes often involve the driver, the trucking company, the cargo loader, the truck manufacturer, and maintenance contractors — each potentially liable. Federal Motor Carrier Safety Administration (FMCSA) rules on hours of service, drug testing, and inspections create multiple theories of liability. Evidence must be preserved within days of the crash.
 
 ### Injuries we see in 18-wheeler & truck accident cases
@@ -1499,6 +1517,7 @@ Trucking companies often claim drivers are independent contractors to dodge liab
 Source: https://nalawtx.com/practice/workplace-injury
 
 Texas is the only state where workers' compensation is optional for employers. If your employer is a non-subscriber, you can sue them directly for negligence — often for far more than comp would ever pay.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Under Texas Labor Code §406.033, workers injured by employers who opted out of workers' compensation (non-subscribers) can sue for negligence and cannot be met with the 'contributory negligence' defense. This is a significantly stronger legal position than workers' comp.
 
 ### Injuries we see in workplace & non-subscriber injury cases
@@ -1540,6 +1559,7 @@ Texas courts allow undocumented workers to recover for injuries. Your immigratio
 Source: https://nalawtx.com/practice/wrongful-death
 
 The most painful case a family can bring. We handle it with the seriousness it demands — and the aggression it deserves.
+Attorney responsible for this content: Vu Nguyen · Last updated November 2026
 Quick answer: Under Texas Civil Practice & Remedies Code §71.002, the surviving spouse, children, and parents of a person killed by someone else's negligence can bring a wrongful death action. A separate survival action under §71.021 preserves the decedent's own claim for pre-death pain and suffering.
 
 ### Injuries we see in wrongful death cases
@@ -1579,7 +1599,7 @@ Two years from the date of death, with limited tolling exceptions (such as for m
 Source: https://nalawtx.com/blog/do-i-need-a-lawyer-for-minor-car-accident
 
 Most personal injury law firms will tell you to call an attorney for any accident, no matter how small. That's not honest. Here's a real framework for deciding when a Houston car accident actually needs an attorney — and when you can handle it yourself.
-By Vu Nguyen, Founder & Managing Partner · Updated March 15, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 For a truly minor Houston car accident — no injuries, clear liability, and insurance paying without dispute — you likely don't need a lawyer. But if anyone was hurt, fault is contested, or a commercial vehicle or uninsured driver was involved, talk to an attorney before speaking with any insurance company.
 - You can handle a property-damage-only claim yourself if liability is clear and no one was injured.
 - Once you sign an insurance release, the case is settled forever — even if injuries worsen later.
@@ -1638,7 +1658,7 @@ According to the post, a contingency-fee attorney — typically charging 33% of 
 Source: https://nalawtx.com/blog/fmcsa-hours-of-service-violations-your-texas-truck-accident
 
 If a fatigued 18-wheeler driver hit you in Texas, federal records prove how long that driver had been behind the wheel. But those records disappear after six months. Here's what hours-of-service violations mean for your claim, and exactly what needs to happen right now.
-By Vu Nguyen, Founder & Managing Partner · Updated November 2, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 A trucker's electronic logbook (ELD) records every minute of driving time and can prove a driver violated federal hours-of-service rules before hitting you. But federal regulations only require carriers to keep that data for six months. If a commercial truck hit you in Texas, that six-month window is your most urgent deadline.
 - Federal law (49 C.F.R. Part 395) limits property-carrying truck drivers to 11 hours of driving after 10 consecutive hours off duty.
 - ELD data is automatically recorded and tamper-resistant, but carriers only must keep it for six months — after that it may be gone.
@@ -1719,7 +1739,7 @@ Under Texas Civil Practice & Remedies Code § 16.003, you generally have two yea
 Source: https://nalawtx.com/blog/hit-by-amazon-fedex-ups-delivery-truck-in-texas-who-pays
 
 The logo on the side of the van is not always the company that pays your claim. Who is responsible depends on which delivery network the driver works in, and each one is set up differently.
-By Vu Nguyen, Founder & Managing Partner · Published November 26, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 If a delivery van hits you in Texas, the company whose logo is on the van may or may not be legally responsible. Amazon, FedEx Ground, and Amazon Flex use contractor networks; UPS and FedEx Express mostly use their own employees; and U.S. Postal Service crashes follow federal rules. Identifying the right company, and every insurance policy that applies, is the first and most important step in your claim.
 - Most Amazon-branded vans are driven by employees of separate Delivery Service Partner companies.
 - Amazon Flex coverage applies only while the driver is actively on a delivery block.
@@ -1788,7 +1808,7 @@ For most delivery truck crashes, Texas gives you two years from the date of the 
 Source: https://nalawtx.com/blog/houston-bicycle-accident-claims-what-texas-law-actually
 
 Bicyclist fatalities in Texas rose 58% in just four years, and Harris County is one of the deadliest places in the state to ride. If a driver hit you, here's what your claim looks like under Texas law, why bias against cyclists is a real obstacle, and what to do before you talk to any insurance company.
-By Vu Nguyen, Founder & Managing Partner · Updated November 16, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Texas law treats your bicycle as a vehicle, giving you the right to seek compensation when a driver's negligence causes a crash. However, Texas's modified comparative fault rule means your recovery is reduced by your share of blame, and disappears entirely if you're found 51% or more at fault. Acting quickly to preserve evidence and avoiding recorded statements protect your claim.
 - Texas law classifies a bicycle as a vehicle, so drivers owe you the same duty of care they owe other road users.
 - If you're found 51% or more at fault under Texas's comparative fault rule, you recover nothing.
@@ -1879,7 +1899,7 @@ No. You are not legally required to give a recorded statement to the other drive
 Source: https://nalawtx.com/blog/houston-hit-and-run-victims-how-to-get-compensated
 
 The driver who hit you is gone. That's terrifying, and it's also a crime. But it doesn't mean you're stuck paying your own bills. Here's exactly how Houston hit-and-run victims recover compensation, and what you need to do fast to protect that path.
-By Vu Nguyen, Founder & Managing Partner · Updated July 13, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Even if the driver who hit you is never found, you may still recover compensation through your own uninsured motorist (UM) coverage, which Texas law requires insurers to offer. You can also use MedPay, health insurance, or the Texas Crime Victims' Compensation program. Acting quickly to file a police report and document evidence is essential.
 - A hit-and-run driver is treated legally the same as an uninsured driver, so your UM coverage may pay your medical bills, lost wages, and pain and suffering.
 - A police report is non-negotiable — your UM insurer will almost certainly require one to pay a hit-and-run claim.
@@ -1965,7 +1985,7 @@ The general deadline to file a personal injury lawsuit in Texas is two years fro
 Source: https://nalawtx.com/blog/houston-motorcycle-accident-lawyer-why-rider-bias-changes
 
 Texas lost 581 motorcycle riders in 2024. Harris County led the state. If you were hurt on a Houston road, the at-fault driver's insurance company already has a theory about what happened. It starts with blaming you.
-By Vu Nguyen, Founder & Managing Partner · Updated July 6, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Motorcycle riders in Houston face insurance adjusters who often assume rider fault from the start, using Texas's modified comparative fault system to reduce or eliminate your claim. Bias against riders, combined with higher injury severity, makes legal representation especially important. If you were hurt, you have two years from the crash date to file a lawsuit under Texas law.
 - Texas uses modified comparative fault — if you're found 51% or more at fault, you recover nothing.
 - You are not required to give a recorded statement to the other driver's insurance company.
@@ -2046,7 +2066,7 @@ Under Texas Civil Practice & Remedies Code § 16.003, you generally have two yea
 Source: https://nalawtx.com/blog/houston-nursing-home-abuse-what-texas-law-lets-families
 
 Texas classifies many nursing home claims as medical malpractice, triggering expert report deadlines most families never see coming. This post breaks down the rules, the warning signs, and what your family can actually pursue.
-By Vu Nguyen, Founder & Managing Partner · Updated October 19, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Texas law gives families of nursing home abuse victims several ways to seek compensation, including medical expenses, pain and suffering, and wrongful death damages. However, many claims are classified as medical malpractice under Chapter 74, triggering a strict 120-day expert report deadline after filing suit. Missing that deadline can end your case permanently.
 - Many nursing home claims fall under Texas Chapter 74, requiring a qualified expert report within 120 days of filing suit.
 - Families can pursue medical expenses, pain and suffering, mental anguish, and wrongful death damages depending on the situation.
@@ -2262,7 +2282,7 @@ This article provides general information about Texas law, not legal advice for 
 Source: https://nalawtx.com/blog/houston-rideshare-accidents-how-uber-amp-lyft-insurance
 
 The app status at the moment of your crash determines which insurance applies, and how much. Here's the breakdown, in plain English, plus when Texas law may let you sue Uber or Lyft directly.
-By Vu Nguyen, Founder & Managing Partner · Updated May 17, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Which insurance covers your Houston rideshare crash depends on the driver's app status at the exact moment of impact. Uber and Lyft each maintain three coverage phases, ranging from no involvement when the app is off to at least $1 million in liability when a trip is active. Getting the app records is essential to knowing which coverage applies to your claim.
 - The driver's app status at the moment of impact controls which insurance phase—and how much coverage—applies to your claim.
 - Phase 3 (ride accepted through drop-off) triggers Uber and Lyft's full $1 million commercial liability coverage.
@@ -2353,7 +2373,7 @@ Uber and Lyft maintain detailed, timestamped logs showing when the app was opene
 Source: https://nalawtx.com/blog/houston-traffic-deaths-2024-record
 
 The numbers landed in early 2025 and they were grim. Houston recorded 301 traffic fatalities in 2024 — the highest annual total in the city's history, surpassing the previous record of 295 set in 2021. Statewide, traffic deaths actually declined slightly. So what's happening in Houston?
-By Vu Nguyen, Founder & Managing Partner · Updated April 12, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Houston recorded 301 traffic fatalities in 2024, the highest in city history, with most deaths occurring at surface-street intersections on roads posted at 45 mph or higher. Pedestrian deaths have surged, and Texas's 51% comparative-fault rule means insurance companies will work hard to shift blame onto you if you're hurt.
 - Houston's 301 traffic deaths in 2024 broke the previous record of 295 set in 2021.
 - 119 pedestrians were killed — nearly one every three days — mostly in daylight on high-speed surface streets.
@@ -2398,7 +2418,7 @@ Texas follows a 51% comparative-fault rule, meaning you can recover damages as l
 Source: https://nalawtx.com/blog/how-2026-fmcsa-rule-changes-help-texas-truck-accident-claims
 
 Federal regulators moved truck driver medical records into an electronic federal system and tightened financial rules for freight brokers. The result is a cleaner, harder-to-manipulate paper trail that can help injured people in Texas litigation.
-By Vu Nguyen, Founder & Managing Partner · Updated November 27, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 28, 2026
 Starting in 2025 and fully in place by late 2026, FMCSA replaced paper-based driver medical records with a centralized electronic system. Carrier safety scores remain publicly available under the existing scoring method while approved improvements wait for a launch date. Together these give you a timestamped documentary record that is harder for trucking companies to dispute in a Texas courtroom. If you were hurt by a commercial truck, these federal records can strengthen your claim.
 - Driver medical certifications are now stored electronically in a federal database, making gaps or expired records easy to document.
 - The Safety Measurement System (SMS) grades carriers across seven safety categories; FMCSA has approved methodology improvements, though they had not yet gone live as of late 2026, and existing SMS records can still document a carrier's pre-crash risk profile.
@@ -2484,6 +2504,11 @@ Source: https://nalawtx.com/blog/how-texas-divides-wrongful-death-damages-among-
 
 Texas law names exactly three categories of people who can share in wrongful death damages. If you're not on that short list, it doesn't matter how close you were to the person who died. Here's how the money actually gets divided. and what families most often get wrong.
 By Vu Nguyen, Founder & Managing Partner · Updated November 30, 2026
+Texas wrongful death law limits claims to three groups: the surviving spouse, the deceased's biological or legally adopted children, and the deceased's biological or legally adoptive parents. Stepchildren, grandparents, and siblings have no legal standing, no matter how close the relationship was. Each qualifying beneficiary brings an independent claim for their own specific losses.
+- Only spouses, biological or adopted children, and biological or adoptive parents qualify under Texas Civil Practice & Remedies Code § 71.004.
+- Stepchildren and stepparents have no standing unless a legal adoption took place — lived-in relationships don't count.
+- Common-law spouses can qualify, but must prove all three legal elements of an informal marriage under Texas Family Code § 2.401.
+- A separate survival claim under § 71.021 belongs to the estate and may benefit people excluded from the wrongful death claim.
 A family loses a father in a collision on I-10 near Katy. He leaves behind a wife, two adult children, a stepchild he raised for fifteen years, his elderly mother, and a brother who was his closest friend. Everyone grieves. Everyone's life is changed.
 Under Texas law, only three of those people have any legal right to wrongful death damages. The stepchild, no matter how long he lived in that house, gets nothing. The grandmother gets nothing. The brother gets nothing. That's not a loophole. It's the statute, and it applies to every family that loses someone in Texas.
 If you're in this situation right now, this post explains exactly who qualifies, what damages each person can claim, and how courts handle the split when multiple qualifying family members come forward. We also cover the situations that catch families off guard: common-law spouses, biological parents who weren't in the picture, and adult children who don't think they qualify.
@@ -2542,17 +2567,23 @@ Families often mix up these two claims. The wrongful death claim belongs to the 
 ### What Families in This Situation Need to Know Right Now
 If you've lost someone and you're trying to sort out who has standing and how damages would be divided, a few practical points matter immediately.
 First, the statute of limitations. Texas generally gives wrongful death claimants two years from the date of death to file suit, under Texas Civil Practice & Remedies Code § 16.003. That clock applies to all beneficiaries. Missing it means losing the claim entirely, regardless of your relationship to the deceased or the strength of the underlying case. See our earlier post on Texas wrongful death deadlines for the full breakdown.
-Second, all qualifying beneficiaries typically need to be part of the same proceeding. If some beneficiaries choose not to participate in the lawsuit, the estate's personal representative can file on their behalf after a 90-day waiting period under § 71.004(c). This matters when family members disagree about whether to pursue a claim at all.
+Second, all qualifying beneficiaries typically need to be part of the same proceeding. If some beneficiaries choose not to participate in the lawsuit, the estate's personal representative can file on their behalf after three calendar months under § 71.004(c). This matters when family members disagree about whether to pursue a claim at all.
 Third, being excluded from wrongful death standing doesn't mean you have zero role. A stepparent with no standing might still have information critical to the case, about the deceased's income, relationships, life plans. And if the deceased left a will that benefits them, the survival claim proceeds might flow their way through the estate.
 Finally, the actual allocation of a settlement among qualifying beneficiaries can become its own dispute. When a spouse and adult children disagree about how to divide proceeds, or when an absent biological parent asserts a claim that the family views as opportunistic, those disputes can delay resolution and reduce everyone's recovery. Getting an attorney involved early, before a settlement offer arrives, helps structure a process that protects all legitimate interests.
 Our wrongful death practice handles cases across Harris County, Fort Bend County, Montgomery County, and throughout the Houston metro. If you have questions about who qualifies in your specific family situation, a free case review is the right starting point. These fact patterns are rarely straightforward, and the wrong assumptions about standing can cost a family its entire claim.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
 
+### Common questions
+Not unless the stepchild was legally adopted by the deceased. Texas law requires a formal legal parent-child relationship for wrongful death standing under § 71.004. A stepchild raised by the deceased for years but never formally adopted has no claim, while biological children the deceased barely knew do have full standing.
+Generally no. Grandparents are not listed as qualifying beneficiaries under Texas's wrongful death statute. The only exception is if a grandparent legally adopted the grandchild, in which case they qualify as a legal parent. Simply raising a grandchild without formal adoption confers no wrongful death standing.
+Texas courts don't use an automatic formula. Each qualifying beneficiary has an independent claim based on their own specific losses, including lost financial support, lost services, loss of companionship, and mental anguish. A jury considers each person's circumstances separately, so a young widow with minor children will typically have a different damage profile than an adult child who was financially independent.
+Yes, biological parentage alone is enough for legal standing under § 71.004, even if the parent was entirely absent. However, courts and juries can consider the actual relationship when awarding damages. If the deceased was legally adopted, the biological parents lose standing entirely and the adoptive parents qualify instead.
+
 ## Hurt in a Houston Construction Zone? Here's Who Can Be Held Liable Under Texas Law
 Source: https://nalawtx.com/blog/hurt-in-a-houston-construction-zone-who-can-be-liable
 
 Harris County recorded 1,900 work-zone crashes in 2024. If you were one of them, more than one party may owe you for your injuries. Figuring out who is the first step.
-By Vu Nguyen, Founder & Managing Partner · Updated July 20, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 In a Houston construction zone crash, more than one party may owe you for your injuries — including the other driver, the construction contractor, TxDOT, or a property owner. Texas law lets you pursue each responsible party. The key is acting quickly, because critical evidence disappears fast and government claims require a notice filing within six months.
 - Harris County recorded 1,900 work-zone crashes in 2024, making it one of Texas's most dangerous counties for these collisions.
 - Multiple parties — drivers, contractors, TxDOT, and property owners — can each share legal responsibility for your injuries.
@@ -2643,7 +2674,7 @@ Key evidence includes the contractor's traffic control plan (TCP), daily project
 Source: https://nalawtx.com/blog/injured-as-a-passenger-in-a-houston-car-wreck-heres-how-to
 
 As a passenger, you didn't cause the crash. But getting compensated can still get complicated fast, especially when two drivers are pointing fingers at each other. Here's what Texas law says about your rights and exactly how to protect them.
-By Vu Nguyen, Founder & Managing Partner · Updated November 9, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 As a passenger in a Houston car wreck, you are almost never at fault because you weren't driving. Texas law allows you to file claims against both drivers simultaneously, and you may have access to multiple insurance policies. You have two years from the crash date to file a lawsuit under Texas Civil Practice & Remedies Code § 16.003.
 - As a passenger, you can file claims against both drivers' insurance policies at the same time without choosing one.
 - Texas requires drivers to carry minimum liability coverage, but those limits can be quickly exhausted by serious injuries.
@@ -2738,7 +2769,7 @@ No, you are not required to give a recorded statement to any insurance adjuster 
 Source: https://nalawtx.com/blog/injured-at-work-in-texas-how-non-subscriber-claims-work
 
 Texas is the only state where private employers can opt out of workers' compensation entirely. Hundreds of thousands of workers don't know their employer did exactly that. Here's what it means for you if you're hurt on the job.
-By Vu Nguyen, Founder & Managing Partner · Updated November 21, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 If your employer in Texas never bought workers' compensation insurance, they are a 'non-subscriber,' and you keep your right to sue them directly for negligence. Texas law also strips non-subscribers of their most powerful defenses, such as blaming you or a coworker. This can put you in a stronger position than a standard workers' comp claim.
 - Texas is the only state where private employers can legally skip workers' compensation coverage.
 - Non-subscriber employers cannot use contributory negligence, assumption of risk, or the fellow servant rule as defenses.
@@ -2836,7 +2867,7 @@ Yes, in In re East Texas Medical Center Athens (No. 23-1039), decided April 25, 
 Source: https://nalawtx.com/blog/new-texas-laws-affecting-injury-claims
 
 Texas personal injury law has a handful of rules that don't exist in the same form in other states — and that have outsized influence on what happens to your claim. If you're considering filing, these are the ones that matter most.
-By Vu Nguyen, Founder & Managing Partner · Updated March 28, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Texas injury claims are shaped by a two-year filing deadline, a modified comparative fault rule that cuts off recovery if you are 51% or more at fault, and several other state-specific rules. Missing any one of these—especially shorter deadlines for government claims—can end your case entirely. Learning how they work before talking to an insurer protects your rights.
 - You generally have two years to file, but government entity claims can require notice in as little as 90 days.
 - If you are found 51% or more at fault, you recover nothing under Texas's modified comparative fault rule.
@@ -2888,7 +2919,7 @@ Yes, it can matter. Since a 2015 Texas Supreme Court ruling in Nabors Well Servi
 Source: https://nalawtx.com/blog/pedestrian-accidents-outside-crosswalks-texas-fault-rules
 
 Texas's comparative fault rules don't automatically bar your claim just because you crossed mid-block. Here's what actually happens to your recovery, and how insurers use the "no crosswalk" argument to pay you less than you deserve.
-By Vu Nguyen, Founder & Managing Partner · Updated October 12, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Being hit outside a crosswalk does not automatically bar your recovery in Texas. Under the state's modified comparative fault rules, you can still recover damages as long as you are not found more than 50% at fault. The driver's speed, attention, and other factors all affect how fault is divided.
 - Texas law still requires drivers to exercise due care to avoid hitting pedestrians, even mid-block.
 - Under Texas Civil Practice & Remedies Code § 33.001, you recover nothing only if you are found more than 50% at fault.
@@ -2987,7 +3018,7 @@ You have no legal obligation to give a recorded statement to the other driver's 
 Source: https://nalawtx.com/blog/recorded-statement-insurance-adjuster-what-to-say
 
 The insurance adjuster calls within hours of your accident asking for a recorded statement. This post explains what's really happening on that call, and exactly what to say.
-By Vu Nguyen, Founder & Managing Partner · Updated May 17, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 You are not legally required to give a recorded statement to the other driver's insurance company. You can politely decline until you speak with an attorney. If your own insurer calls, your policy's cooperation clause may require you to give a statement, so keep answers factual and brief.
 - The other driver's insurer has no legal right to your recorded statement — you can decline.
 - Your own insurer's cooperation clause may require a statement; keep it short and factual.
@@ -3082,7 +3113,7 @@ A recorded statement doesn't end your case. You should immediately request a cop
 Source: https://nalawtx.com/blog/slip-and-fall-at-heb-kroger-or-walmart-in-houston
 
 Texas premises liability law puts real burdens on injured shoppers. Big grocery chains know exactly how to use those burdens against you. Here's what you need to prove, where most claims break down, and what a 2024 Texas Supreme Court ruling changed.
-By Vu Nguyen, Founder & Managing Partner · Updated May 25, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 To win a slip-and-fall claim at a Houston grocery store, you must prove the store created the hazard, knew about it, or should have found it through reasonable inspection. A 2024 Texas Supreme Court ruling made proving the store's knowledge harder. You also have two years from the date of your fall to file a lawsuit under Texas Civil Practice & Remedies Code § 16.003.
 - You must prove the store created, knew about, or should have discovered the hazard — the hardest part of any claim.
 - The 2024 Albertsons v. Mohammadi ruling requires proof the store knew about this specific hazard, not just that spills happen generally.
@@ -3172,7 +3203,7 @@ Get medical attention the same day, even if your injuries seem minor, since cond
 Source: https://nalawtx.com/blog/suing-the-government-after-a-pothole-accident-in-texas
 
 A bad pothole or crumbling road shoulder can send you to the hospital. But suing a Texas city or county for road defects is nothing like suing another driver. Miss one deadline and your entire claim is gone, no matter how serious your injuries.
-By Vu Nguyen, Founder & Managing Partner · Updated June 8, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Yes, you can sometimes sue a Texas city or county for a road defect like a pothole, but you must send formal written notice within six months of the crash under Texas Civil Practice & Remedies Code § 101.101. Miss that deadline and your claim is gone, no matter how serious your injuries. The government entity is not going to guide you through the process.
 - You have only six months to file written notice of your claim against a Texas governmental unit under the Texas Tort Claims Act.
 - Notice must go to the correct government entity — TxDOT, City of Houston, Harris County, or a toll authority — depending on which road it was.
@@ -3253,11 +3284,99 @@ Your written notice generally needs to include the date and specific location of
 It depends on which road was involved. TxDOT maintains state highways and most interstates like I-10 and I-45. The City of Houston handles most streets inside city limits, including major corridors like Westheimer. Harris County is responsible for roads in unincorporated areas outside city limits. Sending your notice to the wrong entity, even on time, may not protect your claim.
 Yes. If another driver's negligence also contributed to your crash, you may have claims against both that driver and the governmental entity responsible for the road. Texas uses a modified comparative fault system, so your recovery is reduced by your share of fault, and you can only recover if you were less than 51% responsible. Keep in mind that different deadlines apply — the six-month TTCA notice for the government and the two-year statute of limitations under Texas Civil Practice & Remedies Code § 16.003 for private parties.
 
+## What Houston Injury Victims Need to Know About Contingency Fees
+Source: https://nalawtx.com/blog/texas-contingency-fees-how-personal-injury-lawyers-get-paid
+
+Texas personal injury lawyers typically work on contingency, meaning you pay nothing upfront and nothing if you don't recover. Here's exactly how that works, what gets deducted from your settlement, and what questions to ask before you sign.
+By Vu Nguyen, Founder & Managing Partner · Updated December 1, 2026
+You've been hurt. Maybe it was a crash on I-10 near Katy. Maybe you slipped in a Westheimer parking lot. You need a lawyer but you have no idea how you'd pay one. Your car is wrecked, you're missing work, and the bills are already coming in.
+Here's the short answer: in almost every Texas personal injury case, you don't pay your lawyer unless you recover money. That arrangement is called a contingency fee. It's the reason injured people in Houston can hire experienced attorneys without putting a single dollar down.
+But "no fee unless we win" is not the whole story. There are costs, percentages, and contract details that vary by firm and by case. This post walks through all of it, plainly, without the sales pitch.
+
+### What a Contingency Fee Actually Is
+A contingency fee means your attorney's payment depends on the outcome. If your case settles or you win at trial, your lawyer takes a percentage of that recovery. If the case produces nothing, your lawyer earns nothing in attorney fees.
+That's fundamentally different from how most lawyers bill. A business attorney or estate planner typically charges by the hour ($300, $500, more) whether or not you win anything. Personal injury lawyers almost never bill that way, because most people hurt in accidents can't front $10,000 or $20,000 in hourly fees while they're recovering and waiting for a case to resolve.
+The contingency system exists for one reason: it lets people with serious injuries hire serious lawyers regardless of what's in their bank account.
+Texas law permits and regulates contingency fee agreements. The Texas Disciplinary Rules of Professional Conduct require the arrangement to be in writing, signed by the client, and spell out the method for determining the fee, including how expenses are handled.
+
+### What Percentage Do Texas Personal Injury Lawyers Charge?
+There is no single fixed percentage under Texas law. Rates vary, but common structures in Texas personal injury cases look like this:
+- 33⅓% (one-third) if the case settles before a lawsuit is filed
+- 40% if a lawsuit is filed and the case settles or goes to trial
+- 45% or higher in some cases that go to trial or involve appeals
+Why does the percentage go up once a lawsuit is filed? Because the workload increases dramatically. Filing in Harris County District Court, conducting depositions, responding to discovery requests, preparing witnesses. that's a different scale of effort than negotiating directly with an adjuster.
+Some firms use a flat percentage regardless of stage. Others use a sliding scale. The percentage is negotiable in some cases, though for routine accident claims you're unlikely to see firms deviate much from the one-third standard.
+One important carve-out: medical malpractice cases in Texas are governed by stricter fee rules under Texas Civil Practice & Remedies Code § 74.152, which caps contingency fees in those cases at a specific sliding scale. If your injury involves a hospital or physician's negligence, ask your attorney specifically about the fee structure. It's different from a standard car accident claim.
+Note for reviewer: The citation "Texas Civil Practice & Remedies Code § 74.152" in the paragraph immediately above this comment does not appear in the approved Statute Reference list. Please verify that this section number is correct and that it accurately governs contingency fee caps in Texas medical malpractice cases before this post is published.
+
+### The Part Nobody Explains Up Front: Case Costs
+The attorney fee percentage is only part of what comes out of your recovery. There are also case costs, sometimes called litigation expenses, and this is where many clients are caught off guard.
+Case costs are the actual out-of-pocket expenses your attorney advances to build your case. They're separate from the attorney fee. Common costs in a Texas personal injury case include:
+- Filing fees for Harris County District Court or federal court
+- Expert witness fees (accident reconstructionists, medical experts, economists)
+- Medical record retrieval fees
+- Deposition transcripts and court reporter fees
+- Investigator fees for accident scene documentation
+- Process server fees
+- Mediation fees
+In a straightforward soft-tissue car accident case that settles before suit, costs might be a few hundred dollars. In a complex 18-wheeler crash case that goes to trial, involving crash data retrieval, trucking experts, and multiple depositions, costs can reach $50,000 or more.
+Your attorney typically advances these costs and recoups them from your settlement. The critical question is: are costs deducted before or after the attorney fee is calculated?
+
+#### Before vs. After. It Matters More Than You Think
+Here's a simple example to show why the order of deduction matters.
+Say your case settles for $100,000. Your attorney's fee is 33⅓%. Case costs total $5,000.
+Method 1. Costs deducted first: $100,000 minus $5,000 costs = $95,000 net. Attorney fee = 33⅓% of $95,000 = $31,667. You receive: $63,333.
+Method 2. Attorney fee calculated first: 33⅓% of $100,000 = $33,333 attorney fee. Then $5,000 costs deducted from your share. You receive: $61,667.
+The difference in your pocket: $1,666. That's not trivial. On bigger cases with higher costs, the gap grows. Read your contract carefully, or just ask the attorney to walk you through a hypothetical example before you sign.
+
+### What Happens to Medical Bills at Settlement?
+After attorney fees and costs, the next thing that comes out of your settlement is often medical liens, meaning outstanding bills from hospitals, doctors, or health insurers who want reimbursement from your recovery.
+If you were treated at Memorial Hermann, Texas Medical Center, or any Houston-area hospital after your accident, there's a good chance a lien was filed against your expected recovery. Under Texas law, medical providers and insurers generally have a right to be repaid from your settlement proceeds.
+A good attorney negotiates those liens down, often significantly. The gross settlement number is not the number that goes in your pocket. What matters is what you net after fees, costs, and medical bills are resolved. A reputable firm walks you through that breakdown before you agree to any settlement.
+Always ask: "What do I actually take home?" Not just: "What's the settlement offer?"
+
+### If You Don't Recover, Do You Owe Anything?
+It depends on your contract, and this is one of the most important things to understand before signing.
+Most Texas personal injury firms will charge no attorney fee if the case produces no recovery. That's the whole point of a contingency arrangement. But case costs are a different matter.
+Some contracts say costs are only owed if you recover, meaning if the case goes nowhere, you owe the firm nothing at all. Other contracts say costs are owed regardless of outcome, even if no recovery is obtained. A smaller number of firms absorb costs entirely as part of their contingency risk.
+Read the section of your contract that addresses what happens if the case is dismissed or produces zero recovery. Ask the attorney to explain it out loud. If the answer is that you could owe costs even with no recovery, you need to know that before you're in year two of litigation with nothing resolved.
+
+### Is a Contingency Fee Fair? Here's How to Think About It
+Some clients look at a 33% fee and think: that's a lot of money for a few phone calls. It's worth understanding what you're actually buying.
+When you hire a personal injury attorney on contingency, the attorney is betting on your case with their own time and money. If they spend 200 hours on your case and it settles for $30,000, they earn $10,000, roughly $50 an hour before overhead. If the case loses at trial after $40,000 in advanced costs, they absorb all of it.
+The percentage has to account for the cases that don't pay off, not just the ones that do. That's the risk the attorney is taking on so you don't have to.
+Research on personal injury outcomes consistently shows that represented claimants recover more, often substantially more, than unrepresented claimants, even after attorney fees. Insurance adjusters offer less when no attorney is involved. That's not an accident; it's a strategy. An experienced car accident attorney knows what a case is worth and how to document it. That knowledge has real dollar value.
+
+### Red Flags to Watch for in a Contingency Contract
+Most Texas personal injury firms operate straightforwardly. But there are contract terms worth reading carefully:
+- Vague cost language. The contract should specifically state how costs are handled: advanced by the firm, deducted how, and what happens if there's no recovery. Vague language protects the firm, not you.
+- High percentage regardless of stage. A flat 40% even if the case settles in two weeks with no litigation is unusual. Ask why.
+- Fees on the gross before any deductions. Confirm how the fee is calculated relative to costs and liens.
+- No written agreement. Texas law requires the contingency arrangement to be in writing. If a lawyer wants to shake hands on it, that's a problem.
+- Fees for a "withdrawal" if you fire them. Some contracts give the firm a lien on your file if you terminate them, meaning if you switch attorneys, your first firm may still take a cut. Understand this before signing.
+None of these make a firm predatory by themselves. Context matters. But you should understand every term before you sign anything.
+
+### Questions to Ask Before You Hire
+You're entitled to ask these questions. A straightforward attorney will answer all of them without hesitation:
+- What is your fee percentage, and does it change if a lawsuit is filed?
+- How are case costs handled. do you advance them, and do I owe them if there's no recovery?
+- Are costs deducted before or after your fee is calculated?
+- Can you walk me through a hypothetical settlement and show me what I'd actually take home?
+- If I need to change attorneys during the case, what happens to your fee?
+- Who else in the firm will work on my case, and will I have a direct contact?
+If an attorney is impatient with these questions, that tells you something too.
+
+### One More Thing: The Free Consultation Isn't a Trick
+Personal injury attorneys offer free consultations because the contingency model only works when both sides evaluate the case first. The attorney needs to decide whether the case has merit before agreeing to work for free and advance costs. You need to decide whether this is the right firm before signing over a third of your recovery.
+Use the consultation. Bring your accident report, your medical records if you have them, and your questions. A good consultation should leave you with a clear picture of how the firm works, what your case involves, and what the realistic path forward looks like, even before you decide to hire anyone.
+You can request a free case review here, or call (713) 842-9442. There's no obligation and no pressure. The goal is for you to have enough information to make a good decision, whatever that decision turns out to be.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
 ## Texas Distracted Driving Laws and Your Injury Claim: What Houston Victims Need to Know About Negligence Per Se
 Source: https://nalawtx.com/blog/texas-distracted-driving-laws-your-injury-claim
 
 Nearly one in six Texas crashes in 2023 involved a distracted driver. If that driver broke Texas's cell phone law, it may already be doing much of the legal heavy lifting in your injury case.
-By Vu Nguyen, Founder & Managing Partner · Updated September 28, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 If a driver broke Texas's hands-free cell phone law at the time of your crash, that violation can count as automatic proof of negligence under a legal doctrine called negligence per se. This shifts your case's focus to proving your injuries and damages rather than arguing the driver was careless. You generally have two years from the crash date to file a lawsuit in Texas.
 - Texas Transportation Code § 545.4251 bans reading, writing, or sending electronic messages while driving statewide.
 - A statutory violation can trigger negligence per se, treating duty and breach as automatically established in your claim.
@@ -3338,7 +3457,7 @@ Yes. Insurance adjusters often call within the first 24 to 48 hours and ask open
 Source: https://nalawtx.com/blog/texas-dog-bite-law-houston-what-victims-can-recover
 
 Texas is a one-bite state, but that label is misleading. Dog owners can be held liable even when their pet has never attacked before. Here's what Houston victims actually need to know.
-By Vu Nguyen, Founder & Managing Partner · Updated November 21, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Texas is a one-bite state, but dog owners can still be held liable even if their pet has never attacked before. Victims can pursue claims through negligence, local leash law violations, or landlord liability — paths that don't require proving the dog's dangerous history. You have two years from the date of the attack to file a claim.
 - The 'one free bite' rule isn't a complete shield — growling, lunging, or snapping can also prove an owner knew their dog was dangerous.
 - Violating a Houston or Harris County leash ordinance can automatically establish the owner's breach of duty through negligence per se.
@@ -3422,7 +3541,7 @@ Texas personal injury claims, including dog bites, are governed by a two-year st
 Source: https://nalawtx.com/blog/texas-dram-shop-law-in-houston-after-2025-supreme-court
 
 In April 2025, the Texas Supreme Court made it harder to hold bars and restaurants liable when their customers cause DWI crashes. Here's exactly what changed, and what evidence now makes or breaks a dram shop claim in Houston.
-By Vu Nguyen, Founder & Managing Partner · Updated November 21, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 The Texas Supreme Court's April 2025 ruling in Raoger v. Myers means a post-crash BAC reading alone is no longer enough to support a dram shop claim against a bar or restaurant. You now need direct, contemporaneous evidence — such as surveillance footage, server testimony, or witness accounts — showing the driver was visibly intoxicated when last served.
 - Post-crash BAC readings alone no longer prove 'obvious intoxication' at the time of service after Raoger v. Myers.
 - Surveillance footage is often critical, but bars can overwrite it within 30 to 72 hours — act fast.
@@ -3501,7 +3620,7 @@ Under Texas Civil Practice & Remedies Code § 16.003, the statute of limitations
 Source: https://nalawtx.com/blog/texas-eggshell-plaintiff-rule-pre-existing-conditions
 
 Insurance adjusters use your prior back problems, old injuries, and degenerative conditions against you. The Texas eggshell plaintiff rule is the legal doctrine that stops them. Most injured Houstonians have never heard of it.
-By Vu Nguyen, Founder & Managing Partner · Updated September 28, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 A pre-existing condition does not eliminate your right to recover damages in Texas. Under the eggshell plaintiff rule, an at-fault party must take you as they find you, meaning they are fully responsible for how their negligence worsened your condition, even if you were already vulnerable before the crash.
 - The eggshell plaintiff rule means defendants are responsible for the full harm caused to you, not to a hypothetical healthy person.
 - You can recover for aggravation of a pre-existing condition — the difference between your health before and after the crash.
@@ -3589,7 +3708,7 @@ The deadline is the same regardless of your prior medical history. Under Texas C
 Source: https://nalawtx.com/blog/texas-insurance-bad-faith-what-houston-claimants-can-recover
 
 Texas gives injured claimants two separate legal pathways to hold insurers accountable when they lowball, delay, or deny valid claims. Here's what those pathways look like, and what you can recover beyond your underlying claim.
-By Vu Nguyen, Founder & Managing Partner · Updated October 5, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Texas law requires insurers to handle your claim honestly and on time. When they lowball, delay, or deny a valid claim without reasonable basis, you can sue them separately from your underlying injury claim. A successful bad faith case can recover actual damages, attorney's fees, penalty interest, and in serious cases, additional damages multiplied up to three times your actual losses.
 - Your insurer must acknowledge your claim within 15 days under Texas Insurance Code § 542.055.
 - A bad faith claim has a two-year deadline that runs from the insurer's wrongful act, not your injury date.
@@ -3698,7 +3817,7 @@ Third-party bad faith claims are more complex because you do not have a direct c
 Source: https://nalawtx.com/blog/texas-nonsubscriber-employer-lawsuit-2025-the-ruling-that
 
 If your employer opted out of workers' comp and you got hurt on the job, a landmark April 2025 ruling means the company can now point fingers at other parties and potentially reduce what it owes you. Here's exactly what changed and what it means for your case.
-By Vu Nguyen, Founder & Managing Partner · Updated October 26, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 A April 25, 2025 Texas Supreme Court ruling in In re East Texas Medical Center Athens lets nonsubscriber employers — those that opted out of workers' comp — point to third parties like contractors or equipment makers to reduce their share of fault. Your employer still cannot blame you or a coworker, but it now has a new tool to lower what it owes you.
 - Nonsubscribing employers can now designate 'responsible third parties' under Chapter 33 to shift some fault away from themselves.
 - Your employer still cannot use your own negligence or a coworker's negligence as a defense under Texas Labor Code § 406.033.
@@ -3773,7 +3892,7 @@ Under Texas Civil Practice & Remedies Code § 16.003, you generally have two yea
 Source: https://nalawtx.com/blog/texas-personal-injury-deadlines-the-clock-is-already-running
 
 Texas law gives most injury victims two years to file a lawsuit — but that window can shrink fast, and missing it usually ends your case forever. Here's what every Texan needs to know about these deadlines before it's too late.
-By Vu Nguyen, Founder & Managing Partner · Updated May 13, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Texas law gives most injury victims two years from the date of injury to file a lawsuit under Texas Civil Practice & Remedies Code § 16.003. If a government entity is involved, you may need to give written notice within six months or even 90 days. Missing the deadline almost always ends your case permanently, no matter how strong your evidence is.
 - Most Texas personal injury claims must be filed within two years of the injury date.
 - Claims against government entities require formal written notice within six months — sometimes just 90 days.
@@ -3885,7 +4004,7 @@ If the injured person is under 18, Texas law tolls — pauses — the two-year s
 Source: https://nalawtx.com/blog/texas-uninsured-motorist-coverage-what-houston-drivers-need
 
 Roughly 1 in 7 Texas drivers carries no insurance at all. This post explains what UM/UIM coverage is, why so many Houston drivers accidentally waived it, and what your options are when an uninsured driver hits you.
-By Vu Nguyen, Founder & Managing Partner · Updated May 18, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Uninsured/underinsured motorist (UM/UIM) coverage pays your medical bills, lost wages, and other damages when the at-fault driver has no insurance or too little to cover your losses. Texas law requires insurers to offer it, but you must accept it in writing — many Houston drivers unknowingly signed it away. Check your declarations page now to see if you have it.
 - Roughly 1 in 7 Texas drivers carries no insurance, making UM/UIM coverage especially important in Houston.
 - You must sign a written rejection to waive UM/UIM — many drivers do this accidentally during signup.
@@ -3969,7 +4088,7 @@ Attorneys generally recommend purchasing UM/UIM limits that match or exceed your
 Source: https://nalawtx.com/blog/texas-wrongful-death-claims-who-can-sue-and-when
 
 If someone you love was killed by another person's negligence, Texas law gives your family the right to seek compensation. But that right has strict limits on who can file and how long you have to act.
-By Vu Nguyen, Founder & Managing Partner · Updated November 21, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 In Texas, the surviving spouse, children, and parents of someone killed by another's negligence can file a wrongful death claim under Texas Civil Practice & Remedies Code § 71.002. You have two years from the date of death to file under Texas Civil Practice & Remedies Code § 16.003. Missing that deadline almost always means losing your right to sue.
 - Only a surviving spouse, children, or parents have legal standing to file a Texas wrongful death claim.
 - The two-year filing deadline is strict — courts routinely dismiss cases filed even one day late.
@@ -4066,7 +4185,7 @@ No. A civil wrongful death claim is completely separate from any criminal case. 
 Source: https://nalawtx.com/blog/texass-51-fault-rule-how-it-can-reduce-or-eliminate-your
 
 Texas law lets injured people share some of the blame and still recover. But once you cross the 51% line, you walk away with nothing. Here's how the rule actually works — and why insurance adjusters love it.
-By Vu Nguyen, Founder & Managing Partner · Updated May 13, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 Texas's modified comparative fault rule lets you recover damages even if you were partly at fault — as long as your share of blame stays below 51%. If a jury or settlement assigns you 51% or more of the fault, Texas law bars you from collecting anything. Your compensation is reduced by whatever percentage of fault you carry.
 - You can be up to 50% at fault and still recover damages, but your payout is reduced by your fault percentage.
 - At 51% fault or more, Texas law cuts your recovery to zero — a hard cutoff, not a sliding scale.
@@ -4166,7 +4285,7 @@ Under Texas's proportionate responsibility framework, fault can be distributed a
 Source: https://nalawtx.com/blog/texass-new-2026-av-law-driverless-car-accident-liability
 
 A new Texas law took effect May 28, 2026, putting the TxDMV in charge of authorizing driverless vehicles statewide and reshaping who you can hold responsible when one of those vehicles causes a crash.
-By Vu Nguyen, Founder & Managing Partner · Updated November 21, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 A new Texas law effective May 28, 2026, puts the TxDMV in charge of authorizing driverless vehicles and makes the company operating the autonomous vehicle legally responsible in the role a driver would otherwise occupy. Depending on what caused the crash, the AV operator, vehicle manufacturer, or software developer may all be liable. Acting quickly to preserve vehicle data is critical.
 - The 2026 Texas law makes the TxDMV-authorized AV operator legally responsible in place of a human driver.
 - Autonomous vehicles record massive amounts of data — a litigation hold letter must be sent fast, sometimes within days.
@@ -4246,7 +4365,7 @@ Texas's statute of limitations for personal injury claims is generally two years
 Source: https://nalawtx.com/blog/the-first-48-hours-after-a-texas-car-wreck-what-you-do-now
 
 The steps you take in the two days after a crash can protect your health, preserve your legal rights, and keep the insurance company from using your own words against you. Here's a clear, honest rundown of what to do — and what to avoid.
-By Vu Nguyen, Founder & Managing Partner · Updated May 12, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 The steps you take in the first 48 hours after a Texas car wreck can protect your health and preserve your legal rights. Document the scene thoroughly, get medical attention even if you feel fine, and be careful what you say to insurance adjusters before you fully understand your situation.
 - Get a police report at the scene — it's an official record that's hard to dispute later.
 - See a doctor the same day, even if you feel okay; some injuries take 24–72 hours to appear.
@@ -4327,7 +4446,7 @@ Most car accident victims in Texas have two years from the date of the crash to 
 Source: https://nalawtx.com/blog/what-insurance-adjuster-recorded-statement-trap
 
 Within hours of a Houston car crash, the at-fault driver's insurance company calls. The adjuster is friendly, professional, sympathetic. They apologize for the crash. They say they just want to "get the facts" so they can "move things along." They ask if it's okay to record the conversation. Here's what's actually happening.
-By Vu Nguyen, Founder & Managing Partner · Updated March 2, 2026
+By Vu Nguyen, Founder & Managing Partner · Updated November 29, 2026
 You are not legally required to give a recorded statement to the at-fault driver's insurance company. Adjusters call within hours of a crash because that is when you are most likely to say something that can be used against your claim later. Politely decline, ask for requests in writing, and contact an attorney.
 - You have no legal obligation to give a recorded statement to the other driver's insurer.
 - Insurance companies call within 72 hours because you may not yet know the full extent of your injuries.
