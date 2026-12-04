@@ -3577,6 +3577,112 @@ There is no single fixed percentage under Texas law. Common structures are 33⅓
 Most Texas personal injury firms charge no attorney fee if there is no recovery. However, case costs are a separate matter — some contracts require you to repay advanced expenses even if you recover nothing, while others only collect costs if there is a recovery. Read your contract carefully and ask your attorney to explain what happens if the case produces zero recovery.
 Case costs are the actual out-of-pocket expenses your attorney advances to build your case, such as filing fees, expert witness fees, medical record retrieval, and deposition costs. They are separate from the attorney fee percentage. Whether costs are deducted before or after the attorney fee is calculated affects how much money you actually take home.
 
+## Texas Diminished Value Claims: How to Recover the Hidden Loss After Your Car Is Repaired
+Source: https://nalawtx.com/blog/texas-diminished-value-claims-recover-the-hidden-loss-after
+
+Your shop did a flawless repair. But your car is still worth less than it was before the crash. Texas law lets you recover that difference, and most drivers never ask for it.
+By Vu Nguyen, Founder & Managing Partner · Updated December 4, 2026
+Say you're driving northbound on I-610 near the Galleria when someone runs a red light and hits your two-year-old pickup. The at-fault driver's insurance pays the repair bill in full. The shop does solid work. The truck looks good as new.
+Then you try to sell it six months later. The Carfax shows the accident. The buyer wants a discount, or walks away entirely. You just lost money on a crash that wasn't your fault, and no one told you that Texas law gives you a way to recover it.
+That loss has a name: diminished value. It is a legitimate, compensable claim in Texas. It's also one of the most commonly overlooked pieces of a car accident settlement.
+
+### What Is Diminished Value?
+Diminished value is exactly what it sounds like. It's the difference between what your vehicle was worth before the accident and what it's worth after, even after a complete repair.
+Buyers are skeptical of vehicles with accident histories. That skepticism shows up as real dollars: lower trade-in offers, lower private-sale prices, and in some cases, buyers who simply won't touch the car at all. The gap between pre-accident value and post-repair value is the diminished value you're entitled to claim.
+There are three recognized types:
+- Inherent diminished value. the automatic stigma a vehicle carries the moment it has an accident on its history, regardless of how well it was repaired. This is the most common type claimed.
+- Repair-related diminished value. the additional loss from an imperfect repair: mismatched paint, non-OEM parts, structural work that isn't quite right.
+- Immediate diminished value. the difference in value at the moment of the crash, before any repairs. Rarely claimed on its own but sometimes relevant in total-loss situations.
+Most Texas diminished value claims focus on inherent diminished value. That's the stigma that follows a vehicle in the marketplace no matter how good the bodywork is.
+
+### Does Texas Law Actually Allow This Claim?
+Yes. Under Texas law, when someone else's negligence damages your property, you're entitled to be made whole. That principle (called the make-whole doctrine) means repair costs alone don't necessarily satisfy the at-fault party's obligation if the vehicle's market value stays depressed after the repair.
+Texas courts have long recognized property damage claims beyond the cost of repair. The at-fault driver (and their insurer) owes you the difference in fair market value, not just the labor and parts bill.
+The two-year statute of limitations under Texas Civil Practice & Remedies Code § 16.003 applies to property damage claims, including diminished value. That clock starts on the date of the accident. Miss it, and you lose the right to collect.
+Repair costs and diminished value are two separate losses. Collecting one does not automatically satisfy the other. You can, and often should, claim both.
+
+### The Insurance Company's Standard Move
+Here's what usually happens: the adjuster calls, you discuss the repair, and they handle the body shop bill. Nobody mentions diminished value. The file gets closed. You sign a release. That's the end of it.
+Insurers don't volunteer diminished value payments because most claimants never ask. Some adjusters will flatly tell you that Texas doesn't allow it, or that your policy doesn't cover it. That second point is worth unpacking.
+Your own collision policy generally does not cover diminished value for your own vehicle. You'd be making a first-party claim against yourself, and standard Texas auto policies exclude it. But that's not the claim that matters here.
+The at-fault driver's liability policy is the one you pursue for diminished value. That's a third-party claim. You are not bound by the exclusions in your own policy. Texas law supports your right to full compensation from the person who caused the damage, which includes the market value drop their negligence created.
+Some adjusters know this distinction and hope you don't. Others genuinely mix up the two. Either way, the response is the same: document your claim and push back in writing. For a closer look at how adjusters handle these situations, see our post on what adjusters aren't telling you during recorded statements.
+
+### Who Qualifies, and Who Doesn't
+Not every car and not every situation supports a meaningful diminished value claim. Here's what affects whether a claim is worth pursuing:
+
+#### Factors that increase diminished value
+- Newer vehicle. A 2024 or 2025 model with significant market value has more to lose than a ten-year-old vehicle already depreciated to a fraction of its original price.
+- Low pre-accident mileage. Lower mileage vehicles carry higher market values, so the percentage drop hits harder in raw dollars.
+- Significant structural or frame damage. Buyers and dealers treat frame damage as a major red flag. Even a perfect repair leaves a permanent mark on resale.
+- Luxury or high-demand models. A repaired luxury sedan or truck (think of the volume of F-150s and Silverados on Houston's freeways) loses more value in absolute terms than a base economy car.
+- High repair bill. Insurers use various formulas; the more extensive the damage, the more room there is to argue a substantial market value drop.
+
+#### Factors that limit or eliminate the claim
+- High mileage, older vehicle. A 180,000-mile car with a Kelley Blue Book value of $4,000 has limited room for diminished value. The market already discounted it heavily before your accident.
+- Pre-existing accident history. If your vehicle already had a prior accident on its Carfax, the new damage may add less stigma than it would to a clean-history car.
+- Minor cosmetic damage only. A fender bender repaired with no structural involvement may produce a small or negligible diminished value figure.
+- You were at fault. If you were responsible for the crash, your claim is against your own insurer, and your collision policy almost certainly excludes diminished value.
+
+### How the Value Drop Gets Calculated
+There's no single official Texas formula. Insurance companies often use a methodology called the "17c formula" (originally developed for State Farm) that many in the industry consider a lowball starting point. It caps the base loss at 10% of the vehicle's pre-accident value and applies multipliers that frequently produce artificially small numbers.
+You are not required to accept that methodology. You can, and in significant claims, you should, get an independent appraisal from a qualified diminished value appraiser or automotive expert who will assess your specific vehicle using real market data.
+What a credible appraisal typically includes:
+- Your vehicle's pre-accident fair market value based on comparable sales
+- Documentation of the damage from the repair records and photos
+- Analysis of how the accident history affects resale and trade-in value in the current market
+- A written opinion of the post-repair fair market value
+- The difference, which is your diminished value figure
+An independent appraisal costs money (typically $150 to $400 for a written report), but it gives you a defensible number to stand behind in negotiations. For high-value vehicles, it's almost always worth it.
+
+### How to Pursue a Diminished Value Claim in Texas
+You don't file a separate lawsuit right away. You start by making the claim directly with the at-fault driver's insurer. Here's how that process generally works.
+
+#### Step 1: Don't sign a full release until you've addressed diminished value
+When an insurer pays for your repairs, they may send you a release that covers all property damage claims. If you sign it without preserving your right to diminished value, that right may be gone. Read everything before you sign. If a release says "all claims arising from" the accident, that's a red flag worth discussing with an attorney before you put pen to paper.
+
+#### Step 2: Document pre-accident value
+Pull the Kelley Blue Book, Edmunds, and NADA values for your specific vehicle: year, make, model, trim, mileage, condition, as of the date of the accident. Save screenshots. The stronger your pre-accident value documentation, the stronger your claim.
+
+#### Step 3: Get the repair records
+The body shop should give you an itemized repair order. This document shows the scope of damage, the parts used, and the total repair cost. It's key evidence. Keep all photos of the damage as well, from the scene, from the shop, before and after.
+
+#### Step 4: Get an independent appraisal
+For any vehicle worth more than $15,000 or with significant structural damage, invest in a written appraisal from a certified appraiser or automotive damage expert. This is what you bring to the negotiating table.
+
+#### Step 5: Send a written demand to the at-fault insurer
+Put your claim in writing. Identify the vehicle, the accident date, your pre-accident value, the repair records, and your appraisal. State the dollar amount of diminished value you're claiming and give the insurer a reasonable deadline to respond. Keep copies of everything.
+
+#### Step 6: Negotiate, or escalate
+The first offer from the adjuster is rarely the final number. Counter with your documentation. If the insurer stalls, lowballs without explanation, or denies a valid claim without basis, you have options, including filing a complaint with the Texas Department of Insurance or pursuing the claim in court. For claims under $20,000, the Harris County small claims court (Justice of the Peace court) may be an accessible venue.
+The insurer's first offer on a diminished value claim is not a final answer. It's a starting position. Document your loss and negotiate from evidence, not frustration.
+
+### What About Your Own Insurer?
+A few situations where your own insurer becomes relevant:
+If the at-fault driver was uninsured or underinsured, your uninsured/underinsured motorist property damage coverage may come into play. Whether diminished value is recoverable under UM/UIM property damage in Texas depends on your policy language. Texas law requires insurers to offer UM/UIM coverage, but the scope of property damage benefits varies. Review your declarations page carefully and talk to an attorney if the other driver had no insurance. Our post on Texas uninsured motorist coverage covers this in more detail.
+If you're involved in a hit-and-run and can't identify the at-fault driver, the analysis shifts again. Texas UM coverage applies to hit-and-run situations in certain circumstances, though the property damage component has specific requirements.
+
+### Common Questions
+
+#### Can I still claim diminished value if the accident was partly my fault?
+Texas follows modified comparative fault. Your recovery from the other driver's insurer is reduced by your percentage of fault. If you were 20% at fault for the crash, your diminished value recovery from their insurer would be reduced by 20%. If you were more than 50% at fault, Texas law bars you from recovering from the other party at all. Your own collision policy, as noted, generally won't cover diminished value regardless of fault.
+
+#### How long do I have to file?
+Under Texas Civil Practice & Remedies Code § 16.003, property damage claims have a two-year statute of limitations running from the date of the accident. Don't confuse "I haven't settled yet" with "the clock isn't running." It is. Two years goes fast, especially when you're dealing with repairs, medical appointments, and the rest of life.
+
+#### Does it matter if I keep the vehicle or sell it?
+Your right to claim diminished value exists whether you sell the car or not. The loss occurred at the moment of the accident. The market value dropped, and you're entitled to that compensation even if you plan to drive the car for another five years. You don't have to sell first to prove the loss.
+
+#### What if the insurer says Texas doesn't recognize diminished value?
+They're wrong. Texas law entitles you to full compensation for property damage caused by another's negligence, and Texas courts have consistently recognized that repair costs alone may not make a vehicle owner whole. If an adjuster tells you diminished value isn't recoverable in Texas, ask them to put that denial in writing and get an attorney involved.
+
+### Diminished Value in the Context of a Larger Injury Claim
+Houston recorded 66,236 crashes in 2024 according to TxDOT, and many of those crashes involved both vehicle damage and personal injuries. If you were hurt in the same collision, your overall claim includes property damages (repair costs and diminished value), medical expenses, lost wages, and pain and suffering.
+When you're dealing with injuries on top of vehicle loss, the settlement process gets more complicated. Insurers sometimes bundle everything into one global release. That's another reason to understand diminished value before you sign anything. Once you release all property damage claims, you can't go back.
+If your accident involved an injury, talk to a personal injury attorney before settling any part of your claim. The car accident claims process in Texas involves several moving pieces, and the order in which you resolve them matters.
+Crashes along Houston's major corridors, 290, the Katy Freeway (I-10), US-59 near Greenway Plaza, frequently involve vehicles with significant market value. The diminished value question is worth asking in every case where someone else caused the damage.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
 ## Texas Distracted Driving Laws and Your Injury Claim: What Houston Victims Need to Know About Negligence Per Se
 Source: https://nalawtx.com/blog/texas-distracted-driving-laws-your-injury-claim
 
