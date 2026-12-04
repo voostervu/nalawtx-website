@@ -2594,6 +2594,106 @@ The Safety Measurement System (SMS) grades commercial carriers in seven categori
 Freight broker liability is an evolving area of federal law. A 2026 FMCSA rule addressed broker financial security and identity proofing, but as of late 2026 no federal regulation explicitly requires brokers to verify a carrier's SMS safety scores before placing loads—that duty has been the subject of pending Congressional proposals that have not yet become law. Texas negligence principles, however, may still support a claim against a broker who placed a load with a carrier whose poor safety profile was readily available in public federal records. If a broker hired a carrier with a poor safety profile and that carrier's truck injured you, the broker's vetting records become discoverable evidence in your case.
 Electronic logging device data, dashboard camera footage, and carrier maintenance files are not preserved indefinitely, so prompt action matters. An attorney can send a spoliation letter within days of the crash formally requiring the carrier to preserve evidence. If the carrier destroys records after receiving that letter, Texas courts can instruct a jury to infer the destroyed evidence was harmful to the carrier's case.
 
+## How Social Media Can Destroy Your Houston Injury Claim
+Source: https://nalawtx.com/blog/how-social-media-can-destroy-your-houston-injury-claim
+
+Insurance adjusters monitor your Facebook, Instagram, and TikTok after a crash. Texas law lets them use whatever they find. Here's exactly what puts your claim at risk and what to do about it right now.
+By Vu Nguyen, Founder & Managing Partner · Updated December 3, 2026
+Insurance adjusters actively search your public social media after a Houston accident, and Texas law allows them to use what they find against your claim. Even innocent-looking posts—activity photos, check-ins, or upbeat status updates—can be used to challenge your injuries or reduce your recovery. The safest move is to stop posting entirely until your claim is resolved.
+- Adjusters search Facebook, Instagram, TikTok, and other platforms within hours of an accident report.
+- Texas courts allow social media posts—including private ones—as evidence when relevant to your claim.
+- Deleting posts after a lawsuit is filed can constitute spoliation and make your situation worse.
+- Ask friends and family not to tag you, check you in, or post anything about your accident or recovery.
+You're home from the emergency room at Memorial Hermann. Your back is in pain. You can barely move. A friend texts asking if you're okay, and before you know it you've posted a quick update on Facebook. Something like "Rough day but I'm alive, thanks everyone for the concern ❤️" with a photo of you giving a thumbs-up from the hospital bed.
+That post just became evidence.
+Insurance adjusters assigned to your claim are trained to search for exactly that kind of content. It doesn't matter that you were putting on a brave face. It doesn't matter that you were in real pain. What matters is what they can argue the post shows. And under Texas law, they're fully within their rights to look.
+
+### What Insurers Are Actually Doing With Your Profiles
+Adjusters aren't scrolling your feed out of curiosity. This is a systematic part of how claims are managed. Within days, sometimes hours, of an accident report, the opposing insurer will search for your public social media profiles across every major platform: Facebook, Instagram, X (formerly Twitter), TikTok, LinkedIn, Nextdoor, YouTube.
+They screenshot everything visible. They note what you've posted, when you posted it, and who commented. They compare your posts against your stated injuries. If you said your neck is too painful to work but you posted a photo at a Texans game two weeks later, they will use that.
+Some larger insurance operations use third-party software that can aggregate and archive public social media activity automatically. By the time you lawyer up, they may already have a folder full of your posts.
+The adjuster's job is to pay you as little as possible. Your social media is free research that helps them build that case against you.
+
+### What Texas Law Actually Permits
+Texas follows the same basic evidentiary principle as most states: if you posted it publicly, it's fair game. Courts in Texas have consistently allowed social media evidence in personal injury cases when it's relevant to the claims being made.
+The Texas Rules of Civil Procedure allow parties to request discovery (the formal process of exchanging evidence before trial) that includes electronically stored information. Social media posts qualify. If your case reaches litigation in a Harris County district court, the defense can request your social media history through formal discovery, and you may be required to produce it.
+Even posts you've deleted aren't necessarily gone. Courts have sanctioned plaintiffs who deleted social media content after a lawsuit was filed. That's called spoliation, the destruction of evidence, and judges take it seriously. Deleting posts once litigation begins can actually make your situation worse.
+What about private posts? Courts have split on this, but Texas courts have required plaintiffs to produce private social media content when the defendant can show there's a reasonable chance it's relevant to the claim. "Private" does not mean "protected."
+
+### The Types of Posts That Sink Claims
+You don't have to post something obviously damaging. Adjusters and defense attorneys are trained to take ordinary content out of context. Here are the categories of posts that most commonly hurt injury claims in Texas.
+
+#### Activity photos
+Any photo showing you standing, walking, lifting, dancing, playing with kids, or doing anything physical becomes fair game. If you claimed a herniated disc in your lumbar spine prevents you from normal activity, a photo of you at a backyard cookout holding a beer and smiling will be used to challenge that. Even if you were in pain the entire time and pushed through it for a family birthday.
+
+#### Check-ins and location tags
+Checking into a gym, a sporting event, NRG Stadium, or even a shopping mall can undermine claims about mobility limitations. Location data embedded in photos can also reveal where you were, even when you don't explicitly tag a location.
+
+#### Status updates about how you're feeling
+"Feeling better today!" is an innocent thing to write to reassure worried friends. To an insurance adjuster, it's a statement that contradicts your medical records. Context disappears in litigation. The quote doesn't.
+
+#### Comments about the accident itself
+Anything you write about what happened, who was at fault, what you saw, what the other driver said, what the road conditions were like on I-10 that morning, can be used as an admission or to contradict your later account. Even venting to friends ("ugh honestly I should have seen it coming") can become an argument that you assumed some fault.
+
+#### Posts about your finances or activities
+If you're claiming lost wages but you post about a vacation, a new purchase, or a side project, that content can complicate your economic damages claim.
+
+### The Discovery Process: How They Get Your Private Posts Too
+Once a lawsuit is filed, which happens when the insurance company won't settle fairly and you take your case to Harris County District Court or another Texas civil court, the defendant's attorneys can send formal discovery requests that include social media.
+These requests often look like this: produce all posts, photos, messages, and status updates on any social media platform from the date of the accident to the present, to the extent they relate to your physical condition, activities, or the incident at issue.
+Courts have allowed these requests when the defendant can show your public posts suggest there may be relevant private content. If your public Facebook shows you tagged at a lake house, a judge may compel you to produce private messages from around the same trip.
+Your attorney can object to overly broad requests, but you can't simply refuse to produce relevant content that the court orders disclosed. And again: deleting after the lawsuit starts creates its own legal problems.
+Once litigation begins, you have a legal duty to preserve evidence, including social media content. Deleting posts at that point isn't smart strategy. It's a problem.
+
+### What You Should Do Right Now If You Have an Open Claim
+The best move is to stop posting anything until your claim is resolved. Full stop. That's the cleanest approach. But if that's not realistic for you, here's a practical framework.
+
+#### Set everything to private immediately
+Go into the settings of every platform and set your profile and posts to the most restricted audience possible. This won't shield you from discovery if a lawsuit is filed, but it limits what an adjuster can scrape without a court order. Do this today, not next week.
+
+#### Don't delete existing posts
+If you've already posted about the accident or your injuries, don't delete those posts. Talk to an attorney first. Depending on where your claim is in the process, deletion could constitute spoliation. Your lawyer needs to see what exists before anything is removed.
+
+#### Tell your friends and family
+Your friends mean well. They'll tag you in photos. They'll post "glad you're recovering!" on your wall. They'll check you in somewhere. Ask the people close to you not to post about you, tag you, or share anything related to your accident or recovery during this period.
+
+#### Stay off social media about anything health-related
+If you can't go dark entirely, at minimum stop posting about your physical condition, your activities, your pain levels, your appointments, or your mood. All of that feeds directly into what an insurer is looking to challenge.
+
+#### Don't accept new followers or friend requests from people you don't know
+It sounds paranoid, but it happens. Investigators sometimes attempt to gain access to private profiles through friend requests. If you don't know someone, don't accept.
+
+### The Comparative Fault Angle
+Texas uses what's called modified comparative fault. Your recovery is reduced by whatever percentage of fault you share in the accident, and if you're more than 51% at fault, you recover nothing. Social media posts can feed directly into this analysis.
+If you posted something before the accident that the defense can use to argue you were distracted, impaired, or behaving recklessly, a Snapchat story showing you driving and filming yourself, a text thread showing you were rushing, that becomes part of the fault picture. And even posts from after the accident can be used to argue your claimed injuries aren't as serious as you say, which affects the damages side of the equation.
+We wrote a full breakdown of how Texas's 51% rule works in our post on Texas's comparative fault rule. Worth reading if you have any concern about shared fault in your case.
+
+### What About the Insurance Company's Own Social Media Research Tools?
+The insurance industry has invested in technology specifically designed to monitor claimants' digital lives. Some vendors sell platforms that continuously scan public social media for mentions of a claimant's name, automatically capture screenshots, and generate reports for adjusters.
+This isn't conspiracy thinking. It's standard industry practice described openly in insurance trade publications. The same insurer sending you a check for your medical bills may simultaneously be feeding your name into a monitoring system.
+They do this because it works. Courts in Texas and across the country have allowed this kind of evidence. And injured people, not knowing the risk, keep posting.
+
+### A Word About Recorded Statements and Social Media Together
+Social media evidence becomes particularly damaging when it contradicts a recorded statement you gave to the insurance company. If you told the adjuster on the phone that you haven't been able to exercise since the accident, and then three weeks later there's an Instagram photo of you at Memorial Park with a caption about getting back on your feet, those two pieces of evidence together create a credibility problem that's hard to explain away.
+We've written separately about the recorded statement issue. It's a trap of its own. You can read that at The Recorded Statement Trap: What the Adjuster Isn't Telling You. The short version: be very careful about what you say to adjusters early in the process, before you have legal counsel.
+
+### If the Other Driver or Their Witnesses Are Posting Too
+Social media cuts both ways. The driver who hit you on the Southwest Freeway might have posted about speeding, running late, being impaired, or the accident itself. Witnesses sometimes post videos or descriptions from the scene. That content can support your claim, but only if it's captured before it disappears.
+An attorney can send a preservation letter requiring the other driver and their insurer to preserve digital evidence, including social media content, early in the process. Once that letter is served, deletion becomes a much larger legal problem for the other side.
+This is one of the practical reasons to get legal counsel involved quickly after an accident. Not just for your own protection, but to lock down evidence on the other side before it's gone. You can start with a free case review to understand your options.
+
+### The Bottom Line
+Social media feels personal. It's how you stay connected with people you care about. But when you have an open injury claim in Texas, every post is potentially a piece of evidence in a legal dispute where thousands, sometimes much more, are on the line.
+The rule is simple even if following it is hard: go quiet until your claim is closed. If you can't go fully quiet, be extremely careful about anything health-related, activity-related, or accident-related. Set your profiles to private today. Talk to your close contacts about not tagging you.
+And if you're unsure whether something you've already posted is a problem, talk to an attorney before you do anything else with that content.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+Yes. Texas law permits insurers to review anything you've posted publicly, and adjusters are trained to search your profiles across every major platform shortly after an accident is reported. Some insurers use third-party software that automatically archives public social media activity. By the time you hire an attorney, they may already have a folder of your posts.
+Activity photos, location check-ins, upbeat status updates, and any comments about the accident itself are the most common problems. Even a thumbs-up photo from a hospital bed or a post saying 'feeling better today' can be used to contradict your stated injuries. Posts about finances or new purchases can also complicate a lost wages claim.
+No—once litigation begins, you have a legal duty to preserve evidence, including social media content. Deleting posts at that point is called spoliation and courts take it seriously, sometimes sanctioning plaintiffs who do it. If you're worried about existing posts, talk to an attorney before removing anything.
+Not necessarily. Texas courts have required plaintiffs to produce private social media content when the defense can show there is a reasonable chance it is relevant to the claim. If your public posts suggest relevant private content exists—such as being tagged at a location—a judge may order you to produce private messages from around the same time. 'Private' does not mean 'protected' under Texas law.
+
 ## How Texas Divides Wrongful Death Damages Among Surviving Family. and Why Grandparents, Stepparents, and Siblings Get Nothing
 Source: https://nalawtx.com/blog/how-texas-divides-wrongful-death-damages-among-family
 
@@ -4552,6 +4652,11 @@ Source: https://nalawtx.com/blog/the-independent-medical-exam-isnt-on-your-side
 
 When an insurer demands you attend an IME, you're not walking into a neutral checkup. Here's what that exam really is, what Texas law actually requires, and how to protect your injury claim before you set foot in that office.
 By Vu Nguyen, Founder & Managing Partner · Updated December 3, 2026
+An 'Independent' Medical Exam (IME) is paid for and arranged by the insurance company, not a neutral evaluation. The doctor's report is designed to minimize your injuries and give the insurer ammunition to dispute your claim. Texas law gives you rights around notice, scope, and access to the report, but only if you know them before you walk in.
+- The IME doctor is hired and paid by the insurer — their report goes straight to the insurer, not to help your recovery.
+- Texas Rule of Civil Procedure 204.1 requires advance notice of the examiner's identity, credentials, specialty, and exam scope.
+- Under Texas Rule 204.2, you're entitled to request a copy of the written IME report after a court-ordered exam.
+- Write down exactly what happened immediately after the exam — duration, tests performed, and questions asked — as your own record.
 You're a few weeks into your recovery after a crash on I-10 or a slip-and-fall at a strip mall off Westheimer. Your treating doctor has documented your injuries, you're getting physical therapy, and your attorney has filed a claim. Then a letter arrives from the insurance company: they're requiring you to attend an "Independent Medical Exam" before they'll proceed.
 The word "independent" is doing a lot of heavy lifting there. That exam is not independent. The doctor was hired and paid by the insurance company. The report they write goes straight to the insurer. And in personal injury litigation across Harris County and throughout Texas, IME reports routinely come back saying you're less hurt than your own doctors say, that your treatment was unnecessary, or that your injuries preexisted the accident. This is not a coincidence.
 None of this means you can refuse to go or that the exam is automatically useless to your case. But it does mean you need to understand exactly what you're walking into.
@@ -4597,7 +4702,7 @@ What you say matters. The exam is not just physical. The doctor will likely ask 
 Keep your own record. Write down immediately afterward exactly what happened: how long the exam lasted (many last under 20 minutes), what tests were performed, what questions were asked, and what the doctor said or didn't say. This contemporaneous record can be valuable if the report later mischaracterizes the examination.
 
 #### After the exam
-Under Texas Rule of Civil Procedure 204.4, if a court-ordered exam occurs, you're entitled to request and receive a copy of the examiner's written report. That matters. Read it carefully against your own medical records. Errors, omissions, and distortions in IME reports are common. And they can be challenged.
+Under Texas Rule of Civil Procedure 204.2, if a court-ordered exam occurs, you're entitled to request and receive a copy of the examiner's written report. That matters. Read it carefully against your own medical records. Errors, omissions, and distortions in IME reports are common. And they can be challenged.
 An IME report is not the final word. Your attorney can depose the IME doctor, challenge their methodology, expose their financial relationship with the insurer, and present your treating physician's opinions to a jury.
 
 ### How IME Reports Get Used Against You
@@ -4627,6 +4732,12 @@ If you're dealing with a car accident claim or any other Texas personal injury m
 The "independent" medical exam is paid for by the insurer, designed to generate documentation that minimizes your injuries, and used in negotiations and litigation to reduce what you recover. Texas law, including Rule of Civil Procedure 204.1, gives you rights around the scope, notice, and use of these exams. But those rights only help you if you know about them before you go.
 Go in prepared. Document everything. And if you haven't talked to an attorney yet, do it before the exam. Not after the report comes back.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+It depends on the situation. If your case is in active litigation, the opposing party can ask a court to order an exam under Texas Rule of Civil Procedure 204.1. If you're making a claim under your own insurance policy, your policy may require you to submit to an exam, and refusing could give the insurer grounds to deny your claim. Talk with your attorney before deciding how to respond.
+In Texas, there is no absolute right to have your attorney present in the examination room during a court-ordered Rule 204.1 exam, and courts have split on this issue. You may have the right to bring an observer or have the exam recorded in some circumstances. Work this out with your attorney before the appointment.
+Before a lawsuit, an insurer may cite an IME to deny treatment, reduce a settlement offer, or cut off benefits. At trial, the IME doctor can testify as an expert witness that your injuries aren't as serious as your treating doctors say, and defense attorneys can use the report to cross-examine your physicians and argue your treatment was unnecessary or unrelated to the accident.
+Your attorney can depose the IME doctor to expose their financial relationship with the insurer and challenge their methodology. They can also compare the report against your actual treatment records, highlight inconsistencies or omissions, and secure a detailed counter-report from your treating physician. An IME report that is systematically challenged in deposition is a very different obstacle than one left unaddressed.
 
 ## The insurance adjuster recorded statement trap.
 Source: https://nalawtx.com/blog/what-insurance-adjuster-recorded-statement-trap
