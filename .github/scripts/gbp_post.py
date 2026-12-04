@@ -16,9 +16,10 @@ Environment:
     GBP_ACCOUNT_ID, GBP_LOCATION_ID                       numeric IDs (see gbp_auth.py)
     GBP_IMAGE_URL     optional public photo URL to attach to every post
     DRY_RUN=1         print the post instead of publishing it
+    CHECK_AUTH=1      test the Google sign-in and profile access; post nothing
 
 Usage:
-    python .github/scripts/gbp_post.py [--dry-run] [--slug SLUG]
+    python .github/scripts/gbp_post.py [--dry-run] [--check-auth] [--slug SLUG]
 """
 
 import argparse
@@ -79,15 +80,50 @@ def build_summary(doc: str, slug: str) -> str:
     return f"{title}\n\n{lede}\n\n{FOOTER}"
 
 
+SECRETS = ("GBP_CLIENT_ID", "GBP_CLIENT_SECRET", "GBP_REFRESH_TOKEN", "GBP_ACCOUNT_ID", "GBP_LOCATION_ID")
+
+
 def access_token() -> str:
+    missing = [name for name in SECRETS if not os.environ.get(name, "").strip()]
+    if missing:
+        sys.exit(f"[gbp] These repo secrets are empty or not set: {', '.join(missing)}. "
+                 "Run .github/scripts/gbp_auth.py and save the values it prints.")
     data = urllib.parse.urlencode({
-        "client_id": os.environ["GBP_CLIENT_ID"],
-        "client_secret": os.environ["GBP_CLIENT_SECRET"],
-        "refresh_token": os.environ["GBP_REFRESH_TOKEN"],
+        "client_id": os.environ["GBP_CLIENT_ID"].strip(),
+        "client_secret": os.environ["GBP_CLIENT_SECRET"].strip(),
+        "refresh_token": os.environ["GBP_REFRESH_TOKEN"].strip(),
         "grant_type": "refresh_token",
     }).encode()
-    with urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data, timeout=30) as r:
-        return json.load(r)["access_token"]
+    try:
+        with urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data, timeout=30) as r:
+            return json.load(r)["access_token"]
+    except urllib.error.HTTPError as exc:
+        # Google's reply here is an error code and a short reason; it never contains the secrets.
+        try:
+            detail = json.loads(exc.read().decode())
+            reason = f"{detail.get('error', '')}: {detail.get('error_description', '')}"
+        except ValueError:
+            reason = "no details returned"
+        sys.exit(f"[gbp] Google refused the sign-in ({exc.code}) - {reason}")
+
+
+def check_auth() -> int:
+    """Sign in and read the profile's posts. Publishes nothing."""
+    token = access_token()
+    print("[gbp] Sign-in works.")
+    url = (
+        "https://mybusiness.googleapis.com/v4/accounts/"
+        f"{os.environ['GBP_ACCOUNT_ID'].strip()}/locations/{os.environ['GBP_LOCATION_ID'].strip()}/localPosts?pageSize=1"
+    )
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            json.load(r)
+    except urllib.error.HTTPError as exc:
+        sys.exit(f"[gbp] Signed in, but Google refused access to the profile's posts ({exc.code}): "
+                 f"{exc.read().decode()[:600]}")
+    print("[gbp] Access to the profile's posts works. The poster is ready.")
+    return 0
 
 
 def create_post(body: dict) -> dict:
@@ -112,7 +148,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--slug", default="", help="post this article instead of the newest")
+    ap.add_argument("--check-auth", action="store_true", help="test the Google sign-in; post nothing")
     args = ap.parse_args()
+    if args.check_auth or os.environ.get("CHECK_AUTH", "") in ("1", "true", "yes"):
+        return check_auth()
     dry = args.dry_run or os.environ.get("DRY_RUN", "") in ("1", "true", "yes")
 
     state = load_state()

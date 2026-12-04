@@ -2599,6 +2599,11 @@ Source: https://nalawtx.com/blog/how-social-media-can-destroy-your-houston-injur
 
 Insurance adjusters monitor your Facebook, Instagram, and TikTok after a crash. Texas law lets them use whatever they find. Here's exactly what puts your claim at risk and what to do about it right now.
 By Vu Nguyen, Founder & Managing Partner · Updated December 3, 2026
+Insurance adjusters actively search your public social media after a Houston accident, and Texas law allows them to use what they find against your claim. Even innocent-looking posts—activity photos, check-ins, or upbeat status updates—can be used to challenge your injuries or reduce your recovery. The safest move is to stop posting entirely until your claim is resolved.
+- Adjusters search Facebook, Instagram, TikTok, and other platforms within hours of an accident report.
+- Texas courts allow social media posts—including private ones—as evidence when relevant to your claim.
+- Deleting posts after a lawsuit is filed can constitute spoliation and make your situation worse.
+- Ask friends and family not to tag you, check you in, or post anything about your accident or recovery.
 You're home from the emergency room at Memorial Hermann. Your back is in pain. You can barely move. A friend texts asking if you're okay, and before you know it you've posted a quick update on Facebook. Something like "Rough day but I'm alive, thanks everyone for the concern ❤️" with a photo of you giving a thumbs-up from the hospital bed.
 That post just became evidence.
 Insurance adjusters assigned to your claim are trained to search for exactly that kind of content. It doesn't matter that you were putting on a brave face. It doesn't matter that you were in real pain. What matters is what they can argue the post shows. And under Texas law, they're fully within their rights to look.
@@ -2682,6 +2687,12 @@ Social media feels personal. It's how you stay connected with people you care ab
 The rule is simple even if following it is hard: go quiet until your claim is closed. If you can't go fully quiet, be extremely careful about anything health-related, activity-related, or accident-related. Set your profiles to private today. Talk to your close contacts about not tagging you.
 And if you're unsure whether something you've already posted is a problem, talk to an attorney before you do anything else with that content.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+Yes. Texas law permits insurers to review anything you've posted publicly, and adjusters are trained to search your profiles across every major platform shortly after an accident is reported. Some insurers use third-party software that automatically archives public social media activity. By the time you hire an attorney, they may already have a folder of your posts.
+Activity photos, location check-ins, upbeat status updates, and any comments about the accident itself are the most common problems. Even a thumbs-up photo from a hospital bed or a post saying 'feeling better today' can be used to contradict your stated injuries. Posts about finances or new purchases can also complicate a lost wages claim.
+No—once litigation begins, you have a legal duty to preserve evidence, including social media content. Deleting posts at that point is called spoliation and courts take it seriously, sometimes sanctioning plaintiffs who do it. If you're worried about existing posts, talk to an attorney before removing anything.
+Not necessarily. Texas courts have required plaintiffs to produce private social media content when the defense can show there is a reasonable chance it is relevant to the claim. If your public posts suggest relevant private content exists—such as being tagged at a location—a judge may order you to produce private messages from around the same time. 'Private' does not mean 'protected' under Texas law.
 
 ## How Texas Divides Wrongful Death Damages Among Surviving Family. and Why Grandparents, Stepparents, and Siblings Get Nothing
 Source: https://nalawtx.com/blog/how-texas-divides-wrongful-death-damages-among-family
@@ -4635,6 +4646,98 @@ Call 911 and make sure an officer files a report before you leave the scene. Tak
 You are not required to give a recorded statement to the other driver's insurance company, even if the adjuster implies otherwise. With your own insurer, your policy may include a cooperation clause, but you still have the right to be represented by an attorney before giving any recorded statement. If you have hired an attorney, that attorney handles insurance communication for you.
 Texas uses a modified comparative fault system under Texas Civil Practice & Remedies Code § 33.001. If you are partly at fault, your recovery is reduced by your percentage of fault. If you are found to be 51% or more at fault, you cannot recover anything, which is why thorough early documentation of the crash matters.
 Most car accident victims in Texas have two years from the date of the crash to file a personal injury lawsuit, as set out in Texas Civil Practice & Remedies Code § 16.003. While two years may sound like plenty of time, building a case requires investigation, gathering records, and negotiation, all of which take months. Starting the conversation with an attorney early preserves your options.
+
+## The Insurance Company's "Independent" Medical Exam Is Not on Your Side
+Source: https://nalawtx.com/blog/the-independent-medical-exam-isnt-on-your-side
+
+When an insurer demands you attend an IME, you're not walking into a neutral checkup. Here's what that exam really is, what Texas law actually requires, and how to protect your injury claim before you set foot in that office.
+By Vu Nguyen, Founder & Managing Partner · Updated December 3, 2026
+An 'Independent' Medical Exam (IME) is paid for and arranged by the insurance company, not a neutral evaluation. The doctor's report is designed to minimize your injuries and give the insurer ammunition to dispute your claim. Texas law gives you rights around notice, scope, and access to the report, but only if you know them before you walk in.
+- The IME doctor is hired and paid by the insurer — their report goes straight to the insurer, not to help your recovery.
+- Texas Rule of Civil Procedure 204.1 requires advance notice of the examiner's identity, credentials, specialty, and exam scope.
+- Under Texas Rule 204.2, you're entitled to request a copy of the written IME report after a court-ordered exam.
+- Write down exactly what happened immediately after the exam — duration, tests performed, and questions asked — as your own record.
+You're a few weeks into your recovery after a crash on I-10 or a slip-and-fall at a strip mall off Westheimer. Your treating doctor has documented your injuries, you're getting physical therapy, and your attorney has filed a claim. Then a letter arrives from the insurance company: they're requiring you to attend an "Independent Medical Exam" before they'll proceed.
+The word "independent" is doing a lot of heavy lifting there. That exam is not independent. The doctor was hired and paid by the insurance company. The report they write goes straight to the insurer. And in personal injury litigation across Harris County and throughout Texas, IME reports routinely come back saying you're less hurt than your own doctors say, that your treatment was unnecessary, or that your injuries preexisted the accident. This is not a coincidence.
+None of this means you can refuse to go or that the exam is automatically useless to your case. But it does mean you need to understand exactly what you're walking into.
+
+### What an IME Actually Is. And What It Isn't.
+Lawyers and plaintiffs often call these exams what they really are: Defense Medical Exams, or DMEs. The insurance industry coined "Independent Medical Exam" because it sounds neutral. It isn't.
+An IME doctor is selected by the insurer, compensated by the insurer, and asked to evaluate whether your claimed injuries are consistent with the accident. Usually with an eye toward disputing your treating doctor's conclusions. Some of these physicians do most of their professional work performing IMEs for insurance companies. That's a business relationship, and it shapes what goes in their reports.
+Your own treating physician, the one at Memorial Hermann, UTHealth, or wherever you've been receiving care, has an ongoing relationship with you, reviews your full history, and monitors your recovery over time. The IME doctor sees you once, typically for 15 to 45 minutes, and writes a report based on that single encounter plus the records the insurer chooses to send them.
+The IME report is a legal document, not a second opinion. Its purpose is to give the insurer ammunition to dispute your claim. Not to help you get better.
+
+### When Can an Insurer Actually Require One?
+There are two distinct situations where an IME might come up, and they carry different rules.
+
+#### During litigation: court-ordered exams under Texas Rule 204.1
+If your case is in active litigation, the opposing party (usually the defendant's insurer) can ask the court to order a physical or mental examination. This is governed by Texas Rule of Civil Procedure 204.1.
+Under Rule 204.1, the party requesting the exam must show the court two things: (1) that your physical or mental condition is actually in controversy, and (2) that there is good cause for the examination. Courts in Harris County and across Texas don't rubber-stamp these requests. The standard requires a real dispute about your medical condition, not just the insurer's preference.
+The rule also gives you rights. You're entitled to know in advance: the time, place, and manner of the exam; the conditions under which it will be conducted; the scope of the examination; and the identity and specialty of the examiner. You can object to the scope or the examiner, and a court can limit what the doctor is permitted to do.
+
+#### Outside of litigation: first-party insurance claims
+If you're making a claim under your own insurance policy, say, a MedPay or underinsured motorist (UM/UIM) claim, your policy itself may contain language requiring you to submit to an examination. These are sometimes called Examinations Under Oath or medical exams depending on the policy type.
+Refusing to cooperate with a legitimate policy requirement can give your insurer grounds to deny your claim. That's a real risk. But "legitimate" is the key word. Your attorney can review your policy language and push back on requests that go beyond what's actually required.
+
+### What the IME Doctor Is Looking For
+Understanding the examiner's objective helps you go in prepared. IME doctors hired by defense insurers are typically asked to address some version of these questions:
+- Are the injuries consistent with the described mechanism of the accident?
+- Is the ongoing treatment medically necessary?
+- Have you reached "maximum medical improvement," meaning further treatment won't help?
+- Could the injuries be explained by a pre-existing condition rather than the accident?
+- Is the claimed disability consistent with the objective findings?
+Reports that answer "no" or "probably not" to these questions are useful to the insurer. Reports that confirm your treating doctor's findings are not, which is why they don't appear very often.
+If you've had a prior back injury, a pre-existing degenerative condition, or any prior treatment for a related body part, the IME doctor will almost certainly use that in their analysis. This is one reason it matters to understand how Texas law handles pre-existing conditions. A prior injury doesn't eliminate your right to recover for the aggravation of that condition.
+
+### Your Rights Before, During, and After the Exam
+You have more control than the insurer wants you to think.
+
+#### Before the exam
+If the exam is court-ordered under Rule 204.1, you're entitled to advance notice of the examiner's identity, credentials, and specialty. You have the right to request the examiner's CV and, in some cases, challenge whether this particular doctor is appropriate. Your attorney can file objections if the proposed scope goes beyond what's medically relevant to the claims in your case.
+Review every medical record your treating providers have. The IME doctor will read them. You should know them too. Inconsistencies between what you've told different providers over time are things an IME report will highlight.
+
+#### During the exam
+In Texas, there is no absolute right to have your attorney present in the examination room during a court-ordered Rule 204.1 exam. Courts have split on this. But you may have the right to bring an observer or have the exam recorded in some circumstances. Work this out with your attorney before the appointment, not after.
+What you say matters. The exam is not just physical. The doctor will likely ask you about your symptoms, your daily limitations, your prior injuries, your treatment, and your work. Answer honestly and specifically. Don't minimize, but don't speculate or exaggerate either. Stick to what you actually experience. Vague or inconsistent answers end up in the report.
+Keep your own record. Write down immediately afterward exactly what happened: how long the exam lasted (many last under 20 minutes), what tests were performed, what questions were asked, and what the doctor said or didn't say. This contemporaneous record can be valuable if the report later mischaracterizes the examination.
+
+#### After the exam
+Under Texas Rule of Civil Procedure 204.2, if a court-ordered exam occurs, you're entitled to request and receive a copy of the examiner's written report. That matters. Read it carefully against your own medical records. Errors, omissions, and distortions in IME reports are common. And they can be challenged.
+An IME report is not the final word. Your attorney can depose the IME doctor, challenge their methodology, expose their financial relationship with the insurer, and present your treating physician's opinions to a jury.
+
+### How IME Reports Get Used Against You
+At the claims stage, before any lawsuit, an insurer may cite an IME to justify denying a treatment authorization, reducing a settlement offer, or cutting off benefits. If you're in a first-party dispute with your own insurer over a UM/UIM claim, an adverse IME can be used to argue you've hit maximum medical improvement and that future medical expenses shouldn't be covered.
+At trial in a Houston-area court, Harris County District Court for instance, the IME doctor can be called as an expert witness to testify that your injuries aren't as serious as your own doctors say. Defense attorneys in Texas routinely use IME reports to cross-examine your treating physicians and to argue to the jury that your treatment was unnecessary or unrelated to the accident.
+This is a real litigation tactic. It works when plaintiffs aren't prepared. It works less well when their attorneys have already exposed the examiner's bias through deposition, challenged the report's methodology, and secured strong counter-testimony from treating physicians who have actually managed your care over months.
+
+### Red Flags That Your IME Doctor May Not Be Playing It Straight
+Not every IME doctor is acting in bad faith. But there are patterns worth knowing.
+Unusually short examinations. A 12-minute exam for a claimed lumbar injury with radiculopathy isn't a thorough evaluation. It's a rubber stamp. The duration of the exam is documented. Your attorney will ask about it.
+High volume of insurer work. Some Texas physicians earn a substantial portion of their income exclusively from performing IMEs for insurers. In deposition, your attorney can ask how many IMEs this doctor has performed in the last year, what percentage were for plaintiffs versus defendants, and how often their reports support the claimant's position. Courts in Texas have allowed this line of questioning, and juries notice the answers.
+Reports that don't match what happened in the room. If the report says the doctor performed range-of-motion testing and you know no such testing occurred, that's significant. Your contemporaneous notes, written right after the exam, become your record of what actually happened.
+Findings that contradict objective imaging. If your MRI from Houston Methodist or Texas Orthopedic Hospital shows a herniated disc and the IME report says there's no objective basis for your complaints, that's a conflict your attorney can use.
+
+### What Your Attorney Should Do About It
+A strong response to an adverse IME doesn't start after the report lands. It starts before the exam happens. If your case is in litigation, your attorney should:
+- Research the IME doctor's background, prior testimony, and professional history
+- Review any limitations Texas Rule 204.1 permits the court to impose on the exam's scope
+- Prepare you specifically for what will be asked and observed
+- Obtain the report promptly and compare it against your treatment records
+- Depose the IME doctor to expose the financial relationship with the insurer and any methodological weaknesses
+- Secure a detailed narrative report from your treating physician that directly addresses the IME's conclusions
+An IME report that goes unchallenged can do real damage to your case. One that's been systematically taken apart in deposition and countered by a treating physician who actually knows you is a very different animal.
+If you're dealing with a car accident claim or any other Texas personal injury matter and you've received notice of an IME, talk with an attorney before that appointment. The preparation you do in the week before that exam can affect what the report says. And what happens to your case months later.
+
+### The Short Version
+The "independent" medical exam is paid for by the insurer, designed to generate documentation that minimizes your injuries, and used in negotiations and litigation to reduce what you recover. Texas law, including Rule of Civil Procedure 204.1, gives you rights around the scope, notice, and use of these exams. But those rights only help you if you know about them before you go.
+Go in prepared. Document everything. And if you haven't talked to an attorney yet, do it before the exam. Not after the report comes back.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+It depends on the situation. If your case is in active litigation, the opposing party can ask a court to order an exam under Texas Rule of Civil Procedure 204.1. If you're making a claim under your own insurance policy, your policy may require you to submit to an exam, and refusing could give the insurer grounds to deny your claim. Talk with your attorney before deciding how to respond.
+In Texas, there is no absolute right to have your attorney present in the examination room during a court-ordered Rule 204.1 exam, and courts have split on this issue. You may have the right to bring an observer or have the exam recorded in some circumstances. Work this out with your attorney before the appointment.
+Before a lawsuit, an insurer may cite an IME to deny treatment, reduce a settlement offer, or cut off benefits. At trial, the IME doctor can testify as an expert witness that your injuries aren't as serious as your treating doctors say, and defense attorneys can use the report to cross-examine your physicians and argue your treatment was unnecessary or unrelated to the accident.
+Your attorney can depose the IME doctor to expose their financial relationship with the insurer and challenge their methodology. They can also compare the report against your actual treatment records, highlight inconsistencies or omissions, and secure a detailed counter-report from your treating physician. An IME report that is systematically challenged in deposition is a very different obstacle than one left unaddressed.
 
 ## The insurance adjuster recorded statement trap.
 Source: https://nalawtx.com/blog/what-insurance-adjuster-recorded-statement-trap
