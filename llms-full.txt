@@ -2283,6 +2283,11 @@ Source: https://nalawtx.com/blog/houston-refinery-injuries-why-third-party-lawsu
 
 Workers' comp covers your hospital bills and a portion of your wages. That's it. If you were hurt at a Houston-area refinery or chemical plant, there may be a separate legal path against an equipment maker, a contractor, or the plant owner itself that covers everything workers' comp ignores.
 By Vu Nguyen, Founder & Managing Partner · Updated December 8, 2026
+Workers' comp only covers medical bills and about 70% of your wages — nothing for pain, disfigurement, or lost quality of life. If you were hurt at a Houston refinery or chemical plant, Texas law may let you file a separate third-party lawsuit against the plant owner, an equipment maker, or another contractor to recover those additional damages.
+- Workers' comp never pays for pain and suffering, disfigurement, or loss of enjoyment of life — a third-party lawsuit can.
+- You can collect workers' comp benefits and pursue a third-party civil claim at the same time under Texas law.
+- Potential defendants include the plant owner, equipment manufacturers, other contractors, and engineering or inspection firms.
+- Texas law gives you two years from the date of injury under Texas Civil Practice & Remedies Code § 16.003 — evidence disappears fast.
 The Houston Ship Channel corridor, from Pasadena to Deer Park, La Marque to Texas City, is home to one of the largest concentrations of refineries and petrochemical plants anywhere in the United States. Tens of thousands of Texans work there every day: pipe fitters, welders, instrument technicians, turnaround contractors, crane operators, truck drivers hauling product.
 When something goes wrong at one of those facilities, it can go catastrophically wrong. Explosions. Flash fires. Chemical exposures. Crane collapses. Equipment failures. The injuries are severe: burns over significant portions of the body, traumatic brain injuries, amputations, crushed limbs, permanent respiratory damage.
 Workers' comp, if your employer carries it, will pay your medical bills and roughly 70% of your average weekly wages while you're out. That sounds like something. It is not enough. Workers' comp pays nothing for your pain, your disfigurement, or the fact that you can't coach your kid's soccer team anymore. It doesn't pay your spouse for the support you can no longer give. And in Texas, workers' comp has a wage-benefit cap that hits hard if you were a high-earning skilled tradesperson.
@@ -2383,6 +2388,12 @@ The steps you take in the days right after a serious industrial injury shape you
 Houston-area refinery and chemical plant cases typically get filed in Harris County District Court or Galveston County District Court, depending on where the facility is located. Texas City and La Marque facilities generally fall in Galveston County. Baytown and Pasadena facilities are typically in Harris County. Some cases involving large out-of-state corporate defendants may raise federal jurisdiction questions.
 Venue matters. Local knowledge of the courts, the judges, and the legal culture affects case strategy. It's one reason why working with a Houston-based attorney who handles industrial injury cases, rather than a national operation with no Texas roots, makes a practical difference.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+Yes. Texas law allows you to file a civil lawsuit against parties other than your direct employer — such as the plant owner, equipment manufacturers, or other contractors on the job site. Your employer's workers' comp coverage only protects your employer, not every other company present. These are called third-party claims.
+A third-party civil lawsuit can recover pain and suffering, mental anguish, disfigurement, loss of enjoyment of life, full lost earning capacity over your working lifetime, and your spouse's loss of consortium claim. None of these categories are available through the workers' compensation system by design.
+You can pursue both at the same time. However, if your workers' comp carrier has paid benefits and you later recover money in a third-party lawsuit, the carrier has a right to reimbursement under Texas Labor Code § 417.001. That lien can often be negotiated, and many injured workers still end up with far more than workers' comp alone would have paid.
+Under Texas Civil Practice & Remedies Code § 16.003, the statute of limitations for personal injury claims is two years from the date of injury. Missing that deadline means losing your claim no matter how strong it was. Because critical evidence like surveillance footage, process data logs, and physical equipment can disappear quickly, involving an attorney as early as possible is important.
 
 ## Houston Rideshare Accidents: How Uber & Lyft Insurance Actually Works
 Source: https://nalawtx.com/blog/houston-rideshare-accidents-how-uber-amp-lyft-insurance
@@ -4961,6 +4972,89 @@ It depends on the situation. If your case is in active litigation, the opposing 
 In Texas, there is no absolute right to have your attorney present in the examination room during a court-ordered Rule 204.1 exam, and courts have split on this issue. You may have the right to bring an observer or have the exam recorded in some circumstances. Work this out with your attorney before the appointment.
 Before a lawsuit, an insurer may cite an IME to deny treatment, reduce a settlement offer, or cut off benefits. At trial, the IME doctor can testify as an expert witness that your injuries aren't as serious as your treating doctors say, and defense attorneys can use the report to cross-examine your physicians and argue your treatment was unnecessary or unrelated to the accident.
 Your attorney can depose the IME doctor to expose their financial relationship with the insurer and challenge their methodology. They can also compare the report against your actual treatment records, highlight inconsistencies or omissions, and secure a detailed counter-report from your treating physician. An IME report that is systematically challenged in deposition is a very different obstacle than one left unaddressed.
+
+## Traumatic Brain Injury Claims in Texas: Why "Mild" TBIs Are Routinely Underpaid, and How Houston Victims Can Fight Back
+Source: https://nalawtx.com/blog/traumatic-brain-injury-claims-in-texas-why-mild-tbis-are
+
+The word "mild" on a medical report doesn't mean your injury is minor. It means the insurer has a roadmap for paying you less than your claim is worth. Unless you know what to do next.
+By Vu Nguyen, Founder & Managing Partner · Updated December 10, 2026
+You rear-ended someone on the I-10 Katy Freeway or got T-boned on Beltway 8. Your airbags went off. You didn't lose consciousness, or you blacked out for just a few seconds. The ER checked you out, ran a CT scan, and sent you home with a diagnosis of "mild traumatic brain injury" or "concussion." You feel okay-ish that night.
+Then the next week hits. You can't concentrate at work. Bright lights give you splitting headaches. You forget things you've known for years. Your sleep is shattered. Your family notices you're not yourself, but you can't quite explain what's wrong, because on paper the CT scan looked normal and the word "mild" is sitting right there in your chart.
+That word is doing a lot of work. Insurance adjusters are trained to use it. And if you're not careful, it will cost you.
+
+### What "Mild" Actually Means. And What It Doesn't.
+In medicine, "mild" in "mild TBI" is a classification, not a prognosis. It refers to what happened at the moment of injury: a brief loss of consciousness (30 minutes or less), a Glasgow Coma Scale score of 13-15, and post-traumatic amnesia lasting less than 24 hours. That's the clinical definition. It describes the acute event, not how you'll feel three months later.
+A significant number of people diagnosed with mild TBI experience symptoms that last months or years. This is sometimes called post-concussion syndrome. Symptoms include chronic headaches, memory problems, difficulty concentrating, mood changes, light and noise sensitivity, fatigue, and sleep disturbances.
+"Mild" is a severity grade assigned in the first minutes after injury. It has nothing to do with how long your symptoms last or how much your life is disrupted.
+Standard CT scans often miss the kind of microscopic damage that causes these ongoing problems. The brain's white matter, the wiring that connects different regions, can shear and tear in a crash without showing up on a routine scan. Newer imaging tools like diffusion tensor imaging (DTI) can detect this damage. Standard ER equipment doesn't use it.
+
+### Why Insurers Target "Mild" TBI Claims
+Insurance companies are very good at pattern recognition. They know that mild TBI claims have a few features that make them easy to dispute.
+First, the CT scan is usually normal. When an adjuster or defense attorney says "the imaging showed nothing," juries sometimes believe that means nothing happened. It doesn't, but it creates reasonable doubt that takes work to overcome.
+Second, the symptoms are subjective. Headaches, brain fog, irritability, sleep problems, none of these show up on a blood test. That means the defense can argue you're exaggerating, that your symptoms are unrelated to the crash, or that a pre-existing condition is to blame.
+Third, many victims look fine. You walk into the claims office. You speak clearly. The adjuster sees a person who doesn't "look" brain-injured. They write an internal note to that effect.
+What this adds up to: insurers frequently make lowball early offers on mild TBI claims, hoping you'll accept quickly before the full impact of your injury is clear. Some adjusters move fast, sometimes calling within hours of a crash, specifically because early settlements are almost always for less than a fully developed claim is worth. If you've already received a call like that, read our post on what adjusters aren't telling you when they ask for a recorded statement.
+
+### The Specific Ways These Claims Get Underpaid
+
+#### Settling before symptoms peak
+Post-concussion symptoms sometimes don't reach their worst point until weeks after the crash. If you settle in the first month, you may not yet know you have a cognitive deficit that will affect your ability to do your job. Texas law gives you one chance to settle. Once you sign a release, you can't come back for more even if your condition worsens. Under Texas Civil Practice & Remedies Code § 16.003, the standard personal injury statute of limitations is two years from the date of the crash. That's your window. Don't rush to close it.
+
+#### Missing the full scope of damages
+TBI claims can include far more than medical bills. Texas law allows injury victims to seek compensation for future medical treatment, lost earning capacity (not just current lost wages), physical pain and mental anguish (both past and future), and loss of enjoyment of life. If a mild TBI leaves you unable to focus well enough to do your job, that lost earning capacity can represent a significant portion of your total damages. Quick settlements rarely account for it.
+
+#### Inadequate medical documentation
+If you go home from the ER and don't follow up with a neurologist or neuropsychologist, you have almost no medical record to support a future claim. Gaps in treatment are one of the first things defense attorneys flag. They argue that if you were really hurt, you would have kept seeking treatment. Consistent, documented care with the right specialists is essential, not just for your health, but for your claim.
+
+#### Blaming a pre-existing condition
+Had a previous concussion? History of migraines? Depression or anxiety? The insurer's doctor, often called an "independent" medical examiner (though the exam is anything but independent on your behalf), may try to attribute your current symptoms to a prior condition instead of the crash. Texas law actually protects you here. The eggshell plaintiff rule under Texas law says a defendant takes you as they find you. If the crash aggravated or accelerated a pre-existing vulnerability, you can still recover.
+
+### Building a TBI Claim That Holds Up
+
+#### Get to the right doctors. quickly
+Your primary care doctor is a starting point. But TBI claims almost always require specialist documentation. That typically means a neurologist to evaluate neurological function, and in many cases a neuropsychologist who conducts formal cognitive testing. Neuropsychological testing produces objective, measurable data about memory, attention, processing speed, and executive function. That's the kind of documentation that is very hard for the defense to dismiss as "subjective."
+Memorial Hermann in the Texas Medical Center has a full concussion program. TIRR Memorial Hermann is one of the country's most respected brain injury rehabilitation programs and is right here in Houston. Getting evaluated at a recognized facility matters. It adds credibility to your diagnosis and your records.
+
+#### Document your daily life
+Keep a symptom journal. Write down your headaches, your cognitive struggles, the things you can no longer do that you could before the crash. Ask people close to you, a spouse, a sibling, a coworker, to write down what they've observed. These personal accounts aren't a substitute for medical records, but they fill in the human picture that records alone can miss.
+
+#### Preserve evidence from the crash itself
+The force of impact matters in a TBI claim. Photos of the vehicles, the crash report from Harris County or the Houston Police Department, witness contact information, and any dashcam footage are all relevant. If the crash involved an 18-wheeler, common on the I-69 corridor south of downtown or along the US-59 freight routes, there may be electronic logging data, black box data, and driver records that need to be obtained quickly before they're overwritten. Evidence like that doesn't wait.
+
+#### Be careful what you say to the insurer
+Don't give a recorded statement to the at-fault driver's insurer before talking to an attorney. Don't post about the crash or your recovery on social media. Defense teams regularly pull social media posts to argue that someone who went to a family barbecue can't really be suffering from cognitive impairment. This is not fair, but it happens.
+
+### What Texas Law Says About Your Damages
+Texas is a modified comparative fault state. Your recovery is reduced by whatever percentage of fault is assigned to you, as long as that percentage is 50% or below. If you're found 51% or more at fault, you recover nothing. This matters in TBI cases because defense attorneys sometimes argue that your own driving behavior contributed to the crash, hoping to either eliminate or significantly reduce your claim.
+Beyond fault, Texas law recognizes both economic and non-economic damages in personal injury cases. Economic damages cover the concrete, calculable losses: medical bills already incurred, future treatment costs, lost wages, and reduced earning capacity. Non-economic damages cover the harder-to-quantify losses: physical pain, mental anguish, disfigurement, and loss of enjoyment of life.
+Texas does not cap non-economic damages in standard car and truck accident cases. That's worth knowing, because the ongoing cognitive and emotional effects of a TBI, the daily headaches, the inability to read to your kids at night, the personality changes your spouse has watched unfold, are legitimate components of your claim. Not soft add-ons that a reasonable jury should ignore.
+Texas does not cap non-economic damages in car accident cases. The pain, the cognitive disruption, the life changes. those are real damages, not abstract ones.
+
+### Truck Crashes and TBI: A Higher-Stakes Situation
+A significant number of serious TBI cases in Houston involve commercial trucks. The energy transfer in a collision between a loaded 18-wheeler and a passenger vehicle is enormous. Even a relatively low-speed impact can produce significant head trauma. Houston sits at the crossroads of some of the country's busiest freight corridors, including I-10, I-45, and US-59, and truck-related injuries are common along all of them.
+Truck accident TBI claims are more complex than standard car crash claims. The trucking company's insurer typically carries much larger policy limits, which means they also deploy more aggressive defense teams. There may be multiple parties involved: the driver, the trucking company, a cargo loader, a maintenance contractor. Federal regulations under the FMCSA govern driver hours, vehicle maintenance, and cargo security. Violations of those rules can establish negligence per se, meaning the violation itself is evidence of fault.
+These cases require fast action. Truck black box data, driver logs, and inspection records can be overwritten or destroyed. If your TBI resulted from a commercial truck crash, talk to an attorney before the evidence window closes.
+
+### Red Flags That Your Claim Is Being Mishandled
+Some signs that an insurer is not taking your TBI claim seriously:
+- They offer to settle within the first few weeks, before you've finished treatment or seen a specialist
+- The offer covers only your ER bill and ignores ongoing symptoms
+- They send you to their own doctor for an "independent" medical exam, and that doctor's report concludes your symptoms are unrelated to the crash
+- They ask for access to years of your prior medical records, looking for pre-existing conditions to blame
+- They say your claim is "soft tissue only" despite your documented cognitive symptoms
+None of these moves are illegal on their own. But they're consistent patterns in underpaid TBI claims. An attorney can push back on each one, by challenging the IME methodology, limiting the scope of medical records requests, and building an independent medical foundation that supports your actual diagnosis.
+
+### When to Talk to a Houston Traumatic Brain Injury Lawyer
+You don't need to wait until you feel terrible to call. The earlier an attorney gets involved, the more tools are available: evidence can be preserved, specialists can be identified, and you won't accidentally say something to an adjuster that hurts you later.
+That said, if any of the following describe your situation, talking to an attorney should be a priority, not something you put off until next month:
+- You were diagnosed with a concussion or TBI after a Houston-area car or truck crash
+- You're still experiencing symptoms weeks after the accident
+- You've missed work or expect to in the future
+- The at-fault driver's insurer has already contacted you
+- You feel pressured to settle quickly
+Personal injury attorneys who handle TBI cases in Texas typically work on contingency, meaning you pay nothing upfront and no attorney fee unless there's a recovery. If you want to understand exactly how that works, our post on contingency fees in Texas injury cases breaks it down plainly.
+At Nguyen & Associates, we handle serious injury claims throughout the Houston area and across Texas. If you or someone in your family is dealing with a head injury after a crash, schedule a free case review and we'll talk through what you're facing, in English, Español, or Tiếng Việt.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
 
 ## The insurance adjuster recorded statement trap.
 Source: https://nalawtx.com/blog/what-insurance-adjuster-recorded-statement-trap
