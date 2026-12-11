@@ -12,8 +12,8 @@ Only text that already passed the blog pipeline (compliance, sensitivity,
 fact check) is used. Nothing new is written by AI here.
 
 Environment:
-    GBP_CLIENT_ID, GBP_CLIENT_SECRET, GBP_REFRESH_TOKEN   OAuth (see gbp_auth.py)
-    GBP_ACCOUNT_ID, GBP_LOCATION_ID                       numeric IDs (see gbp_auth.py)
+    GBP_CLIENT_SECRET, GBP_REFRESH_TOKEN   required (see gbp_setup.py)
+    GBP_CLIENT_ID, GBP_ACCOUNT_ID, GBP_LOCATION_ID   optional; a default and a lookup are used when unset
     GBP_IMAGE_URL     optional public photo URL to attach to every post
     DRY_RUN=1         print the post instead of publishing it
     CHECK_AUTH=1      test the Google sign-in and profile access; post nothing
@@ -81,16 +81,52 @@ def build_summary(doc: str, slug: str) -> str:
     return f"{title}\n\n{lede}\n\n{FOOTER}"
 
 
-SECRETS = ("GBP_CLIENT_ID", "GBP_CLIENT_SECRET", "GBP_REFRESH_TOKEN", "GBP_ACCOUNT_ID", "GBP_LOCATION_ID")
+# Only these two are secret. The client ID is public, and the account and location
+# numbers are looked up from Google when they are not set.
+SECRETS = ("GBP_CLIENT_SECRET", "GBP_REFRESH_TOKEN")
+CLIENT_ID = "594166128877-osqctkgndo3av030i49k948sni003l8e.apps.googleusercontent.com"
+
+
+def client_id() -> str:
+    return os.environ.get("GBP_CLIENT_ID", "").strip() or CLIENT_ID
+
+
+def location_path(token: str) -> str:
+    """accounts/<id>/locations/<id> for the firm's profile."""
+    acct, loc = (os.environ.get(k, "").strip() for k in ("GBP_ACCOUNT_ID", "GBP_LOCATION_ID"))
+    if acct and loc:
+        return f"accounts/{acct}/locations/{loc}"
+
+    def get(url):
+        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as exc:
+            sys.exit(f"[gbp] Signed in, but Google refused to list the profile ({exc.code}): {exc.read().decode()[:600]}")
+
+    found = []
+    for a in get("https://mybusinessaccountmanagement.googleapis.com/v1/accounts").get("accounts", []):
+        locs = get(f"https://mybusinessbusinessinformation.googleapis.com/v1/{a['name']}/locations"
+                   "?readMask=name,title&pageSize=100")
+        for l in locs.get("locations", []):
+            found.append((f"{a['name']}/{l['name']}", l.get("title", "")))
+    firm = [f for f in found if "nguyen" in f[1].lower()]
+    if len(firm) == 1 or len(found) == 1:
+        path, title = (firm or found)[0]
+        print(f"[gbp] Profile: {title}")
+        return path
+    sys.exit(f"[gbp] Could not tell which profile to post to ({len(found)} found). "
+             "Set GBP_ACCOUNT_ID and GBP_LOCATION_ID.")
 
 
 def access_token() -> str:
     missing = [name for name in SECRETS if not os.environ.get(name, "").strip()]
     if missing:
         sys.exit(f"[gbp] These repo secrets are empty or not set: {', '.join(missing)}. "
-                 "Run .github/scripts/gbp_auth.py and save the values it prints.")
+                 "Run .github/scripts/gbp_setup.py to save them.")
     data = urllib.parse.urlencode({
-        "client_id": os.environ["GBP_CLIENT_ID"].strip(),
+        "client_id": client_id(),
         "client_secret": os.environ["GBP_CLIENT_SECRET"].strip(),
         "refresh_token": os.environ["GBP_REFRESH_TOKEN"].strip(),
         "grant_type": "refresh_token",
@@ -112,10 +148,7 @@ def check_auth() -> int:
     """Sign in and read the profile's posts. Publishes nothing."""
     token = access_token()
     print("[gbp] Sign-in works.")
-    url = (
-        "https://mybusiness.googleapis.com/v4/accounts/"
-        f"{os.environ['GBP_ACCOUNT_ID'].strip()}/locations/{os.environ['GBP_LOCATION_ID'].strip()}/localPosts?pageSize=1"
-    )
+    url = f"https://mybusiness.googleapis.com/v4/{location_path(token)}/localPosts?pageSize=1"
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -128,14 +161,12 @@ def check_auth() -> int:
 
 
 def create_post(body: dict) -> dict:
-    url = (
-        "https://mybusiness.googleapis.com/v4/accounts/"
-        f"{os.environ['GBP_ACCOUNT_ID']}/locations/{os.environ['GBP_LOCATION_ID']}/localPosts"
-    )
+    token = access_token()
+    url = f"https://mybusiness.googleapis.com/v4/{location_path(token)}/localPosts"
     req = urllib.request.Request(
         url,
         data=json.dumps(body).encode(),
-        headers={"Authorization": f"Bearer {access_token()}", "Content-Type": "application/json"},
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
         method="POST",
     )
     try:
