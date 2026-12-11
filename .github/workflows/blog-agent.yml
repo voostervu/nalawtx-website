@@ -85,6 +85,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python .github/scripts/translate_page.py "${{ steps.ceo.outputs.slug }}" --section blog
 
+      # Download button for the Crash Playbook above the footer, in each language.
+      - name: Add the Playbook download band
+        if: steps.ceo.outputs.slug != ''
+        continue-on-error: true
+        run: python .github/scripts/add_playbook_band.py "${{ steps.ceo.outputs.slug }}"
+
       - name: Configure git
         if: steps.ceo.outputs.slug != ''
         run: |

@@ -48,6 +48,12 @@ jobs:
           SLUG: ${{ inputs.slug }}
         run: python .github/scripts/translate_page.py "$SLUG" --section blog
 
+      - name: Add the Playbook download band
+        continue-on-error: true
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: python .github/scripts/add_playbook_band.py "$SLUG"
+
       - name: Commit
         env:
           SLUG: ${{ inputs.slug }}
