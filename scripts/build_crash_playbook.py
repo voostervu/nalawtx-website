@@ -391,8 +391,8 @@ class Grid(Block):
 class CTA(Block):
     before = 1.3
 
-    def __init__(self, s, title, call, visit):
-        self.s = s
+    def __init__(self, s, title, call, visit, site):
+        self.s, self.site = s, site
         call = call.replace("#2F4C8A", hexof(GOLD_LIGHT))
         self.ps = [
             Paragraph(title, ParagraphStyle("a", fontName="Sans-Bold", fontSize=8.6 * s, leading=11 * s, textColor=GOLD_LIGHT, alignment=1)),
@@ -411,9 +411,105 @@ class CTA(Block):
         c.setFillColor(GOLD)
         c.roundRect(M, y - self.h, CW, 4, 2, stroke=0, fill=1)
         yy = y - self.pad
-        for p, h in zip(self.ps, self.hs):
+        for i, (p, h) in enumerate(zip(self.ps, self.hs)):
             p.drawOn(c, M + 30, yy - h)
+            c.linkURL(self.site if i == 2 else TEL, (M + 30, yy - h, M + CW - 30, yy), relative=0)
             yy -= h + self.g
+
+
+class Fields(Block):
+    """Fill-in lines in two columns, each with a small label above it."""
+    after = 1.3
+
+    def __init__(self, s, labels):
+        self.s, self.labels = s, labels
+        self.gut = 22 * s
+        self.w = (CW - self.gut) / 2
+        self.rh = 31 * s
+        self.h = self.rh * ((len(labels) + 1) // 2)
+
+    def draw(self, c, y, slot):
+        s = self.s
+        for i, label in enumerate(self.labels):
+            r, col = divmod(i, 2)
+            x = M + col * (self.w + self.gut)
+            w = self.w
+            if i == len(self.labels) - 1 and col == 0:
+                w = CW                      # a lone last field takes the full width
+            top = y - r * self.rh
+            c.setFont("Sans-Bold", 7.3 * s)
+            c.setFillColor(MUTED)
+            c.drawString(x, top - 8 * s, label.upper())
+            c.setStrokeColor(HexColor("#B9B2A2"))
+            c.setLineWidth(0.8)
+            c.line(x, top - self.rh + 5 * s, x + w, top - self.rh + 5 * s)
+
+
+class PhotoCard(Block):
+    """Top-down car with a camera at each corner, beside a tick list."""
+    before = 1.2
+
+    def __init__(self, s, title, items):
+        self.s = s
+        self.pad = 15 * s
+        self.dw = 150 * s
+        self.t = Paragraph(title, st("h2", s))
+        tw = CW - 2 * self.pad - self.dw - 18 * s
+        self.th = self.t.wrap(tw, H)[1]
+        self.ps = [Paragraph(i, st("small", s)) for i in items]
+        self.hs = [p.wrap(tw - 24 * s, H)[1] for p in self.ps]
+        self.g = 7 * s
+        self.h = max(2 * self.pad + self.th + 9 * s + sum(self.hs) + self.g * (len(items) - 1), 2 * self.pad + 112 * s)
+
+    def draw(self, c, y, slot):
+        s, pad = self.s, self.pad
+        c.setFillColor(CREAM)
+        c.roundRect(M, y - self.h, CW, self.h, 8, stroke=0, fill=1)
+        # car, seen from above
+        cx, cy = M + pad + self.dw / 2, y - self.h / 2
+        bw, bh = 46 * s, 96 * s
+        c.setFillColor(NAVY)
+        for dx in (-1, 1):
+            for dy in (-1, 1):
+                c.roundRect(cx + dx * bw / 2 - 4 * s, cy + dy * bh * 0.29 - 9 * s, 8 * s, 18 * s, 2.5 * s, stroke=0, fill=1)
+        c.setFillColor(WHITE)
+        c.setStrokeColor(NAVY)
+        c.setLineWidth(1.6 * s)
+        c.roundRect(cx - bw / 2, cy - bh / 2, bw, bh, 13 * s, stroke=1, fill=1)
+        c.setFillColor(HexColor("#C9D2E6"))
+        c.setLineWidth(1 * s)
+        c.roundRect(cx - bw / 2 + 6 * s, cy + bh * 0.1, bw - 12 * s, 17 * s, 4 * s, stroke=1, fill=1)
+        c.roundRect(cx - bw / 2 + 7 * s, cy - bh * 0.34, bw - 14 * s, 12 * s, 4 * s, stroke=1, fill=1)
+        c.setStrokeColor(GOLD)
+        c.setLineWidth(1.1 * s)
+        c.setDash(3 * s, 3 * s)
+        isz = 19 * s
+        for dx in (-1, 1):
+            for dy in (-1, 1):
+                ex, ey = cx + dx * (self.dw / 2 - isz / 2 - 2 * s), cy + dy * (bh / 2 - 4 * s)
+                c.line(cx + dx * (bw / 2 + 5 * s), cy + dy * (bh / 2 - 12 * s), ex - dx * (isz / 2 + 3 * s), ey - dy * 3 * s)
+        c.setDash()
+        for dx in (-1, 1):
+            for dy in (-1, 1):
+                ex, ey = cx + dx * (self.dw / 2 - isz / 2 - 2 * s), cy + dy * (bh / 2 - 4 * s)
+                icon(c, "camera", ex - isz / 2, ey - isz / 2, isz, GOLD, 1.9)
+        # tick list
+        x = M + pad + self.dw + 18 * s
+        content = self.th + 9 * s + sum(self.hs) + self.g * (len(self.ps) - 1)
+        yy = y - (self.h - content) / 2
+        self.t.drawOn(c, x, yy - self.th)
+        yy -= self.th + 9 * s
+        for p, h in zip(self.ps, self.hs):
+            b = 10 * s
+            c.setFillColor(WHITE)
+            c.setStrokeColor(NAVY)
+            c.setLineWidth(1)
+            c.roundRect(x, yy - b - 1.5 * s, b, b, 2, stroke=1, fill=1)
+            p.drawOn(c, x + 24 * s, yy - h)
+            yy -= h + self.g
+
+
+TEL = "tel:+17138429442"
 
 
 # ---------------------------------------------------------------- document
@@ -457,16 +553,18 @@ class Doc:
         self.c.setSubject(self.t["meta_subject"])
         self.c.setAuthor("Nguyen & Associates Injury Law Firm")
         self.page = 0
+        self.started = False
         self.scales = {}
 
-    def start(self, p, band_icon, photo_file=None):
+    def start(self, p, band_icon, photo_file=None, numbered=True):
         """Navy header band (headline + large icon, or a photo), intro, footer. Returns y for content."""
         c = self.c
-        if self.page:
+        if self.started:
             c.showPage()
-        self.page += 1
+        self.started = True
+        self.page += 1 if numbered else 0
         head = Paragraph(p["headline"], ParagraphStyle("hl", fontName="Serif-Bold", fontSize=29, leading=31, textColor=WHITE))
-        hh = head.wrap(CW - 92, H)[1]
+        hh = head.wrap(CW if photo_file else CW - 92, H)[1]
         photo_h = 140 if photo_file else 0
         band = 62 + hh + 20 + photo_h
         c.setFillColor(NAVY)
@@ -484,7 +582,8 @@ class Doc:
         c.drawString(M + 19, top - 30, self.t["running_head"])
         c.setFillColor(HexColor("#AEB6CC"))
         c.setFont("Sans", 6.8)
-        c.drawRightString(W - M, top - 30, f'{self.t["page_word"]} {self.page}')
+        if numbered:
+            c.drawRightString(W - M, top - 30, f'{self.t["page_word"]} {self.page}')
         c.setFont("Sans-Bold", 8)
         c.setFillColor(GOLD)
         c.drawString(M, top - 56, p["eyebrow"].upper())
@@ -503,10 +602,15 @@ class Doc:
         c.setFont("Sans-Bold", 7.4)
         c.setFillColor(NAVY)
         c.drawString(M, 37, "(713) 842-9442")
+        c.linkURL(TEL, (M, 33, M + 58, 46), relative=0)
         c.setFont("Sans", 7)
         c.setFillColor(MUTED)
-        c.drawString(M + 62, 37, "·  nalawtx.com  ·  10050 Northwest Fwy #200, Houston, TX 77092")
-        c.drawRightString(W - M, 37, self.t["footer_right"])
+        right = self.t["footer_right"]
+        left = "·  nalawtx.com  ·  10050 Northwest Fwy #200, Houston, TX 77092"
+        if M + 62 + pdfmetrics.stringWidth(left, "Sans", 7) + 14 > W - M - pdfmetrics.stringWidth(right, "Sans", 7):
+            left = "·  nalawtx.com  ·  Houston, TX"
+        c.drawString(M + 62, 37, left)
+        c.drawRightString(W - M, 37, right)
         return y
 
     def flow(self, y, make, floor=FLOOR, lo=0.74, hi=1.3, min_gap=9.0, max_gap=26.0):
@@ -534,34 +638,52 @@ class Doc:
         c, t = self.c, self.t
         c.setFillColor(NAVY)
         c.rect(0, 0, W, H, stroke=0, fill=1)
-        ph = 440
+        ph = 425
         c.drawImage(photo("attorneys-conference-1.jpg", W, ph, focus_y=0.3, px=1700, tint=0.22, fade=0.62), 0, H - ph, width=W, height=ph)
         c.setStrokeColor(GOLD)
         c.setLineWidth(0.7)
         c.rect(20, 20, W - 40, H - 40, stroke=1, fill=0)
         c.setFont("Sans-Bold", 8)
         c.setFillColor(GOLD)
-        c.drawCentredString(W / 2, 372, t["cover_eyebrow"])
+        c.drawCentredString(W / 2, 398, t["cover_eyebrow"])
         c.setLineWidth(1.4)
-        c.line(W / 2 - 16, 360, W / 2 + 16, 360)
+        c.line(W / 2 - 16, 386, W / 2 + 16, 386)
         title = ParagraphStyle("ct", fontName="Serif-Bold", fontSize=50, leading=50, textColor=WHITE, alignment=1)
         p = Paragraph(t["cover_title"], title)
         h = p.wrap(CW, H)[1]
-        p.drawOn(c, M, 340 - h)
-        sub = ParagraphStyle("cs", fontName="Serif-Italic", fontSize=16.5, leading=22, textColor=GOLD_LIGHT, alignment=1)
+        p.drawOn(c, M, 368 - h)
+        sub = ParagraphStyle("cs", fontName="Serif-Italic", fontSize=16.5, leading=21, textColor=GOLD_LIGHT, alignment=1)
         p2 = Paragraph(t["cover_sub"], sub)
         h2 = p2.wrap(CW - 60, H)[1]
-        p2.drawOn(c, M + 30, 340 - h - 20 - h2)
+        p2.drawOn(c, M + 30, 368 - h - 16 - h2)
+        # what is inside: four chips
+        chips = [("siren", t["p2"]["eyebrow"]), ("calendar-days", t["p3"]["eyebrow"]),
+                 ("eye-off", t["p5"]["eyebrow"]), ("calendar-clock", t["p7"]["eyebrow"])]
+        cw_, gut = 112, 10
+        x0 = (W - (4 * cw_ + 3 * gut)) / 2
+        top = 368 - h - 16 - h2 - 24
+        lab = ParagraphStyle("chip", fontName="Sans-Bold", fontSize=6.6, leading=8.6, textColor=WHITE, alignment=1)
+        for i, (ic, text) in enumerate(chips):
+            x = x0 + i * (cw_ + gut)
+            c.setFillColor(NAVY2)
+            c.setStrokeColor(HexColor("#2C3A6B"))
+            c.setLineWidth(0.6)
+            c.roundRect(x, top - 50, cw_, 50, 6, stroke=1, fill=1)
+            icon(c, ic, x + cw_ / 2 - 9, top - 24, 18, GOLD_LIGHT, 1.7)
+            lp = Paragraph(text.upper(), lab)
+            lh = lp.wrap(cw_ - 10, H)[1]
+            lp.drawOn(c, x + 5, top - 30 - lh)
         mark = os.path.join(ROOT, "assets", "mark-gold.png")
-        mw = 30
-        c.drawImage(mark, (W - mw) / 2, 104, width=mw, height=mw * 367 / 400.0, mask="auto")
+        mw = 26
+        c.drawImage(mark, (W - mw) / 2, 88, width=mw, height=mw * 367 / 400.0, mask="auto")
         c.setFillColor(WHITE)
         c.setFont("Serif", 13.5)
-        c.drawCentredString(W / 2, 82, "Nguyen & Associates Injury Law Firm")
+        c.drawCentredString(W / 2, 70, "Nguyen & Associates Injury Law Firm")
         c.setFont("Sans", 7.6)
         c.setFillColor(GOLD_LIGHT)
-        c.drawCentredString(W / 2, 66, f'{t["published_by"]}  ·  (713) 842-9442  ·  nalawtx.com')
-        c.drawCentredString(W / 2, 53, t["cover_langs"])
+        c.drawCentredString(W / 2, 55, f'{t["published_by"]}  ·  (713) 842-9442  ·  nalawtx.com')
+        c.drawCentredString(W / 2, 43, t["cover_langs"])
+        c.linkURL(TEL, (W / 2 - 110, 40, W / 2 + 110, 64), relative=0)
         c.showPage()
 
     def build(self):
@@ -627,6 +749,18 @@ class Doc:
             ListCard(s, p["red_title"], p["red"], RED, RED_BG, "circle-x"),
         ], max_gap=30)
 
+        p = t["ws"]
+        y = self.start(p, "notebook-pen", numbered=False)
+        self.flow(y, lambda s: [
+            Text(p["driver_title"], st("h2", s), after=0.7),
+            Fields(s, p["driver"]),
+            Text(p["crash_title"], st("h2", s), after=0.7),
+            Fields(s, p["crash"]),
+            Text(p["witness_title"], st("h2", s), after=0.7),
+            Fields(s, p["witness"]),
+            PhotoCard(s, p["photos_title"], p["photos"]),
+        ], hi=1.15, max_gap=22)
+
         p = t["p9"]
         y = self.start(p, None, photo_file="team-photo.jpg")
         disc = Paragraph(p["disclaimer"], ParagraphStyle("d", fontName="Sans", fontSize=6.9, leading=9.3, textColor=MUTED))
@@ -635,7 +769,8 @@ class Doc:
         self.flow(y, lambda s: [
             Text(p["diff_title"], st("h2", s), after=0.6),
             Grid(s, p["diffs"], ["languages", "user-check", "phone", "handshake"]),
-            CTA(s, p["cta_title"], p["cta_call"], p["cta_visit"]),
+            CTA(s, p["cta_title"], p["cta_call"], p["cta_visit"],
+                "https://nalawtx.com/" + ("" if self.lang == "en" else self.lang + "/")),
         ], floor=58 + dh + 10, hi=1.2, min_gap=7)
         self.c.save()
         return self.path

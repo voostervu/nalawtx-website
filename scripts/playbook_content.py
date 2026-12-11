@@ -6,14 +6,27 @@ Keep the legal substance identical across languages. Citations stay in English
 """
 
 EN = {
+    "ws": {
+        "eyebrow": "Keep this in your glovebox",
+        "headline": "Crash scene worksheet.",
+        "intro": "Print this page or save it to your phone. Fill it in at the scene, before anyone leaves.",
+        "driver_title": "The other driver",
+        "driver": ["Name", "Phone", "Driver's license number", "License plate", "Vehicle (make, model, color)", "Insurance company", "Policy number"],
+        "crash_title": "The crash",
+        "crash": ["Date and time", "Location (street and cross street)", "Police agency and officer", "Report or case number"],
+        "witness_title": "Witnesses",
+        "witness": ["Name and phone", "Name and phone"],
+        "photos_title": "Photos to take",
+        "photos": ["All four corners of every vehicle", "Close-ups of the damage", "License plates", "Skid marks, debris and the road", "Traffic signs and signals", "Your visible injuries"],
+    },
     "viz": {"other": "Other driver's share of fault", "you": "Your share of fault", "recover": "You recover",
             "crash": "Day of the crash", "crash_date": "March 15, 2026", "deadline": "Last day to file suit",
             "deadline_date": "March 15, 2028", "span": "2 years"},
     "meta_title": "The Houston Crash Playbook",
     "meta_subject": "What to do in the first 7 days after a Texas car accident",
-    "running_head": "NGUYEN & ASSOCIATES  ·  HOUSTON CRASH PLAYBOOK",
+    "running_head": "NGUYEN & ASSOCIATES INJURY LAW FIRM  ·  HOUSTON CRASH PLAYBOOK",
     "page_word": "PAGE",
-    "footer_right": "© 2026 Nguyen & Associates  ·  Attorney advertising",
+    "footer_right": "© 2026 Nguyen & Associates Injury Law Firm  ·  Attorney advertising",
     "cover_eyebrow": "FREE DOWNLOAD  ·  HOUSTON INJURY LAW",
     "cover_title": "The Houston<br/>Crash Playbook",
     "cover_sub": "What to do in the first 7 days<br/>after a Texas car accident.",
@@ -136,7 +149,7 @@ EN = {
     },
     "p9": {
         "eyebrow": "About us",
-        "headline": "Nguyen &amp; Associates.",
+        "headline": "Nguyen &amp; Associates Injury Law Firm.",
         "intro": "We are a Houston injury law firm built on one idea: the attorney who answers your call is the attorney on your case. From hello to verdict.",
         "diff_title": "What makes us different",
         "diffs": [
@@ -148,19 +161,32 @@ EN = {
         "cta_title": "Ready to talk?",
         "cta_call": "Call <font color='#2F4C8A'>(713) 842-9442</font>.",
         "cta_visit": "Or visit <b>nalawtx.com</b>  ·  Free consultation  ·  No fee unless we win.",
-        "disclaimer": "<b>Disclaimer:</b> This guide is for informational purposes only and does not constitute legal advice. Reading or downloading this guide does not create an attorney-client relationship between you and Nguyen &amp; Associates. Every accident is different. The information here is general; your case has specific facts. If you've been hurt and need representation, contact us or another qualified attorney for a consultation about your specific situation. Past results do not guarantee future outcomes. Vu Nguyen. Principal office: Houston, Texas.",
+        "disclaimer": "<b>Disclaimer:</b> This guide is for informational purposes only and does not constitute legal advice. Reading or downloading this guide does not create an attorney-client relationship between you and Nguyen &amp; Associates Injury Law Firm. Every accident is different. The information here is general; your case has specific facts. If you've been hurt and need representation, contact us or another qualified attorney for a consultation about your specific situation. Past results do not guarantee future outcomes. Vu Nguyen. Principal office: Houston, Texas.",
     },
 }
 
 ES = {
+    "ws": {
+        "eyebrow": "Guárdela en su guantera",
+        "headline": "Hoja para el lugar del choque.",
+        "intro": "Imprima esta página o guárdela en su teléfono. Llénela en el lugar del choque, antes de que alguien se vaya.",
+        "driver_title": "El otro conductor",
+        "driver": ["Nombre", "Teléfono", "Número de licencia de conducir", "Placa", "Vehículo (marca, modelo, color)", "Aseguradora", "Número de póliza"],
+        "crash_title": "El choque",
+        "crash": ["Fecha y hora", "Lugar (calle y cruce)", "Agencia de policía y oficial", "Número de reporte o de caso"],
+        "witness_title": "Testigos",
+        "witness": ["Nombre y teléfono", "Nombre y teléfono"],
+        "photos_title": "Fotos que debe tomar",
+        "photos": ["Las cuatro esquinas de cada vehículo", "Acercamientos de los daños", "Las placas", "Marcas de frenado, escombros y la calle", "Señales y semáforos", "Sus lesiones visibles"],
+    },
     "viz": {"other": "Culpa del otro conductor", "you": "Su parte de la culpa", "recover": "Usted recibe",
             "crash": "Día del choque", "crash_date": "15 de marzo de 2026", "deadline": "Último día para demandar",
             "deadline_date": "15 de marzo de 2028", "span": "2 años"},
     "meta_title": "Manual de Choques de Houston",
     "meta_subject": "Qué hacer en los primeros 7 días después de un accidente automovilístico en Texas",
-    "running_head": "NGUYEN & ASSOCIATES  ·  MANUAL DE CHOQUES DE HOUSTON",
+    "running_head": "NGUYEN & ASSOCIATES INJURY LAW FIRM  ·  MANUAL DE CHOQUES DE HOUSTON",
     "page_word": "PÁGINA",
-    "footer_right": "© 2026 Nguyen & Associates  ·  Publicidad de abogado",
+    "footer_right": "© 2026 Nguyen & Associates Injury Law Firm  ·  Publicidad de abogado",
     "cover_eyebrow": "DESCARGA GRATIS  ·  ABOGADOS DE LESIONES EN HOUSTON",
     "cover_title": "Manual de Choques<br/>de Houston",
     "cover_sub": "Qué hacer en los primeros 7 días después<br/>de un accidente automovilístico en Texas.",
@@ -283,7 +309,7 @@ ES = {
     },
     "p9": {
         "eyebrow": "Quiénes somos",
-        "headline": "Nguyen &amp; Associates.",
+        "headline": "Nguyen &amp; Associates Injury Law Firm.",
         "intro": "Somos un bufete de abogados de lesiones en Houston fundado en una idea: el abogado que contesta su llamada es el abogado de su caso. Desde el primer saludo hasta el veredicto.",
         "diff_title": "Lo que nos hace diferentes",
         "diffs": [
@@ -295,19 +321,32 @@ ES = {
         "cta_title": "¿Listo para hablar?",
         "cta_call": "Llame al <font color='#2F4C8A'>(713) 842-9442</font>.",
         "cta_visit": "O visite <b>nalawtx.com/es</b>  ·  Consulta gratis  ·  No cobramos a menos que ganemos.",
-        "disclaimer": "<b>Aviso legal:</b> Esta guía es solo para fines informativos y no constituye asesoría legal. Leer o descargar esta guía no crea una relación abogado-cliente entre usted y Nguyen &amp; Associates. Cada accidente es diferente. La información aquí es general; su caso tiene hechos específicos. Si usted se lesionó y necesita representación, comuníquese con nosotros o con otro abogado calificado para una consulta sobre su situación específica. Los resultados pasados no garantizan resultados futuros. Esta es una traducción de la versión en inglés. Vu Nguyen. Oficina principal: Houston, Texas.",
+        "disclaimer": "<b>Aviso legal:</b> Esta guía es solo para fines informativos y no constituye asesoría legal. Leer o descargar esta guía no crea una relación abogado-cliente entre usted y Nguyen &amp; Associates Injury Law Firm. Cada accidente es diferente. La información aquí es general; su caso tiene hechos específicos. Si usted se lesionó y necesita representación, comuníquese con nosotros o con otro abogado calificado para una consulta sobre su situación específica. Los resultados pasados no garantizan resultados futuros. Esta es una traducción de la versión en inglés. Vu Nguyen. Oficina principal: Houston, Texas.",
     },
 }
 
 VI = {
+    "ws": {
+        "eyebrow": "Để sẵn trong hộc xe",
+        "headline": "Phiếu ghi tại hiện trường.",
+        "intro": "Hãy in trang này hoặc lưu vào điện thoại. Điền ngay tại hiện trường, trước khi mọi người rời đi.",
+        "driver_title": "Tài xế kia",
+        "driver": ["Họ tên", "Số điện thoại", "Số bằng lái", "Biển số xe", "Xe (hãng, kiểu, màu)", "Công ty bảo hiểm", "Số hợp đồng bảo hiểm"],
+        "crash_title": "Vụ tai nạn",
+        "crash": ["Ngày và giờ", "Địa điểm (đường và giao lộ)", "Cơ quan cảnh sát và tên cảnh sát viên", "Số biên bản hoặc số hồ sơ"],
+        "witness_title": "Nhân chứng",
+        "witness": ["Họ tên và số điện thoại", "Họ tên và số điện thoại"],
+        "photos_title": "Hình cần chụp",
+        "photos": ["Bốn góc của mỗi xe", "Cận cảnh chỗ hư hại", "Biển số xe", "Vết thắng, mảnh vỡ và mặt đường", "Biển báo và đèn giao thông", "Thương tích nhìn thấy được của bạn"],
+    },
     "viz": {"other": "Phần lỗi của tài xế kia", "you": "Phần lỗi của bạn", "recover": "Bạn được bồi thường",
             "crash": "Ngày xảy ra tai nạn", "crash_date": "15 tháng 3 năm 2026", "deadline": "Hạn chót nộp đơn kiện",
             "deadline_date": "15 tháng 3 năm 2028", "span": "2 năm"},
     "meta_title": "Sổ tay Tai nạn Houston",
     "meta_subject": "Những việc cần làm trong 7 ngày đầu sau tai nạn xe hơi tại Texas",
-    "running_head": "NGUYEN & ASSOCIATES  ·  SỔ TAY TAI NẠN HOUSTON",
+    "running_head": "NGUYEN & ASSOCIATES INJURY LAW FIRM  ·  SỔ TAY TAI NẠN HOUSTON",
     "page_word": "TRANG",
-    "footer_right": "© 2026 Nguyen & Associates  ·  Quảng cáo luật sư",
+    "footer_right": "© 2026 Nguyen & Associates Injury Law Firm  ·  Quảng cáo luật sư",
     "cover_eyebrow": "TẢI MIỄN PHÍ  ·  LUẬT SƯ THƯƠNG TÍCH TẠI HOUSTON",
     "cover_title": "Sổ tay<br/>Tai nạn Houston",
     "cover_sub": "Những việc cần làm trong 7 ngày đầu<br/>sau tai nạn xe hơi tại Texas.",
@@ -430,7 +469,7 @@ VI = {
     },
     "p9": {
         "eyebrow": "Về chúng tôi",
-        "headline": "Nguyen &amp; Associates.",
+        "headline": "Nguyen &amp; Associates Injury Law Firm.",
         "intro": "Chúng tôi là văn phòng luật thương tích tại Houston được xây dựng trên một nguyên tắc: luật sư nghe điện thoại của bạn cũng chính là luật sư lo hồ sơ của bạn. Từ lời chào đầu tiên cho đến phán quyết.",
         "diff_title": "Điều làm chúng tôi khác biệt",
         "diffs": [
@@ -442,7 +481,7 @@ VI = {
         "cta_title": "Bạn cần nói chuyện?",
         "cta_call": "Gọi <font color='#2F4C8A'>(713) 842-9442</font>.",
         "cta_visit": "Hoặc truy cập <b>nalawtx.com/vi</b>  ·  Tư vấn miễn phí  ·  Không thắng không lấy phí.",
-        "disclaimer": "<b>Lưu ý pháp lý:</b> Sổ tay này chỉ nhằm mục đích cung cấp thông tin và không phải là tư vấn pháp lý. Việc đọc hoặc tải sổ tay này không tạo ra quan hệ luật sư – thân chủ giữa bạn và Nguyen &amp; Associates. Mỗi vụ tai nạn đều khác nhau. Thông tin ở đây là thông tin chung; hồ sơ của bạn có những tình tiết riêng. Nếu bạn bị thương và cần người đại diện, hãy liên lạc với chúng tôi hoặc một luật sư có chuyên môn khác để được tư vấn về trường hợp cụ thể của bạn. Kết quả trong quá khứ không bảo đảm kết quả trong tương lai. Đây là bản dịch từ bản tiếng Anh. Vu Nguyen. Văn phòng chính: Houston, Texas.",
+        "disclaimer": "<b>Lưu ý pháp lý:</b> Sổ tay này chỉ nhằm mục đích cung cấp thông tin và không phải là tư vấn pháp lý. Việc đọc hoặc tải sổ tay này không tạo ra quan hệ luật sư – thân chủ giữa bạn và Nguyen &amp; Associates Injury Law Firm. Mỗi vụ tai nạn đều khác nhau. Thông tin ở đây là thông tin chung; hồ sơ của bạn có những tình tiết riêng. Nếu bạn bị thương và cần người đại diện, hãy liên lạc với chúng tôi hoặc một luật sư có chuyên môn khác để được tư vấn về trường hợp cụ thể của bạn. Kết quả trong quá khứ không bảo đảm kết quả trong tương lai. Đây là bản dịch từ bản tiếng Anh. Vu Nguyen. Văn phòng chính: Houston, Texas.",
     },
 }
 
