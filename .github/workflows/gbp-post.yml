@@ -43,10 +43,16 @@ jobs:
       - name: Choose the article
         id: pick
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.check_auth) }}
+        env:
+          HAVE_SIGNIN: ${{ secrets.GBP_REFRESH_TOKEN != '' && '1' || '' }}
+          PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: |
           SLUG="$(python .github/scripts/gbp_post.py --pick ${{ inputs.slug != '' && format('--slug "{0}"', inputs.slug) || '' }})"
           echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
-          if [ -n "$SLUG" ] && [ ! -f "assets/posts/$SLUG.jpg" ]; then echo "need_image=1" >> "$GITHUB_OUTPUT"; fi
+          # Make an image only when the post can actually go out (or for a preview run).
+          if [ -n "$SLUG" ] && [ ! -f "assets/posts/$SLUG.jpg" ] && { [ -n "$HAVE_SIGNIN" ] || [ "$PREVIEW" = "true" ]; }; then
+            echo "need_image=1" >> "$GITHUB_OUTPUT"
+          fi
           echo "Article: ${SLUG:-none}"
 
       - name: Write the image text

@@ -168,6 +168,14 @@ def main() -> int:
         print(slug)
         return 0
 
+    # Until the Google sign-in is set up there is nothing to post with. Skip quietly
+    # (with a notice on the run) instead of failing every week; --check-auth still reports it as an error.
+    missing = [name for name in SECRETS if not os.environ.get(name, "").strip()]
+    if missing and not dry:
+        print(f"::warning::Google Business Profile post skipped: the sign-in is not set up yet "
+              f"(repo secrets missing: {', '.join(missing)}). Article waiting: {slug}")
+        return 0
+
     body = {
         "languageCode": "en-US",
         "topicType": "STANDARD",
