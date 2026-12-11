@@ -27,7 +27,7 @@ EN = {
         "items": [
             ("Personal Injury Protection (PIP).", "It is on your own auto policy unless you turned it down in writing. It pays medical bills and part of your lost income no matter who caused the crash. Many policies carry $2,500. Some carry more."),
             ("Medical Payments (MedPay).", "Optional coverage on your own policy that pays medical bills up to its limit, regardless of fault."),
-            ("Your health insurance.", "Use it. It may ask to be repaid from your settlement later, but it keeps the bills from piling up now."),
+            ("Your health insurance.", "Use it unless told otherwise. It may ask to be repaid from your settlement later, but it keeps the bills from piling up now."),
             ("Treatment on a letter of protection.", "Some doctors agree to wait and be paid from the settlement. It is a way to get care without insurance, but those bills come out of your recovery."),
             ("Hospital liens.", "A Texas hospital that treats you soon after the crash can file a lien against your claim. It has to be dealt with before the case closes."),
         ],
@@ -244,7 +244,7 @@ ES = {
         "items": [
             ("Protección contra Lesiones Personales (PIP).", "Está en su propia póliza de auto a menos que la haya rechazado por escrito. Paga cuentas médicas y parte de sus ingresos perdidos sin importar quién causó el choque. Muchas pólizas tienen $2,500. Algunas tienen más."),
             ("Pagos Médicos (MedPay).", "Cobertura opcional de su propia póliza que paga cuentas médicas hasta su límite, sin importar quién tuvo la culpa."),
-            ("Su seguro médico.", "Úselo. Puede pedir que se le reembolse de su acuerdo más adelante, pero evita que las cuentas se acumulen ahora."),
+            ("Su seguro médico.", "Úselo, a menos que le indiquen otra cosa. Puede pedir que se le reembolse de su acuerdo más adelante, pero evita que las cuentas se acumulen ahora."),
             ("Tratamiento con carta de protección.", "Algunos médicos aceptan esperar y cobrar del acuerdo. Es una manera de recibir atención sin seguro, pero esas cuentas salen de su compensación."),
             ("Gravámenes de hospital.", "Un hospital de Texas que lo atiende poco después del choque puede registrar un gravamen contra su reclamo. Hay que resolverlo antes de cerrar el caso."),
         ],
@@ -461,7 +461,7 @@ VI = {
         "items": [
             ("Bảo hiểm thương tích cá nhân (PIP).", "Có sẵn trong hợp đồng bảo hiểm xe của bạn, trừ khi bạn đã từ chối bằng văn bản. PIP trả hóa đơn y tế và một phần thu nhập bị mất, bất kể ai gây ra tai nạn. Nhiều hợp đồng có mức $2,500. Một số có mức cao hơn."),
             ("Bảo hiểm chi phí y tế (MedPay).", "Quyền lợi tùy chọn trong hợp đồng của bạn, trả hóa đơn y tế đến mức giới hạn, bất kể ai có lỗi."),
-            ("Bảo hiểm sức khỏe của bạn.", "Hãy dùng. Sau này họ có thể yêu cầu được hoàn lại từ khoản bồi thường của bạn, nhưng lúc này hóa đơn sẽ không bị dồn lại."),
+            ("Bảo hiểm sức khỏe của bạn.", "Hãy dùng, trừ khi bạn được hướng dẫn khác. Sau này họ có thể yêu cầu được hoàn lại từ khoản bồi thường của bạn, nhưng lúc này hóa đơn sẽ không bị dồn lại."),
             ("Điều trị theo thư bảo đảm thanh toán.", "Một số bác sĩ đồng ý chờ và nhận tiền từ khoản bồi thường. Đây là cách được điều trị khi không có bảo hiểm, nhưng các hóa đơn đó sẽ trừ vào khoản bạn nhận được."),
             ("Quyền giữ khoản bồi thường của bệnh viện.", "Bệnh viện ở Texas điều trị cho bạn ngay sau tai nạn có thể đăng ký quyền đòi tiền từ hồ sơ của bạn. Việc này phải được giải quyết trước khi hồ sơ kết thúc."),
         ],
