@@ -145,7 +145,7 @@ EN = {
         "cta_title": "Ready to talk?",
         "cta_call": "Call <font color='#2F4C8A'>(713) 842-9442</font>.",
         "cta_visit": "Or visit <b>nalawtx.com</b>  ·  Free consultation  ·  No fee unless we win.",
-        "disclaimer": "<b>Disclaimer:</b> This guide is for informational purposes only and does not constitute legal advice. Reading or downloading this guide does not create an attorney-client relationship between you and Nguyen &amp; Associates. Every accident is different. The information here is general; your case has specific facts. If you've been hurt and need representation, contact us or another qualified attorney for a consultation about your specific situation. Past results do not guarantee future outcomes. Vu Nguyen, Texas Bar No. 24094870. Principal office: Houston, Texas.",
+        "disclaimer": "<b>Disclaimer:</b> This guide is for informational purposes only and does not constitute legal advice. Reading or downloading this guide does not create an attorney-client relationship between you and Nguyen &amp; Associates. Every accident is different. The information here is general; your case has specific facts. If you've been hurt and need representation, contact us or another qualified attorney for a consultation about your specific situation. Past results do not guarantee future outcomes. Vu Nguyen. Principal office: Houston, Texas.",
     },
 }
 
@@ -289,7 +289,7 @@ ES = {
         "cta_title": "¿Listo para hablar?",
         "cta_call": "Llame al <font color='#2F4C8A'>(713) 842-9442</font>.",
         "cta_visit": "O visite <b>nalawtx.com/es</b>  ·  Consulta gratis  ·  No cobramos a menos que ganemos.",
-        "disclaimer": "<b>Aviso legal:</b> Esta guía es solo para fines informativos y no constituye asesoría legal. Leer o descargar esta guía no crea una relación abogado-cliente entre usted y Nguyen &amp; Associates. Cada accidente es diferente. La información aquí es general; su caso tiene hechos específicos. Si usted se lesionó y necesita representación, comuníquese con nosotros o con otro abogado calificado para una consulta sobre su situación específica. Los resultados pasados no garantizan resultados futuros. Esta es una traducción de la versión en inglés. Vu Nguyen, Texas Bar No. 24094870. Oficina principal: Houston, Texas.",
+        "disclaimer": "<b>Aviso legal:</b> Esta guía es solo para fines informativos y no constituye asesoría legal. Leer o descargar esta guía no crea una relación abogado-cliente entre usted y Nguyen &amp; Associates. Cada accidente es diferente. La información aquí es general; su caso tiene hechos específicos. Si usted se lesionó y necesita representación, comuníquese con nosotros o con otro abogado calificado para una consulta sobre su situación específica. Los resultados pasados no garantizan resultados futuros. Esta es una traducción de la versión en inglés. Vu Nguyen. Oficina principal: Houston, Texas.",
     },
 }
 
@@ -433,7 +433,7 @@ VI = {
         "cta_title": "Bạn cần nói chuyện?",
         "cta_call": "Gọi <font color='#2F4C8A'>(713) 842-9442</font>.",
         "cta_visit": "Hoặc truy cập <b>nalawtx.com/vi</b>  ·  Tư vấn miễn phí  ·  Không thắng không lấy phí.",
-        "disclaimer": "<b>Lưu ý pháp lý:</b> Sổ tay này chỉ nhằm mục đích cung cấp thông tin và không phải là tư vấn pháp lý. Việc đọc hoặc tải sổ tay này không tạo ra quan hệ luật sư – thân chủ giữa bạn và Nguyen &amp; Associates. Mỗi vụ tai nạn đều khác nhau. Thông tin ở đây là thông tin chung; hồ sơ của bạn có những tình tiết riêng. Nếu bạn bị thương và cần người đại diện, hãy liên lạc với chúng tôi hoặc một luật sư có chuyên môn khác để được tư vấn về trường hợp cụ thể của bạn. Kết quả trong quá khứ không bảo đảm kết quả trong tương lai. Đây là bản dịch từ bản tiếng Anh. Vu Nguyen, Texas Bar No. 24094870. Văn phòng chính: Houston, Texas.",
+        "disclaimer": "<b>Lưu ý pháp lý:</b> Sổ tay này chỉ nhằm mục đích cung cấp thông tin và không phải là tư vấn pháp lý. Việc đọc hoặc tải sổ tay này không tạo ra quan hệ luật sư – thân chủ giữa bạn và Nguyen &amp; Associates. Mỗi vụ tai nạn đều khác nhau. Thông tin ở đây là thông tin chung; hồ sơ của bạn có những tình tiết riêng. Nếu bạn bị thương và cần người đại diện, hãy liên lạc với chúng tôi hoặc một luật sư có chuyên môn khác để được tư vấn về trường hợp cụ thể của bạn. Kết quả trong quá khứ không bảo đảm kết quả trong tương lai. Đây là bản dịch từ bản tiếng Anh. Vu Nguyen. Văn phòng chính: Houston, Texas.",
     },
 }
 
