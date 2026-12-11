@@ -40,7 +40,7 @@ EN = {
         "items": [
             ("Check your policy for UM/UIM.", "Uninsured and underinsured motorist coverage is on your policy unless you rejected it in writing. It can pay for your injuries and your car when the other driver has no insurance, or not enough."),
             ("Hit-and-run: call the police right away.", "When the driver cannot be identified, this coverage generally requires actual physical contact with your vehicle. A prompt police report helps prove what happened."),
-            ("Car repairs under this coverage.", "The deductible for property damage is $250, which is usually lower than a collision deductible."),
+            ("Car repairs under this coverage.", "The deductible for property damage starts at $250 and can be higher, depending on your policy. It is often lower than a collision deductible."),
             ("Underinsured counts too.", "If the at-fault driver's limits do not cover your losses, your own coverage can make up some of the difference. Talk to a lawyer before you settle with the other insurer. Settling without your own company's consent can put that coverage at risk."),
             ("Your own insurer is now on the other side.", "This claim is made against your own company, and it will evaluate it the way any insurer would. The advice on page 5 still applies."),
         ],
@@ -257,7 +257,7 @@ ES = {
         "items": [
             ("Revise si su póliza tiene UM/UIM.", "La cobertura contra conductores sin seguro o con seguro insuficiente está en su póliza a menos que la haya rechazado por escrito. Puede pagar sus lesiones y su carro cuando el otro conductor no tiene seguro, o no tiene suficiente."),
             ("Fuga: llame a la policía de inmediato.", "Cuando no se puede identificar al conductor, esta cobertura generalmente exige que haya habido contacto físico con su vehículo. Un reporte de policía hecho pronto ayuda a probar lo que pasó."),
-            ("Reparaciones del carro con esta cobertura.", "El deducible por daños a la propiedad es de $250, que normalmente es menor que el deducible de colisión."),
+            ("Reparaciones del carro con esta cobertura.", "El deducible por daños a la propiedad empieza en $250 y puede ser más alto, según su póliza. Muchas veces es menor que el deducible de colisión."),
             ("El seguro insuficiente también cuenta.", "Si los límites del conductor culpable no cubren sus pérdidas, su propia cobertura puede pagar parte de la diferencia. Hable con un abogado antes de llegar a un acuerdo con la otra aseguradora. Hacerlo sin el consentimiento de su propia compañía puede poner en riesgo esa cobertura."),
             ("Su propia aseguradora ahora está del otro lado.", "Este reclamo se hace contra su propia compañía, y ella lo evaluará como lo haría cualquier aseguradora. Los consejos de la página 5 siguen aplicando."),
         ],
@@ -474,7 +474,7 @@ VI = {
         "items": [
             ("Xem hợp đồng của bạn có UM/UIM không.", "Bảo hiểm cho trường hợp tài xế kia không có hoặc không đủ bảo hiểm có sẵn trong hợp đồng của bạn, trừ khi bạn đã từ chối bằng văn bản. Quyền lợi này có thể trả cho thương tích và chiếc xe của bạn."),
             ("Bị tông rồi bỏ chạy: gọi cảnh sát ngay.", "Khi không xác định được tài xế, quyền lợi này thường đòi hỏi xe kia phải thật sự va chạm với xe của bạn. Báo cảnh sát sớm giúp chứng minh điều đã xảy ra."),
-            ("Sửa xe theo quyền lợi này.", "Khoản khấu trừ cho thiệt hại tài sản là $250, thường thấp hơn khoản khấu trừ của bảo hiểm va chạm."),
+            ("Sửa xe theo quyền lợi này.", "Khoản khấu trừ cho thiệt hại tài sản bắt đầu từ $250 và có thể cao hơn, tùy theo hợp đồng của bạn. Mức này thường thấp hơn khoản khấu trừ của bảo hiểm va chạm."),
             ("Bảo hiểm không đủ cũng được tính.", "Nếu mức bảo hiểm của tài xế có lỗi không đủ cho thiệt hại của bạn, bảo hiểm của chính bạn có thể trả một phần chênh lệch. Hãy nói chuyện với luật sư trước khi thỏa thuận với bảo hiểm bên kia. Thỏa thuận mà không có sự đồng ý của công ty bảo hiểm của bạn có thể làm bạn mất quyền lợi này."),
             ("Lúc này công ty bảo hiểm của bạn ở phía bên kia.", "Yêu cầu này là đòi chính công ty của bạn, và họ sẽ xem xét như bất kỳ công ty bảo hiểm nào. Lời khuyên ở trang 5 vẫn áp dụng."),
         ],
