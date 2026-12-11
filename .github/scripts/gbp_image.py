@@ -81,6 +81,7 @@ def ask(slug):
         bad = problems(data)
         if not bad:
             return data
+        print(f"[gbp-image] attempt rejected ({'; '.join(bad)}): {text[:500]!r}")
         messages += [{"role": "assistant", "content": text},
                      {"role": "user", "content": "Fix these and return the JSON again: " + "; ".join(bad)}]
     sys.exit("[gbp-image] The model did not return text that fits the image: " + "; ".join(bad))
