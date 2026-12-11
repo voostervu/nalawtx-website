@@ -2362,7 +2362,7 @@ There is also a separate consideration for toxic exposure claims where the harm 
 Evidence from refinery incidents disappears fast. Plant operators have their own investigators on-site within hours. The sooner you have your own attorney working the case, the better your chances of preserving what matters.
 
 ### How Fault Is Divided When Multiple Parties Are Involved
-Texas uses a system called modified comparative fault. The jury assigns a percentage of fault to each party responsible for the accident, including the plaintiff. Under Texas Civil Practice & Remedies Code § 33.001, you can recover as long as your share of fault is 50% or less. If your share exceeds 51%, you recover nothing.
+Texas uses a system called modified comparative fault. The jury assigns a percentage of fault to each party responsible for the accident, including the plaintiff. Under Texas Civil Practice & Remedies Code § 33.001, you can recover as long as your share of fault is 50% or less. If your share is 51% or more, you recover nothing.
 In a refinery injury case with multiple defendants, plant owner, equipment manufacturer, another contractor, the jury may apportion fault among all of them. Each defendant pays their percentage of the total damages. This matters because even if one defendant has limited resources, others may be well-capitalized corporations with significant insurance coverage.
 Defense lawyers for plant owners and manufacturers are skilled at arguing that injured workers contributed to their own injuries, by not following a procedure, not wearing PPE correctly, or working in an area they shouldn't have entered. These arguments need to be anticipated and addressed early, through witness accounts, training records, and expert testimony.
 
