@@ -9,7 +9,8 @@ Output: assets/houston-crash-playbook.pdf      (English)
 Needs:  pip install reportlab svglib pillow
 Text:   scripts/playbook_content.py
 Icons:  scripts/playbook_icons/ (Lucide, ISC license)
-Photos: assets/attorneys-conference-1.jpg (cover), assets/team-photo.jpg (about)
+Photos: assets/playbook-cover-houston.jpg (cover; "Houston Skyline in Orange and Blue" by
+        Adrian Newell, Unsplash License), assets/team-photo.jpg (about)
 
 Every page sizes its own type so the content fills the page in each language.
 """
@@ -639,7 +640,7 @@ class Doc:
         c.setFillColor(NAVY)
         c.rect(0, 0, W, H, stroke=0, fill=1)
         ph = 425
-        c.drawImage(photo("attorneys-conference-1.jpg", W, ph, focus_y=0.3, px=1700, tint=0.22, fade=0.62), 0, H - ph, width=W, height=ph)
+        c.drawImage(photo("playbook-cover-houston.jpg", W, ph, focus_y=0.45, px=1700, tint=0.08, fade=0.5), 0, H - ph, width=W, height=ph)
         c.setStrokeColor(GOLD)
         c.setLineWidth(0.7)
         c.rect(20, 20, W - 40, H - 40, stroke=1, fill=0)
@@ -684,6 +685,9 @@ class Doc:
         c.drawCentredString(W / 2, 55, f'{t["published_by"]}  ·  (713) 842-9442  ·  nalawtx.com')
         c.drawCentredString(W / 2, 43, t["cover_langs"])
         c.linkURL(TEL, (W / 2 - 110, 40, W / 2 + 110, 64), relative=0)
+        c.setFont("Sans", 5.2)
+        c.setFillColor(HexColor("#7C87A8"))
+        c.drawRightString(W - 26, 25, "Cover photo: Adrian Newell / Unsplash")
         c.showPage()
 
     def build(self):
