@@ -36,6 +36,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rebuild_blog_index import extract_h1, extract_lede  # noqa: E402
 
 SITE = "https://nalawtx.com"
+RAW = "https://raw.githubusercontent.com/voostervu/nalawtx-website/main"
 ROOT = Path(__file__).resolve().parents[2]
 BLOG = ROOT / "blog"
 STATE = ROOT / ".github" / "gbp_posted.json"
@@ -148,6 +149,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--slug", default="", help="post this article instead of the newest")
+    ap.add_argument("--pick", action="store_true", help="print the slug that would be posted and stop")
     ap.add_argument("--check-auth", action="store_true", help="test the Google sign-in; post nothing")
     args = ap.parse_args()
     if args.check_auth or os.environ.get("CHECK_AUTH", "") in ("1", "true", "yes"):
@@ -157,9 +159,14 @@ def main() -> int:
     state = load_state()
     choice = pick_post({s["slug"] for s in state}, args.slug)
     if not choice:
+        if args.pick:
+            return 0
         print("[gbp] Nothing new to post.")
         return 0
     date, slug, doc = choice
+    if args.pick:
+        print(slug)
+        return 0
 
     body = {
         "languageCode": "en-US",
@@ -167,9 +174,14 @@ def main() -> int:
         "summary": build_summary(doc, slug),
         "callToAction": {"actionType": "LEARN_MORE", "url": f"{SITE}/blog/{slug}"},
     }
+    # Every post carries an image: the one made for this article, or the fallback set in GBP_IMAGE_URL.
     image = os.environ.get("GBP_IMAGE_URL", "").strip()
+    if (ROOT / "assets" / "posts" / f"{slug}.jpg").exists():
+        image = f"{RAW}/assets/posts/{slug}.jpg"
     if image:
         body["media"] = [{"mediaFormat": "PHOTO", "sourceUrl": image}]
+    elif not dry:
+        sys.exit(f"[gbp] No image for this post (assets/posts/{slug}.jpg is missing). Nothing was posted.")
 
     print(f"[gbp] Article: blog/{slug}.html (published {date})")
     print(json.dumps(body, indent=2, ensure_ascii=False))

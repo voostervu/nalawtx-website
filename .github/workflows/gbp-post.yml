@@ -39,6 +39,55 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Every post goes out with an image. If the article has none yet, write and render one.
+      - name: Choose the article
+        id: pick
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.check_auth) }}
+        run: |
+          SLUG="$(python .github/scripts/gbp_post.py --pick ${{ inputs.slug != '' && format('--slug "{0}"', inputs.slug) || '' }})"
+          echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+          if [ -n "$SLUG" ] && [ ! -f "assets/posts/$SLUG.jpg" ]; then echo "need_image=1" >> "$GITHUB_OUTPUT"; fi
+          echo "Article: ${SLUG:-none}"
+
+      - name: Write the image text
+        if: steps.pick.outputs.need_image == '1'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install -q "anthropic>=0.40.0"
+          python .github/scripts/gbp_image.py "${{ steps.pick.outputs.slug }}"
+
+      - name: Set up Node
+        if: steps.pick.outputs.need_image == '1'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Render the image
+        if: steps.pick.outputs.need_image == '1'
+        run: |
+          npm install --no-save playwright @fontsource/fraunces @fontsource/manrope
+          npx playwright install --with-deps chromium
+          node .github/scripts/render_post_image.js "${{ steps.pick.outputs.slug }}"
+
+      - name: Keep a copy of the image with this run
+        if: steps.pick.outputs.need_image == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: post-image
+          path: assets/posts/${{ steps.pick.outputs.slug }}.jpg
+
+      # Google fetches the image by URL, so it has to be in the repo before the post is sent.
+      - name: Save the image
+        if: steps.pick.outputs.need_image == '1' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
+        run: |
+          git config user.name "gbp-agent[bot]"
+          git config user.email "blog-agent@nalawtx.com"
+          git add assets/posts .github/post-images
+          git commit -m "gbp: image for ${{ steps.pick.outputs.slug }}"
+          git push
+          sleep 20
+
       - name: Post to Google Business Profile
         id: gbp
         env:
