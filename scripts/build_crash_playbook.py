@@ -357,43 +357,46 @@ class Grid(Block):
     """Two-column cards: icon, bold title, body."""
     after = 1.4
 
-    def __init__(self, s, items, icons):
-        self.s, self.icons = s, icons
+    def __init__(self, s, items, icons, cols=2):
+        self.s, self.icons, self.cols = s, icons, cols
         self.gut = 12 * s
-        self.w = (CW - self.gut) / 2
+        self.w = (CW - self.gut * (cols - 1)) / cols
         self.pad = 13 * s
-        tw = self.w - 2 * self.pad - 34 * s
+        self.stack = cols > 2          # icon above the text in narrow cells
+        tw = self.w - 2 * self.pad - (0 if self.stack else 34 * s)
         self.cells = []
         for title, body in items:
             t = Paragraph(title, st("title", s, fontSize=13 * s, leading=15 * s))
             b = Paragraph(body, st("small", s, fontSize=8.9 * s, leading=12.6 * s))
             self.cells.append((t, t.wrap(tw, H)[1], b, b.wrap(tw, H)[1]))
         self.rows = []
-        for i in range(0, len(self.cells), 2):
-            pair = self.cells[i:i + 2]
-            self.rows.append(max(c[1] + 3 * s + c[3] for c in pair) + 2 * self.pad)
+        for i in range(0, len(self.cells), self.cols):
+            pair = self.cells[i:i + self.cols]
+            self.rows.append(max(c[1] + 3 * s + c[3] for c in pair) + 2 * self.pad + (28 * s if self.stack else 0))
         self.h = sum(self.rows) + self.gut * (len(self.rows) - 1)
 
     def draw(self, c, y, slot):
         s = self.s
         for i, (t, th, b, bh) in enumerate(self.cells):
-            r, col = divmod(i, 2)
+            r, col = divmod(i, self.cols)
             x = M + col * (self.w + self.gut)
             top = y - sum(self.rows[:r]) - self.gut * r
             rh = self.rows[r]
             c.setFillColor(CREAM)
             c.roundRect(x, top - rh, self.w, rh, 7, stroke=0, fill=1)
             icon(c, self.icons[i], x + self.pad, top - self.pad - 21 * s, 21 * s, GOLD, 1.9)
-            tx = x + self.pad + 34 * s
-            t.drawOn(c, tx, top - self.pad - th)
-            b.drawOn(c, tx, top - self.pad - th - 3 * s - bh)
+            tx = x + self.pad + (0 if self.stack else 34 * s)
+            ty = top - self.pad - (28 * s if self.stack else 0)
+            t.drawOn(c, tx, ty - th)
+            b.drawOn(c, tx, ty - th - 3 * s - bh)
 
 
 class CTA(Block):
     before = 1.3
 
-    def __init__(self, s, title, call, visit, site):
-        self.s, self.site = s, site
+    def __init__(self, s, title, call, visit, site, qr_url=None, qr_label=""):
+        self.s, self.site, self.qr_url, self.qr_label = s, site, qr_url, qr_label
+        self.qw = 92 * s if qr_url else 0
         call = call.replace("#2F4C8A", hexof(GOLD_LIGHT))
         self.ps = [
             Paragraph(title, ParagraphStyle("a", fontName="Sans-Bold", fontSize=8.6 * s, leading=11 * s, textColor=GOLD_LIGHT, alignment=1)),
@@ -401,21 +404,38 @@ class CTA(Block):
             Paragraph(visit, ParagraphStyle("c", fontName="Sans", fontSize=9.4 * s, leading=13 * s, textColor=WHITE, alignment=1)),
         ]
         self.ps[0] = Paragraph(title.upper(), self.ps[0].style)
-        self.hs = [p.wrap(CW - 60, H)[1] for p in self.ps]
+        self.tw = CW - 40 - self.qw
+        self.hs = [p.wrap(self.tw, H)[1] for p in self.ps]
         self.pad = 15 * s
         self.g = 5 * s
-        self.h = sum(self.hs) + 2 * self.g + 2 * self.pad
+        self.h = max(sum(self.hs) + 2 * self.g + 2 * self.pad, self.qw + 4 * s if self.qw else 0)
 
     def draw(self, c, y, slot):
         c.setFillColor(NAVY)
         c.roundRect(M, y - self.h, CW, self.h, 9, stroke=0, fill=1)
         c.setFillColor(GOLD)
         c.roundRect(M, y - self.h, CW, 4, 2, stroke=0, fill=1)
-        yy = y - self.pad
+        yy = y - (self.h - sum(self.hs) - 2 * self.g) / 2
         for i, (p, h) in enumerate(zip(self.ps, self.hs)):
-            p.drawOn(c, M + 30, yy - h)
-            c.linkURL(self.site if i == 2 else TEL, (M + 30, yy - h, M + CW - 30, yy), relative=0)
+            p.drawOn(c, M + 20, yy - h)
+            c.linkURL(self.site if i == 2 else TEL, (M + 20, yy - h, M + 20 + self.tw, yy), relative=0)
             yy -= h + self.g
+        if self.qr_url:
+            from reportlab.graphics.barcode.qr import QrCodeWidget
+            from reportlab.graphics.shapes import Drawing
+            size = self.qw - 30 * self.s
+            qx, qy = M + CW - self.qw + 8 * self.s, y - self.h / 2 - size / 2 + 9 * self.s
+            c.setFillColor(WHITE)
+            c.roundRect(qx - 4, qy - 4, size + 8, size + 8, 4, stroke=0, fill=1)
+            w = QrCodeWidget(self.qr_url, barLevel="M", barBorder=0)
+            b = w.getBounds()
+            d = Drawing(size, size, transform=[size / (b[2] - b[0]), 0, 0, size / (b[3] - b[1]), 0, 0])
+            d.add(w)
+            renderPDF.draw(d, c, qx, qy)
+            c.linkURL(self.qr_url, (qx - 4, qy - 4, qx + size + 4, qy + size + 4), relative=0)
+            lab = Paragraph(self.qr_label, ParagraphStyle("ql", fontName="Sans", fontSize=6.4 * self.s, leading=7.6 * self.s, textColor=GOLD_LIGHT, alignment=1))
+            lh = lab.wrap(self.qw - 8 * self.s, H)[1]
+            lab.drawOn(c, qx + size / 2 - (self.qw - 8 * self.s) / 2, qy - 7 - lh)
 
 
 class Fields(Block):
@@ -508,6 +528,30 @@ class PhotoCard(Block):
             c.roundRect(x, yy - b - 1.5 * s, b, b, 2, stroke=1, fill=1)
             p.drawOn(c, x + 24 * s, yy - h)
             yy -= h + self.g
+
+
+class FeeTiles(Block):
+    """Three navy tiles: a percentage and when it applies."""
+
+    def __init__(self, s, fees):
+        self.s, self.fees = s, fees
+        self.gut = 10 * s
+        self.w = (CW - 2 * self.gut) / 3
+        self.ps = [Paragraph(d, st("small", s, textColor=WHITE, alignment=1, fontSize=8.8 * s, leading=12 * s)) for _, d in fees]
+        self.ph = max(p.wrap(self.w - 20 * s, H)[1] for p in self.ps)
+        self.h = 16 * s + 26 * s + 6 * s + self.ph + 14 * s
+
+    def draw(self, c, y, slot):
+        s = self.s
+        for i, ((pct, _), p) in enumerate(zip(self.fees, self.ps)):
+            x = M + i * (self.w + self.gut)
+            c.setFillColor(NAVY)
+            c.roundRect(x, y - self.h, self.w, self.h, 8, stroke=0, fill=1)
+            c.setFillColor(GOLD_LIGHT)
+            c.setFont("Sans-Bold", 25 * s)
+            c.drawCentredString(x + self.w / 2, y - 16 * s - 20 * s, pct)
+            h = p.wrap(self.w - 20 * s, H)[1]
+            p.drawOn(c, x + 10 * s, y - 16 * s - 26 * s - 6 * s - h)
 
 
 TEL = "tel:+17138429442"
@@ -753,6 +797,26 @@ class Doc:
             ListCard(s, p["red_title"], p["red"], RED, RED_BG, "circle-x"),
         ], max_gap=30)
 
+        for key, band, ic, cicon in (
+            ("x1", "car-front", ["wrench", "key-round", "badge-dollar-sign", "trending-down", "store"], "file-pen-line"),
+            ("x2", "heart-pulse", ["shield-plus", "wallet", "hand-heart", "file-heart", "hospital"], "circle-check"),
+            ("x3", "file-search", ["file-search", "siren", "wrench", "layers", "building-2"], "cctv"),
+        ):
+            p = t[key]
+            y = self.start(p, band)
+            self.flow(y, lambda s: [Row(s, ic[i], a, b, number=i + 1) for i, (a, b) in enumerate(p["items"])]
+                      + [Callout(s, p["callout"], cicon)], max_gap=30)
+
+        p = t["x4"]
+        y = self.start(p, "scale")
+        self.flow(y, lambda s: [
+            Grid(s, p["items"], ["stethoscope", "briefcase", "heart-crack", "accessibility", "car-front", "receipt"], cols=3),
+            Text(p["fee_title"], st("h2", s), before=1.5, after=0.6),
+            Text(p["fee_body"], st("body", s)),
+            FeeTiles(s, p["fees"]),
+            Text(p["fee_note"], st("source", s, fontSize=8.6 * s, leading=12 * s)),
+        ], max_gap=28)
+
         p = t["ws"]
         y = self.start(p, "notebook-pen", numbered=False)
         self.flow(y, lambda s: [
@@ -774,7 +838,9 @@ class Doc:
             Text(p["diff_title"], st("h2", s), after=0.6),
             Grid(s, p["diffs"], ["languages", "user-check", "phone", "handshake"]),
             CTA(s, p["cta_title"], p["cta_call"], p["cta_visit"],
-                "https://nalawtx.com/" + ("" if self.lang == "en" else self.lang + "/")),
+                "https://nalawtx.com/" + ("" if self.lang == "en" else self.lang + "/"),
+                qr_url="https://nalawtx.com/" + ("" if self.lang == "en" else self.lang + "/") + "contact.html",
+                qr_label=t["qr_label"]),
         ], floor=58 + dh + 10, hi=1.2, min_gap=7)
         self.c.save()
         return self.path

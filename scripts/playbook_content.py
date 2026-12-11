@@ -6,6 +6,63 @@ Keep the legal substance identical across languages. Citations stay in English
 """
 
 EN = {
+    "qr_label": "Scan for a free case review",
+    "x1": {
+        "eyebrow": "Your car",
+        "headline": "Who fixes my car?",
+        "intro": "The car claim and the injury claim are separate. You can settle the car without settling your injuries.",
+        "items": [
+            ("Two ways to get it fixed.", "File with the other driver's insurance, or use your own collision coverage and let your company go after theirs. Your own coverage is often faster, but you pay your deductible up front."),
+            ("Ask for a rental car.", "If the other driver was at fault, their insurance should pay for a rental while your car is being repaired. Ask for it early and keep the receipts."),
+            ("If the car is totaled.", "The insurer owes the car's actual cash value: what it was worth right before the crash, not what you still owe on the loan. Check their number against local listings for the same year, model and mileage."),
+            ("Ask about diminished value.", "A repaired car is usually worth less than one that was never wrecked. In Texas you can ask the at-fault driver's insurer to pay that difference. Your own collision coverage usually will not."),
+            ("You choose the repair shop.", "An insurer can recommend a shop, but it cannot make you use one."),
+        ],
+        "callout": "Read anything you sign for the car. A property-damage release should cover the vehicle only, not your injuries.",
+    },
+    "x2": {
+        "eyebrow": "Medical bills",
+        "headline": "Who pays the doctor right now?",
+        "intro": "The other driver's insurance does not pay your bills as they come in. It pays once, at the end, in a settlement or a verdict. Until then, these are the usual sources.",
+        "items": [
+            ("Personal Injury Protection (PIP).", "It is on your own auto policy unless you turned it down in writing. It pays medical bills and part of your lost income no matter who caused the crash. Many policies carry $2,500. Some carry more."),
+            ("Medical Payments (MedPay).", "Optional coverage on your own policy that pays medical bills up to its limit, regardless of fault."),
+            ("Your health insurance.", "Use it. It may ask to be repaid from your settlement later, but it keeps the bills from piling up now."),
+            ("Treatment on a letter of protection.", "Some doctors agree to wait and be paid from the settlement. It is a way to get care without insurance, but those bills come out of your recovery."),
+            ("Hospital liens.", "A Texas hospital that treats you soon after the crash can file a lien against your claim. It has to be dealt with before the case closes."),
+        ],
+        "callout": "Using your own PIP or health insurance does not stop you from making a claim against the driver who caused the crash. Keep going to your appointments either way.",
+    },
+    "x3": {
+        "eyebrow": "Uninsured drivers",
+        "headline": "What if they have no insurance, or drove off?",
+        "intro": "It happens. When it does, your own policy may be what pays.",
+        "items": [
+            ("Check your policy for UM/UIM.", "Uninsured and underinsured motorist coverage is on your policy unless you rejected it in writing. It can pay for your injuries and your car when the other driver has no insurance, or not enough."),
+            ("Hit-and-run: call the police right away.", "When the driver cannot be identified, this coverage generally requires actual physical contact with your vehicle. A prompt police report helps prove what happened."),
+            ("Car repairs under this coverage.", "The deductible for property damage is $250, which is usually lower than a collision deductible."),
+            ("Underinsured counts too.", "If the at-fault driver's limits do not cover your losses, your own coverage can make up some of the difference. Talk to a lawyer before you settle with the other insurer. Settling without your own company's consent can put that coverage at risk."),
+            ("Your own insurer is now on the other side.", "This claim is made against your own company, and it will evaluate it the way any insurer would. The advice on page 5 still applies."),
+        ],
+        "callout": "Write down the plate, the make and color, and which way the car went. Ask nearby businesses about cameras the same day.",
+    },
+    "x4": {
+        "eyebrow": "Your claim",
+        "headline": "What a claim can include.",
+        "intro": "Texas law lets an injured person seek payment for more than the emergency room bill. What applies depends on the facts of your case.",
+        "items": [
+            ("Medical bills.", "The care you have had, and the care you are likely to need."),
+            ("Lost income.", "Pay you missed, and earning ability you lost."),
+            ("Pain and mental anguish.", "What the injury has put you through."),
+            ("Impairment and disfigurement.", "Lasting limits on what you can do, and scarring."),
+            ("Your vehicle.", "Repair or value, a rental, and diminished value."),
+            ("Out-of-pocket costs.", "Prescriptions, travel to appointments, help at home."),
+        ],
+        "fee_title": "How our fee works",
+        "fee_body": "We work on a contingency fee. You pay no fee unless we recover money for you. The fee is a percentage of what is recovered:",
+        "fees": [("33⅓%", "if the case settles before a lawsuit is filed"), ("40%", "once a lawsuit is filed"), ("45%", "or higher if the case goes to trial or appeal")],
+        "fee_note": "Case expenses are separate from the fee. Your written agreement explains how they are handled. Ask us to walk you through it before you sign.",
+    },
     "ws": {
         "eyebrow": "Keep this in your glovebox",
         "headline": "Crash scene worksheet.",
@@ -166,6 +223,63 @@ EN = {
 }
 
 ES = {
+    "qr_label": "Escanee para una consulta gratis",
+    "x1": {
+        "eyebrow": "Su carro",
+        "headline": "¿Quién arregla mi carro?",
+        "intro": "El reclamo por el carro y el reclamo por sus lesiones son separados. Puede cerrar el del carro sin cerrar el de sus lesiones.",
+        "items": [
+            ("Dos maneras de repararlo.", "Presente el reclamo con la aseguradora del otro conductor, o use su propia cobertura de colisión y deje que su compañía le cobre a la otra. Su propia cobertura suele ser más rápida, pero usted paga primero su deducible."),
+            ("Pida un carro de renta.", "Si el otro conductor tuvo la culpa, su aseguradora debería pagar un carro de renta mientras reparan el suyo. Pídalo pronto y guarde los recibos."),
+            ("Si el carro es pérdida total.", "La aseguradora le debe el valor real en efectivo del carro: lo que valía justo antes del choque, no lo que usted todavía debe del préstamo. Compare su cifra con anuncios locales del mismo año, modelo y millaje."),
+            ("Pregunte por el valor disminuido.", "Un carro reparado normalmente vale menos que uno que nunca chocó. En Texas puede pedirle esa diferencia a la aseguradora del conductor culpable. Su propia cobertura de colisión normalmente no la paga."),
+            ("Usted escoge el taller.", "La aseguradora puede recomendar un taller, pero no puede obligarle a usarlo."),
+        ],
+        "callout": "Lea todo lo que firme por el carro. Una liberación por daños a la propiedad debe cubrir solo el vehículo, no sus lesiones.",
+    },
+    "x2": {
+        "eyebrow": "Cuentas médicas",
+        "headline": "¿Quién le paga al médico ahora?",
+        "intro": "La aseguradora del otro conductor no paga sus cuentas conforme van llegando. Paga una sola vez, al final, en un acuerdo o un veredicto. Mientras tanto, estas son las fuentes más comunes.",
+        "items": [
+            ("Protección contra Lesiones Personales (PIP).", "Está en su propia póliza de auto a menos que la haya rechazado por escrito. Paga cuentas médicas y parte de sus ingresos perdidos sin importar quién causó el choque. Muchas pólizas tienen $2,500. Algunas tienen más."),
+            ("Pagos Médicos (MedPay).", "Cobertura opcional de su propia póliza que paga cuentas médicas hasta su límite, sin importar quién tuvo la culpa."),
+            ("Su seguro médico.", "Úselo. Puede pedir que se le reembolse de su acuerdo más adelante, pero evita que las cuentas se acumulen ahora."),
+            ("Tratamiento con carta de protección.", "Algunos médicos aceptan esperar y cobrar del acuerdo. Es una manera de recibir atención sin seguro, pero esas cuentas salen de su compensación."),
+            ("Gravámenes de hospital.", "Un hospital de Texas que lo atiende poco después del choque puede registrar un gravamen contra su reclamo. Hay que resolverlo antes de cerrar el caso."),
+        ],
+        "callout": "Usar su propio PIP o su seguro médico no le impide reclamarle al conductor que causó el choque. Siga yendo a sus citas de todas formas.",
+    },
+    "x3": {
+        "eyebrow": "Conductores sin seguro",
+        "headline": "¿Y si no tiene seguro, o se dio a la fuga?",
+        "intro": "Pasa. Cuando pasa, su propia póliza puede ser la que pague.",
+        "items": [
+            ("Revise si su póliza tiene UM/UIM.", "La cobertura contra conductores sin seguro o con seguro insuficiente está en su póliza a menos que la haya rechazado por escrito. Puede pagar sus lesiones y su carro cuando el otro conductor no tiene seguro, o no tiene suficiente."),
+            ("Fuga: llame a la policía de inmediato.", "Cuando no se puede identificar al conductor, esta cobertura generalmente exige que haya habido contacto físico con su vehículo. Un reporte de policía hecho pronto ayuda a probar lo que pasó."),
+            ("Reparaciones del carro con esta cobertura.", "El deducible por daños a la propiedad es de $250, que normalmente es menor que el deducible de colisión."),
+            ("El seguro insuficiente también cuenta.", "Si los límites del conductor culpable no cubren sus pérdidas, su propia cobertura puede pagar parte de la diferencia. Hable con un abogado antes de llegar a un acuerdo con la otra aseguradora. Hacerlo sin el consentimiento de su propia compañía puede poner en riesgo esa cobertura."),
+            ("Su propia aseguradora ahora está del otro lado.", "Este reclamo se hace contra su propia compañía, y ella lo evaluará como lo haría cualquier aseguradora. Los consejos de la página 5 siguen aplicando."),
+        ],
+        "callout": "Anote la placa, la marca y el color, y hacia dónde se fue el carro. Pregunte ese mismo día en los negocios cercanos si tienen cámaras.",
+    },
+    "x4": {
+        "eyebrow": "Su reclamo",
+        "headline": "Lo que puede incluir un reclamo.",
+        "intro": "La ley de Texas permite que una persona lesionada pida compensación por más que la cuenta de la sala de emergencias. Lo que aplica depende de los hechos de su caso.",
+        "items": [
+            ("Cuentas médicas.", "La atención que ya recibió y la que probablemente necesitará."),
+            ("Ingresos perdidos.", "El pago que dejó de recibir y la capacidad de ganar que perdió."),
+            ("Dolor y angustia mental.", "Lo que la lesión le ha hecho pasar."),
+            ("Impedimento y desfiguración.", "Límites duraderos en lo que puede hacer, y cicatrices."),
+            ("Su vehículo.", "Reparación o valor, carro de renta y valor disminuido."),
+            ("Gastos de su bolsillo.", "Medicinas, transporte a sus citas, ayuda en casa."),
+        ],
+        "fee_title": "Cómo funcionan nuestros honorarios",
+        "fee_body": "Trabajamos con honorarios de contingencia. Usted no paga honorarios a menos que recuperemos dinero para usted. Los honorarios son un porcentaje de lo recuperado:",
+        "fees": [("33⅓%", "si el caso se resuelve antes de presentar una demanda"), ("40%", "una vez presentada la demanda"), ("45%", "o más si el caso va a juicio o apelación")],
+        "fee_note": "Los gastos del caso son aparte de los honorarios. Su contrato por escrito explica cómo se manejan. Pídanos que se lo expliquemos antes de firmar.",
+    },
     "ws": {
         "eyebrow": "Guárdela en su guantera",
         "headline": "Hoja para el lugar del choque.",
@@ -326,6 +440,63 @@ ES = {
 }
 
 VI = {
+    "qr_label": "Quét mã để được tư vấn miễn phí",
+    "x1": {
+        "eyebrow": "Xe của bạn",
+        "headline": "Ai sửa xe cho tôi?",
+        "intro": "Yêu cầu bồi thường cho xe và cho thương tích là hai việc riêng. Bạn có thể giải quyết xong phần xe mà chưa cần giải quyết phần thương tích.",
+        "items": [
+            ("Hai cách để sửa xe.", "Nộp yêu cầu với bảo hiểm của tài xế kia, hoặc dùng bảo hiểm va chạm (collision) của chính bạn và để công ty của bạn đòi lại bên kia. Dùng bảo hiểm của mình thường nhanh hơn, nhưng bạn phải trả trước khoản khấu trừ (deductible)."),
+            ("Hãy yêu cầu xe thuê.", "Nếu tài xế kia có lỗi, bảo hiểm của họ phải trả tiền xe thuê trong lúc xe bạn được sửa. Hãy yêu cầu sớm và giữ lại biên nhận."),
+            ("Nếu xe bị hư hoàn toàn.", "Bảo hiểm phải trả giá trị thực tế của xe: giá trị ngay trước tai nạn, không phải số tiền bạn còn nợ ngân hàng. Hãy so con số của họ với các xe cùng đời, cùng kiểu, cùng số dặm đang rao bán gần bạn."),
+            ("Hỏi về phần mất giá của xe.", "Xe đã sửa thường mất giá so với xe chưa từng bị tai nạn. Ở Texas, bạn có thể yêu cầu bảo hiểm của tài xế có lỗi trả phần chênh lệch đó. Bảo hiểm va chạm của chính bạn thường không trả."),
+            ("Bạn là người chọn tiệm sửa.", "Bảo hiểm có thể giới thiệu tiệm, nhưng không thể bắt bạn dùng tiệm đó."),
+        ],
+        "callout": "Hãy đọc kỹ mọi giấy tờ bạn ký về chiếc xe. Giấy miễn trừ cho thiệt hại tài sản chỉ nên áp dụng cho chiếc xe, không áp dụng cho thương tích của bạn.",
+    },
+    "x2": {
+        "eyebrow": "Hóa đơn y tế",
+        "headline": "Ai trả tiền bác sĩ lúc này?",
+        "intro": "Bảo hiểm của tài xế kia không trả từng hóa đơn khi hóa đơn đến. Họ chỉ trả một lần, vào cuối cùng, qua thỏa thuận hoặc phán quyết. Trong lúc chờ, đây là những nguồn thường dùng.",
+        "items": [
+            ("Bảo hiểm thương tích cá nhân (PIP).", "Có sẵn trong hợp đồng bảo hiểm xe của bạn, trừ khi bạn đã từ chối bằng văn bản. PIP trả hóa đơn y tế và một phần thu nhập bị mất, bất kể ai gây ra tai nạn. Nhiều hợp đồng có mức $2,500. Một số có mức cao hơn."),
+            ("Bảo hiểm chi phí y tế (MedPay).", "Quyền lợi tùy chọn trong hợp đồng của bạn, trả hóa đơn y tế đến mức giới hạn, bất kể ai có lỗi."),
+            ("Bảo hiểm sức khỏe của bạn.", "Hãy dùng. Sau này họ có thể yêu cầu được hoàn lại từ khoản bồi thường của bạn, nhưng lúc này hóa đơn sẽ không bị dồn lại."),
+            ("Điều trị theo thư bảo đảm thanh toán.", "Một số bác sĩ đồng ý chờ và nhận tiền từ khoản bồi thường. Đây là cách được điều trị khi không có bảo hiểm, nhưng các hóa đơn đó sẽ trừ vào khoản bạn nhận được."),
+            ("Quyền giữ khoản bồi thường của bệnh viện.", "Bệnh viện ở Texas điều trị cho bạn ngay sau tai nạn có thể đăng ký quyền đòi tiền từ hồ sơ của bạn. Việc này phải được giải quyết trước khi hồ sơ kết thúc."),
+        ],
+        "callout": "Dùng PIP hoặc bảo hiểm sức khỏe của chính bạn không ngăn bạn đòi bồi thường từ tài xế gây ra tai nạn. Dù thế nào cũng hãy tiếp tục đi khám đúng hẹn.",
+    },
+    "x3": {
+        "eyebrow": "Tài xế không có bảo hiểm",
+        "headline": "Nếu họ không có bảo hiểm, hoặc bỏ chạy?",
+        "intro": "Chuyện này có xảy ra. Khi đó, chính hợp đồng bảo hiểm của bạn có thể là nơi chi trả.",
+        "items": [
+            ("Xem hợp đồng của bạn có UM/UIM không.", "Bảo hiểm cho trường hợp tài xế kia không có hoặc không đủ bảo hiểm có sẵn trong hợp đồng của bạn, trừ khi bạn đã từ chối bằng văn bản. Quyền lợi này có thể trả cho thương tích và chiếc xe của bạn."),
+            ("Bị tông rồi bỏ chạy: gọi cảnh sát ngay.", "Khi không xác định được tài xế, quyền lợi này thường đòi hỏi xe kia phải thật sự va chạm với xe của bạn. Báo cảnh sát sớm giúp chứng minh điều đã xảy ra."),
+            ("Sửa xe theo quyền lợi này.", "Khoản khấu trừ cho thiệt hại tài sản là $250, thường thấp hơn khoản khấu trừ của bảo hiểm va chạm."),
+            ("Bảo hiểm không đủ cũng được tính.", "Nếu mức bảo hiểm của tài xế có lỗi không đủ cho thiệt hại của bạn, bảo hiểm của chính bạn có thể trả một phần chênh lệch. Hãy nói chuyện với luật sư trước khi thỏa thuận với bảo hiểm bên kia. Thỏa thuận mà không có sự đồng ý của công ty bảo hiểm của bạn có thể làm bạn mất quyền lợi này."),
+            ("Lúc này công ty bảo hiểm của bạn ở phía bên kia.", "Yêu cầu này là đòi chính công ty của bạn, và họ sẽ xem xét như bất kỳ công ty bảo hiểm nào. Lời khuyên ở trang 5 vẫn áp dụng."),
+        ],
+        "callout": "Hãy ghi lại biển số, hãng xe, màu xe và hướng xe chạy. Ngay trong ngày, hãy hỏi các cơ sở kinh doanh gần đó xem có camera không.",
+    },
+    "x4": {
+        "eyebrow": "Hồ sơ của bạn",
+        "headline": "Một hồ sơ bồi thường có thể gồm những gì.",
+        "intro": "Luật Texas cho phép người bị thương đòi bồi thường nhiều hơn là hóa đơn phòng cấp cứu. Những khoản nào áp dụng tùy vào sự việc cụ thể của bạn.",
+        "items": [
+            ("Hóa đơn y tế.", "Việc điều trị bạn đã nhận và việc điều trị bạn có thể cần sau này."),
+            ("Thu nhập bị mất.", "Tiền lương bạn bị mất và khả năng kiếm tiền bị giảm."),
+            ("Đau đớn và khổ sở tinh thần.", "Những gì thương tích đã gây ra cho bạn."),
+            ("Suy giảm chức năng và biến dạng.", "Giới hạn lâu dài trong sinh hoạt, và sẹo."),
+            ("Chiếc xe của bạn.", "Tiền sửa hoặc giá trị xe, xe thuê, và phần mất giá."),
+            ("Chi phí tự trả.", "Thuốc men, đi lại đến các buổi khám, người giúp việc nhà."),
+        ],
+        "fee_title": "Cách tính phí của chúng tôi",
+        "fee_body": "Chúng tôi làm việc theo phí thành công. Bạn không trả phí luật sư trừ khi chúng tôi đòi được tiền cho bạn. Phí là một tỷ lệ phần trăm của khoản thu được:",
+        "fees": [("33⅓%", "nếu hồ sơ được giải quyết trước khi nộp đơn kiện"), ("40%", "sau khi đã nộp đơn kiện"), ("45%", "hoặc cao hơn nếu hồ sơ ra tòa xét xử hoặc kháng cáo")],
+        "fee_note": "Chi phí của hồ sơ được tính riêng với phí luật sư. Hợp đồng bằng văn bản của bạn giải thích cách xử lý các chi phí này. Hãy yêu cầu chúng tôi giải thích trước khi bạn ký.",
+    },
     "ws": {
         "eyebrow": "Để sẵn trong hộc xe",
         "headline": "Phiếu ghi tại hiện trường.",
