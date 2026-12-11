@@ -52,7 +52,7 @@ EN = {
         "intro": "If you are reading this in the hours after a wreck, do these in sequence. If you are reading it as preparation, screenshot this page.",
         "steps": [
             ("Make sure you and everyone in your car are safe.", "Move out of traffic if you can. Turn on hazards. Stay in the car if it is safer."),
-            ("Call 911. Always.", "Even minor accidents need a police report. Texas law requires it for crashes with injury, death, or property damage over $1,000."),
+            ("Call 911. Always.", "Even minor accidents need a police report. Texas law requires you to call the police right away if anyone is hurt or killed, or if a vehicle can't be driven safely."),
             ("Get checked out by EMS at the scene.", "Even if you feel fine. If they offer to transport, accept. The medical record from that day is gold."),
             ("Photograph everything before vehicles are moved.", "All angles of all cars. License plates. Skid marks. Debris. Traffic signs. The road condition. Inside and outside damage. Take 30+ photos. You will not regret it."),
             ("Get witness names and phone numbers.", "Don't ask for statements — just contact info. A passing pedestrian or driver who saw what happened is a fact witness gold mine."),
@@ -65,7 +65,7 @@ EN = {
         "intro": "What you do in days 2 through 7 affects your recovery more than most people realize. Insurance companies make their first decisions about your case during this window.",
         "steps": [
             ("See your primary doctor (or urgent care) within 72 hours.", "Symptoms from soft-tissue injuries, concussions, and back trauma often surface 2-3 days after the crash. Get them documented. Continue any treatment your doctor recommends."),
-            ("Notify your own insurance — but keep it brief.", "Texas requires you to report. Stick to the facts: \"I was in an accident on [date] at [location].\" Do not speculate about fault, injuries, or settlement."),
+            ("Notify your own insurance — but keep it brief.", "Your policy requires you to report the crash promptly. Stick to the facts: \"I was in an accident on [date] at [location].\" Do not speculate about fault, injuries, or settlement."),
             ("Get a copy of the Houston Police accident report.", "Available 5-10 days after the wreck through HPD or the Texas Department of Transportation. The number on the report (CR-3) is critical for your claim."),
             ("Start a recovery journal.", "Write down daily pain levels, missed work, missed activities, symptoms. Texas allows non-economic damages (pain, suffering, lost enjoyment of life) — but only if you can show them."),
             ("Save every receipt and bill.", "ER visits, prescriptions, transportation to appointments, rental car, lost wages from missed work. Every dollar of out-of-pocket expense is potentially recoverable."),
@@ -212,7 +212,7 @@ ES = {
         "intro": "Si está leyendo esto en las horas después de un choque, siga estos pasos en orden. Si lo está leyendo para estar preparado, tome una captura de pantalla de esta página.",
         "steps": [
             ("Asegúrese de que usted y todos en su carro estén a salvo.", "Si puede, salga del tráfico. Encienda las luces intermitentes. Quédese dentro del carro si es más seguro."),
-            ("Llame al 911. Siempre.", "Hasta los accidentes menores necesitan un reporte de policía. La ley de Texas lo exige cuando hay lesiones, muertes o daños a la propiedad de más de $1,000."),
+            ("Llame al 911. Siempre.", "Hasta los accidentes menores necesitan un reporte de policía. La ley de Texas le exige llamar a la policía de inmediato si alguien resulta herido o muere, o si un vehículo no puede manejarse de forma segura."),
             ("Deje que los paramédicos lo revisen en el lugar.", "Aunque se sienta bien. Si le ofrecen llevarlo al hospital, acepte. El expediente médico de ese día vale oro."),
             ("Tome fotos de todo antes de que muevan los vehículos.", "Todos los ángulos de todos los carros. Las placas. Las marcas de frenado. Los escombros. Las señales de tránsito. El estado de la calle. Los daños por dentro y por fuera. Tome más de 30 fotos. No se va a arrepentir."),
             ("Consiga los nombres y teléfonos de los testigos.", "No les pida declaraciones, solo sus datos de contacto. Un peatón o conductor que vio lo que pasó es un testigo muy valioso."),
@@ -225,7 +225,7 @@ ES = {
         "intro": "Lo que haga entre el día 2 y el día 7 afecta su compensación más de lo que la mayoría de la gente cree. Las aseguradoras toman sus primeras decisiones sobre su caso durante estos días.",
         "steps": [
             ("Vea a su médico (o vaya a una clínica de urgencias) dentro de 72 horas.", "Los síntomas de lesiones de tejidos blandos, conmociones cerebrales y lesiones de espalda muchas veces aparecen 2 o 3 días después del choque. Haga que queden documentados. Siga el tratamiento que le recomiende su médico."),
-            ("Avísele a su propia aseguradora, pero sea breve.", "Texas exige que lo reporte. Limítese a los hechos: \"Tuve un accidente el [fecha] en [lugar]\". No especule sobre la culpa, sus lesiones ni un acuerdo."),
+            ("Avísele a su propia aseguradora, pero sea breve.", "Su póliza le exige reportar el choque pronto. Limítese a los hechos: \"Tuve un accidente el [fecha] en [lugar]\". No especule sobre la culpa, sus lesiones ni un acuerdo."),
             ("Pida una copia del reporte de accidente de la policía de Houston.", "Está disponible de 5 a 10 días después del choque a través de HPD o del Departamento de Transporte de Texas (TxDOT). El número del reporte (CR-3) es clave para su reclamo."),
             ("Empiece un diario de su recuperación.", "Anote cada día su nivel de dolor, los días de trabajo perdidos, las actividades que no pudo hacer y sus síntomas. Texas permite compensación por daños no económicos (dolor, sufrimiento, pérdida del disfrute de la vida), pero solo si puede demostrarlos."),
             ("Guarde todos los recibos y facturas.", "Visitas a la sala de emergencias, medicinas, transporte a sus citas, carro de alquiler, salarios perdidos por faltar al trabajo. Cada dólar que pague de su bolsillo podría recuperarse."),
@@ -372,7 +372,7 @@ VI = {
         "intro": "Nếu bạn đang đọc phần này trong vài giờ sau tai nạn, hãy làm lần lượt từng bước. Nếu bạn đọc để chuẩn bị trước, hãy chụp màn hình trang này.",
         "steps": [
             ("Bảo đảm bạn và mọi người trong xe đều an toàn.", "Nếu được, hãy di chuyển ra khỏi làn xe đang chạy. Bật đèn khẩn cấp. Ở lại trong xe nếu như vậy an toàn hơn."),
-            ("Gọi 911. Luôn luôn.", "Ngay cả tai nạn nhỏ cũng cần biên bản cảnh sát. Luật Texas bắt buộc báo cáo khi có người bị thương, tử vong, hoặc thiệt hại tài sản trên $1,000."),
+            ("Gọi 911. Luôn luôn.", "Ngay cả tai nạn nhỏ cũng cần biên bản cảnh sát. Luật Texas bắt buộc bạn phải báo cảnh sát ngay nếu có người bị thương hoặc tử vong, hoặc nếu xe không thể chạy an toàn."),
             ("Để nhân viên cấp cứu (EMS) kiểm tra tại hiện trường.", "Ngay cả khi bạn thấy mình không sao. Nếu họ đề nghị chở bạn đi bệnh viện, hãy đồng ý. Hồ sơ y tế của ngày hôm đó vô cùng quý giá."),
             ("Chụp hình mọi thứ trước khi xe bị di chuyển.", "Mọi góc của tất cả các xe. Biển số. Vết thắng xe. Mảnh vỡ. Biển báo giao thông. Tình trạng mặt đường. Hư hại bên trong và bên ngoài xe. Hãy chụp hơn 30 tấm. Bạn sẽ không hối hận."),
             ("Xin tên và số điện thoại của nhân chứng.", "Đừng xin họ khai báo, chỉ cần thông tin liên lạc. Một người đi bộ hay tài xế đi ngang đã chứng kiến sự việc là nhân chứng cực kỳ giá trị."),
@@ -385,7 +385,7 @@ VI = {
         "intro": "Những gì bạn làm từ ngày thứ 2 đến ngày thứ 7 ảnh hưởng đến khoản bồi thường nhiều hơn hầu hết mọi người nghĩ. Công ty bảo hiểm đưa ra những quyết định đầu tiên về hồ sơ của bạn trong khoảng thời gian này.",
         "steps": [
             ("Đi khám bác sĩ gia đình (hoặc phòng khám cấp cứu) trong vòng 72 giờ.", "Triệu chứng của chấn thương mô mềm, chấn động não và chấn thương lưng thường xuất hiện 2–3 ngày sau tai nạn. Hãy để bác sĩ ghi nhận. Tiếp tục mọi phương pháp điều trị mà bác sĩ đề nghị."),
-            ("Báo cho công ty bảo hiểm của chính bạn, nhưng nói ngắn gọn.", "Texas yêu cầu bạn phải báo cáo. Chỉ nói sự thật: \"Tôi bị tai nạn vào [ngày] tại [địa điểm].\" Đừng phỏng đoán về lỗi, thương tích hay việc bồi thường."),
+            ("Báo cho công ty bảo hiểm của chính bạn, nhưng nói ngắn gọn.", "Hợp đồng bảo hiểm yêu cầu bạn báo cáo tai nạn sớm. Chỉ nói sự thật: \"Tôi bị tai nạn vào [ngày] tại [địa điểm].\" Đừng phỏng đoán về lỗi, thương tích hay việc bồi thường."),
             ("Xin bản sao biên bản tai nạn của Cảnh sát Houston.", "Có sẵn 5–10 ngày sau tai nạn qua Sở Cảnh sát Houston (HPD) hoặc Sở Giao thông Texas (TxDOT). Số trên biên bản (mẫu CR-3) rất quan trọng cho hồ sơ bồi thường của bạn."),
             ("Bắt đầu ghi nhật ký hồi phục.", "Ghi lại mức độ đau mỗi ngày, những ngày phải nghỉ làm, những hoạt động bạn không làm được, và các triệu chứng. Luật Texas cho phép bồi thường thiệt hại phi kinh tế (đau đớn, khổ sở, mất niềm vui sống), nhưng chỉ khi bạn chứng minh được."),
             ("Giữ lại mọi biên nhận và hóa đơn.", "Phòng cấp cứu, thuốc men, chi phí đi lại đến các buổi hẹn, xe thuê, tiền lương bị mất vì nghỉ làm. Mỗi đồng bạn tự bỏ ra đều có thể được bồi hoàn."),
