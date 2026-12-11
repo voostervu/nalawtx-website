@@ -6,6 +6,9 @@ Keep the legal substance identical across languages. Citations stay in English
 """
 
 EN = {
+    "viz": {"other": "Other driver's share of fault", "you": "Your share of fault", "recover": "You recover",
+            "crash": "Day of the crash", "crash_date": "March 15, 2026", "deadline": "Last day to file suit",
+            "deadline_date": "March 15, 2028", "span": "2 years"},
     "meta_title": "The Houston Crash Playbook",
     "meta_subject": "What to do in the first 7 days after a Texas car accident",
     "running_head": "NGUYEN & ASSOCIATES  ·  HOUSTON CRASH PLAYBOOK",
@@ -53,7 +56,7 @@ EN = {
             ("Get a copy of the Houston Police accident report.", "Available 5-10 days after the wreck through HPD or the Texas Department of Transportation. The number on the report (CR-3) is critical for your claim."),
             ("Start a recovery journal.", "Write down daily pain levels, missed work, missed activities, symptoms. Texas allows non-economic damages (pain, suffering, lost enjoyment of life) — but only if you can show them."),
             ("Save every receipt and bill.", "ER visits, prescriptions, transportation to appointments, rental car, lost wages from missed work. Every dollar of out-of-pocket expense is potentially recoverable."),
-            ("Talk to a lawyer before talking to the OTHER driver's insurance.", "They will call. They will sound friendly. They will offer something fast. Wait. Most early offers are 10-30% of what cases are worth."),
+            ("Talk to a lawyer before talking to the OTHER driver's insurance.", "They will call. They will sound friendly. They will offer something fast. Wait. Early offers are often far below what a case is worth."),
         ],
     },
     "p4": {
@@ -64,7 +67,7 @@ EN = {
             ("Posting on social media.", "Photos of you smiling at a barbecue become \"see, she's fine\" arguments from the defense. Even private accounts can be subpoenaed. Stay off social until your case closes."),
             ("Skipping or stretching out medical treatment.", "Gaps in treatment let the insurer argue you were not really hurt. If your doctor says twice a week, go twice a week. If you stop early, the case stops with you."),
             ("Giving a recorded statement before you have a lawyer.", "The adjuster will ask leading questions. Your answers will be used against you. Decline politely. \"I'd like to speak with my attorney first\" is a complete sentence."),
-            ("Accepting the first settlement.", "First offers are designed to close fast and cheap. Cases are often worth 3-5x the first number — sometimes more — once you have a lawyer involved."),
+            ("Accepting the first settlement.", "First offers are designed to close fast and cheap. A first offer is often well below what a case is worth. Have a lawyer review it before you accept."),
             ("Signing a medical release authorization.", "Some adjusters send broad releases that let them dig through your full medical history looking for pre-existing conditions to blame. Don't sign without review."),
             ("Waiting too long to call a lawyer.", "Evidence disappears. Witnesses move. Surveillance video gets overwritten. The Texas statute of limitations runs out at 2 years. Earlier is always better."),
             ("Hiring the first lawyer who advertises on TV.", "TV ads do not equal results. Ask about their case track record, who actually handles your matter, and how often you'll hear from them. See page 8."),
@@ -118,7 +121,7 @@ EN = {
         "intro": "We'd love to represent you. But the most important decision is hiring the right lawyer for your case — not necessarily ours. Here's how to evaluate any Houston personal injury firm.",
         "green_title": "Green flags (good signs)",
         "green": [
-            "<b>The attorney you call is the attorney handling your case.</b> Most large firms hand cases to junior staff and you rarely hear from the partner you met.",
+            "<b>The attorney you call is the attorney handling your case.</b> At some firms, cases are handed to junior staff and you rarely hear from the lawyer you met.",
             "<b>They give clear, plain answers about what your case is worth and why.</b> Vague \"we'll fight for everything\" is not a real answer.",
             "<b>They take your case on contingency (no fee unless they win).</b> Standard for personal injury. If they ask for upfront money, walk.",
             "<b>They have actual trial experience.</b> Many PI firms only settle. If a case has to go to trial, you want a firm insurance companies know will go.",
@@ -138,7 +141,7 @@ EN = {
         "diff_title": "What makes us different",
         "diffs": [
             ("Trilingual representation.", "We speak English, Spanish, and Vietnamese — in-house, every day. No interpreter calls, no message games, no losing meaning between you and your lawyer."),
-            ("Direct attorney access.", "Most firms route you through call centers and intake screeners. We don't. When you call, you talk to a lawyer or someone who knows your case by name."),
+            ("Direct attorney access.", "Some firms route you through call centers and intake screeners. We don't. When you call, you talk to a lawyer or someone who knows your case by name."),
             ("Real humans on the phone.", "Not a recording, not a forwarding service — an actual person."),
             ("No fee unless we win.", "Standard for personal injury. We don't get paid until you do. If we don't recover for you, you pay nothing."),
         ],
@@ -150,6 +153,9 @@ EN = {
 }
 
 ES = {
+    "viz": {"other": "Culpa del otro conductor", "you": "Su parte de la culpa", "recover": "Usted recibe",
+            "crash": "Día del choque", "crash_date": "15 de marzo de 2026", "deadline": "Último día para demandar",
+            "deadline_date": "15 de marzo de 2028", "span": "2 años"},
     "meta_title": "Manual de Choques de Houston",
     "meta_subject": "Qué hacer en los primeros 7 días después de un accidente automovilístico en Texas",
     "running_head": "NGUYEN & ASSOCIATES  ·  MANUAL DE CHOQUES DE HOUSTON",
@@ -197,7 +203,7 @@ ES = {
             ("Pida una copia del reporte de accidente de la policía de Houston.", "Está disponible de 5 a 10 días después del choque a través de HPD o del Departamento de Transporte de Texas (TxDOT). El número del reporte (CR-3) es clave para su reclamo."),
             ("Empiece un diario de su recuperación.", "Anote cada día su nivel de dolor, los días de trabajo perdidos, las actividades que no pudo hacer y sus síntomas. Texas permite compensación por daños no económicos (dolor, sufrimiento, pérdida del disfrute de la vida), pero solo si puede demostrarlos."),
             ("Guarde todos los recibos y facturas.", "Visitas a la sala de emergencias, medicinas, transporte a sus citas, carro de alquiler, salarios perdidos por faltar al trabajo. Cada dólar que pague de su bolsillo podría recuperarse."),
-            ("Hable con un abogado antes de hablar con la aseguradora del OTRO conductor.", "Le van a llamar. Van a sonar amables. Le van a ofrecer algo rápido. Espere. La mayoría de las primeras ofertas son del 10% al 30% de lo que valen los casos."),
+            ("Hable con un abogado antes de hablar con la aseguradora del OTRO conductor.", "Le van a llamar. Van a sonar amables. Le van a ofrecer algo rápido. Espere. Las primeras ofertas muchas veces están muy por debajo de lo que vale un caso."),
         ],
     },
     "p4": {
@@ -208,7 +214,7 @@ ES = {
             ("Publicar en redes sociales.", "Una foto suya sonriendo en una carne asada se convierte en el argumento de \"miren, está bien\" para la defensa. Hasta las cuentas privadas pueden pedirse con una orden judicial. No publique nada hasta que se cierre su caso."),
             ("Faltar al tratamiento médico o espaciarlo.", "Las pausas en el tratamiento le permiten a la aseguradora decir que usted no estaba realmente lastimado. Si su médico le dice dos veces por semana, vaya dos veces por semana. Si deja el tratamiento antes, su caso se detiene con usted."),
             ("Dar una declaración grabada antes de tener abogado.", "El ajustador le hará preguntas capciosas. Sus respuestas se usarán en su contra. Niéguese con cortesía. \"Prefiero hablar primero con mi abogado\" es una respuesta completa."),
-            ("Aceptar el primer acuerdo.", "Las primeras ofertas están diseñadas para cerrar rápido y barato. Muchas veces los casos valen de 3 a 5 veces la primera cifra, a veces más, cuando hay un abogado de por medio."),
+            ("Aceptar el primer acuerdo.", "Las primeras ofertas están diseñadas para cerrar rápido y barato. Una primera oferta muchas veces está muy por debajo de lo que vale un caso. Pida a un abogado que la revise antes de aceptarla."),
             ("Firmar una autorización para divulgar su historial médico.", "Algunos ajustadores mandan autorizaciones muy amplias que les permiten revisar todo su historial médico buscando condiciones previas a las que culpar. No firme nada sin que lo revisen."),
             ("Esperar demasiado para llamar a un abogado.", "Las pruebas desaparecen. Los testigos se mudan. Los videos de vigilancia se borran. El plazo legal en Texas vence a los 2 años. Siempre es mejor antes."),
             ("Contratar al primer abogado que se anuncia en la televisión.", "Los anuncios en televisión no son lo mismo que resultados. Pregunte por su historial de casos, quién va a manejar su caso en realidad y con qué frecuencia sabrá de ellos. Vea la página 8."),
@@ -262,7 +268,7 @@ ES = {
         "intro": "Nos encantaría representarle. Pero la decisión más importante es contratar al abogado correcto para su caso, no necesariamente a nosotros. Así puede evaluar cualquier bufete de lesiones personales en Houston.",
         "green_title": "Buenas señales",
         "green": [
-            "<b>El abogado con quien habla es el abogado que maneja su caso.</b> La mayoría de los bufetes grandes pasan los casos a personal con menos experiencia, y usted casi nunca vuelve a saber del socio que conoció.",
+            "<b>El abogado con quien habla es el abogado que maneja su caso.</b> En algunos bufetes, los casos pasan a personal con menos experiencia, y usted casi nunca vuelve a saber del abogado que conoció.",
             "<b>Le dan respuestas claras y sencillas sobre cuánto vale su caso y por qué.</b> Un vago \"vamos a pelear por todo\" no es una respuesta de verdad.",
             "<b>Toman su caso por contingencia (no cobran a menos que ganen).</b> Es lo normal en lesiones personales. Si le piden dinero por adelantado, váyase.",
             "<b>Tienen experiencia real en juicios.</b> Muchos bufetes de lesiones solo llegan a acuerdos. Si su caso tiene que ir a juicio, usted quiere un bufete que las aseguradoras sepan que sí va a juicio.",
@@ -282,7 +288,7 @@ ES = {
         "diff_title": "Lo que nos hace diferentes",
         "diffs": [
             ("Representación en tres idiomas.", "Hablamos español, inglés y vietnamita, en nuestra propia oficina, todos los días. Sin intérpretes por teléfono, sin mensajes que se pierden, sin que se pierda el sentido entre usted y su abogado."),
-            ("Acceso directo a su abogado.", "La mayoría de los bufetes le pasan por centros de llamadas y filtros de admisión. Nosotros no. Cuando llama, habla con un abogado o con alguien que conoce su caso por nombre."),
+            ("Acceso directo a su abogado.", "Algunos bufetes le pasan por centros de llamadas y filtros de admisión. Nosotros no. Cuando llama, habla con un abogado o con alguien que conoce su caso por nombre."),
             ("Teléfonos con personas reales.", "No es una grabación ni un servicio de desvío de llamadas: es una persona real."),
             ("No cobramos a menos que ganemos.", "Es lo normal en lesiones personales. No nos pagan hasta que le paguen a usted. Si no logramos una compensación para usted, no paga nada."),
         ],
@@ -294,6 +300,9 @@ ES = {
 }
 
 VI = {
+    "viz": {"other": "Phần lỗi của tài xế kia", "you": "Phần lỗi của bạn", "recover": "Bạn được bồi thường",
+            "crash": "Ngày xảy ra tai nạn", "crash_date": "15 tháng 3 năm 2026", "deadline": "Hạn chót nộp đơn kiện",
+            "deadline_date": "15 tháng 3 năm 2028", "span": "2 năm"},
     "meta_title": "Sổ tay Tai nạn Houston",
     "meta_subject": "Những việc cần làm trong 7 ngày đầu sau tai nạn xe hơi tại Texas",
     "running_head": "NGUYEN & ASSOCIATES  ·  SỔ TAY TAI NẠN HOUSTON",
@@ -341,7 +350,7 @@ VI = {
             ("Xin bản sao biên bản tai nạn của Cảnh sát Houston.", "Có sẵn 5–10 ngày sau tai nạn qua Sở Cảnh sát Houston (HPD) hoặc Sở Giao thông Texas (TxDOT). Số trên biên bản (mẫu CR-3) rất quan trọng cho hồ sơ bồi thường của bạn."),
             ("Bắt đầu ghi nhật ký hồi phục.", "Ghi lại mức độ đau mỗi ngày, những ngày phải nghỉ làm, những hoạt động bạn không làm được, và các triệu chứng. Luật Texas cho phép bồi thường thiệt hại phi kinh tế (đau đớn, khổ sở, mất niềm vui sống), nhưng chỉ khi bạn chứng minh được."),
             ("Giữ lại mọi biên nhận và hóa đơn.", "Phòng cấp cứu, thuốc men, chi phí đi lại đến các buổi hẹn, xe thuê, tiền lương bị mất vì nghỉ làm. Mỗi đồng bạn tự bỏ ra đều có thể được bồi hoàn."),
-            ("Hãy nói chuyện với luật sư trước khi nói chuyện với bảo hiểm của tài xế KIA.", "Họ sẽ gọi. Họ sẽ nói chuyện rất thân thiện. Họ sẽ đưa ra một khoản nhanh chóng. Hãy chờ. Hầu hết các đề nghị đầu tiên chỉ bằng 10–30% giá trị thật của hồ sơ."),
+            ("Hãy nói chuyện với luật sư trước khi nói chuyện với bảo hiểm của tài xế KIA.", "Họ sẽ gọi. Họ sẽ nói chuyện rất thân thiện. Họ sẽ đưa ra một khoản nhanh chóng. Hãy chờ. Các đề nghị đầu tiên thường thấp hơn nhiều so với giá trị thật của hồ sơ."),
         ],
     },
     "p4": {
@@ -352,7 +361,7 @@ VI = {
             ("Đăng bài lên mạng xã hội.", "Một tấm hình bạn tươi cười trong buổi tiệc nướng sẽ trở thành lý lẽ \"thấy chưa, cô ấy vẫn khỏe\" của phía bên kia. Ngay cả tài khoản riêng tư cũng có thể bị tòa yêu cầu cung cấp. Hãy ngưng đăng bài cho đến khi hồ sơ kết thúc."),
             ("Bỏ buổi điều trị hoặc kéo giãn việc điều trị.", "Những khoảng trống trong điều trị cho phép bên bảo hiểm nói rằng bạn không thật sự bị thương. Nếu bác sĩ bảo đi hai lần một tuần, hãy đi hai lần một tuần. Nếu bạn ngưng sớm, hồ sơ cũng dừng lại theo bạn."),
             ("Để bị ghi âm lời khai trước khi có luật sư.", "Nhân viên giám định bảo hiểm sẽ hỏi những câu hỏi dẫn dắt. Câu trả lời của bạn sẽ bị dùng để chống lại bạn. Hãy lịch sự từ chối. \"Tôi muốn nói chuyện với luật sư của tôi trước\" là đủ."),
-            ("Chấp nhận đề nghị bồi thường đầu tiên.", "Đề nghị đầu tiên được đưa ra để kết thúc nhanh và rẻ. Khi có luật sư, hồ sơ thường đáng giá gấp 3–5 lần con số đầu tiên, đôi khi còn hơn."),
+            ("Chấp nhận đề nghị bồi thường đầu tiên.", "Đề nghị đầu tiên được đưa ra để kết thúc nhanh và rẻ. Đề nghị đầu tiên thường thấp hơn nhiều so với giá trị thật của hồ sơ. Hãy nhờ luật sư xem trước khi bạn chấp nhận."),
             ("Ký giấy cho phép tiết lộ hồ sơ y tế.", "Một số nhân viên giám định gửi giấy ủy quyền rất rộng, cho phép họ lục lại toàn bộ bệnh sử của bạn để tìm bệnh có sẵn mà đổ lỗi. Đừng ký khi chưa có người xem lại."),
             ("Chờ quá lâu mới gọi luật sư.", "Bằng chứng biến mất. Nhân chứng dọn đi nơi khác. Video camera an ninh bị ghi đè. Thời hiệu khởi kiện ở Texas hết sau 2 năm. Càng sớm càng tốt."),
             ("Thuê luật sư đầu tiên quảng cáo trên TV.", "Quảng cáo trên TV không có nghĩa là kết quả tốt. Hãy hỏi về thành tích của họ, ai thật sự sẽ lo hồ sơ của bạn, và bạn sẽ được cập nhật thường xuyên đến mức nào. Xem trang 8."),
@@ -406,7 +415,7 @@ VI = {
         "intro": "Chúng tôi rất muốn được đại diện cho bạn. Nhưng quyết định quan trọng nhất là thuê đúng luật sư cho hồ sơ của bạn, không nhất thiết là chúng tôi. Đây là cách đánh giá bất kỳ văn phòng luật thương tích nào ở Houston.",
         "green_title": "Dấu hiệu tốt",
         "green": [
-            "<b>Luật sư bạn gọi cũng chính là luật sư lo hồ sơ của bạn.</b> Phần lớn các văn phòng lớn giao hồ sơ cho nhân viên cấp dưới, và bạn hiếm khi được nói chuyện lại với luật sư bạn đã gặp.",
+            "<b>Luật sư bạn gọi cũng chính là luật sư lo hồ sơ của bạn.</b> Ở một số văn phòng, hồ sơ được giao cho nhân viên cấp dưới, và bạn hiếm khi được nói chuyện lại với luật sư bạn đã gặp.",
             "<b>Họ trả lời rõ ràng, dễ hiểu về giá trị hồ sơ của bạn và lý do.</b> Câu nói mơ hồ \"chúng tôi sẽ đấu tranh hết mình\" không phải là câu trả lời thật sự.",
             "<b>Họ nhận hồ sơ theo hình thức \"không thắng không lấy phí\".</b> Đây là cách làm thông thường trong ngành thương tích. Nếu họ đòi tiền trước, hãy đi nơi khác.",
             "<b>Họ có kinh nghiệm ra tòa thật sự.</b> Nhiều văn phòng chỉ dàn xếp. Nếu hồ sơ phải ra tòa, bạn cần một văn phòng mà công ty bảo hiểm biết là sẵn sàng ra tòa.",
@@ -426,7 +435,7 @@ VI = {
         "diff_title": "Điều làm chúng tôi khác biệt",
         "diffs": [
             ("Đại diện bằng ba ngôn ngữ.", "Chúng tôi nói tiếng Việt, tiếng Anh và tiếng Tây Ban Nha, ngay tại văn phòng, mỗi ngày. Không cần thông dịch qua điện thoại, không phải nhắn qua nhắn lại, không bị hiểu sai ý giữa bạn và luật sư."),
-            ("Liên lạc trực tiếp với luật sư.", "Hầu hết các văn phòng chuyển bạn qua tổng đài và nhân viên sàng lọc. Chúng tôi thì không. Khi bạn gọi, bạn nói chuyện với luật sư hoặc người biết rõ hồ sơ của bạn."),
+            ("Liên lạc trực tiếp với luật sư.", "Một số văn phòng chuyển bạn qua tổng đài và nhân viên sàng lọc. Chúng tôi thì không. Khi bạn gọi, bạn nói chuyện với luật sư hoặc người biết rõ hồ sơ của bạn."),
             ("Điện thoại có người thật trả lời.", "Không phải tin nhắn ghi âm, không phải dịch vụ chuyển cuộc gọi, mà là một người thật."),
             ("Không thắng không lấy phí.", "Đây là cách làm thông thường trong ngành thương tích. Chúng tôi chỉ được trả phí khi bạn được bồi thường. Nếu chúng tôi không giành được bồi thường cho bạn, bạn không phải trả gì."),
         ],
