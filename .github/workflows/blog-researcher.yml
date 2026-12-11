@@ -4,7 +4,7 @@ on:
   # Saturday afternoons at 6pm Central (00:00 UTC Sunday).
   # Topics get queued before Monday's blog generation cycle.
   schedule:
-    - cron: "0 0 * * 0"
+    - cron: "23 0 * * 0"
   # Allow manual triggers for testing.
   workflow_dispatch: {}
 
