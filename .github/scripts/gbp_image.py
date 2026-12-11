@@ -22,7 +22,8 @@ TEMPLATE = ROOT / ".github" / "post-images" / "_template.html"
 MODEL = os.environ.get("GBP_IMAGE_MODEL", os.environ.get("FACTCHECK_MODEL", "claude-sonnet-4-6"))
 
 # What fits the 1200x900 layout at its type sizes.
-LIMITS = {"eyebrow": 30, "headline": 36, "point": 46}
+LIMITS = {"eyebrow": 30, "headline": 36, "point": 56}  # the model is asked for less, to leave room
+ASK = {"point": 46}
 
 SYSTEM = f"""You write the text for a small branded image that goes with a Texas personal injury law firm's
 Google Business Profile post about one of its blog articles. Lawyer advertising rules apply.
@@ -34,7 +35,7 @@ Return ONLY a JSON object:
 - headline + emphasis: one short sentence split in two. "emphasis" is its last 2 to 4 words, shown in gold italics,
   and ends with a period. Together at most {LIMITS['headline']} characters including the space between them.
   Example: headline "The clock is", emphasis "already running."
-- points: exactly three, each at most {LIMITS['point']} characters, no ending period.
+- points: exactly three, each 5 to 8 words and at most {ASK['point']} characters, no ending period.
 
 Rules:
 - Every statement must be something the article itself says. Add no facts, numbers, laws or deadlines of your own.
@@ -60,7 +61,8 @@ def problems(data):
     if not headline or not emphasis or len(headline) + 1 + len(emphasis) > LIMITS["headline"]:
         found.append(f"headline plus emphasis must be at most {LIMITS['headline']} characters")
     if len(points) != 3 or any(not p or len(p) > LIMITS["point"] for p in points):
-        found.append(f"there must be exactly three points of at most {LIMITS['point']} characters each")
+        found.append(f"there must be exactly three points of at most {ASK['point']} characters each "
+                     f"(yours were {', '.join(str(len(p)) for p in points) or 'missing'}); use fewer words")
     if re.search(r"\$\s?\d|guarantee|\bbest\b|\bwin\b|\bwins\b", " ".join([eyebrow, headline, emphasis] + points), re.I):
         found.append("no dollar amounts, guarantees, 'best' or 'win'")
     return found
@@ -71,7 +73,7 @@ def ask(slug):
 
     client = Anthropic()
     messages = [{"role": "user", "content": "Article:\n" + article_text(slug)}]
-    for _ in range(3):
+    for _ in range(4):
         reply = client.messages.create(model=MODEL, max_tokens=600, system=SYSTEM, messages=messages)
         text = "".join(b.text for b in reply.content if getattr(b, "type", "") == "text")
         try:
