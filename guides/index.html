@@ -156,6 +156,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   ]
 }
 </script>
+<style>
+/* Guides index: featured playbook and grouped guide cards */
+.pbfeat{background:var(--navy);color:var(--cream);padding:var(--s-xl) 0}
+.pbfeat__in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:var(--s-xl);align-items:center}
+.pbfeat__cover{display:block;width:100%;height:auto;box-shadow:0 18px 40px rgba(0,0,0,.45);border:1px solid rgba(239,211,114,.35)}
+.pbfeat h2{font-family:var(--f-display);font-weight:360;font-size:clamp(2rem,4vw,3rem);line-height:1.05;letter-spacing:-.02em;margin:.6rem 0 var(--s-sm);color:var(--cream)}
+.pbfeat p{max-width:58ch;opacity:.9}
+.pbfeat__eyebrow{font-size:.78rem;letter-spacing:.14em;font-weight:700;text-transform:uppercase;color:var(--gold)}
+.pbfeat__btn{margin-top:var(--s-md)}
+.pbfeat__small{font-size:.88rem;opacity:.8;margin-top:.7rem}
+.pbfeat__small a{color:var(--gold);text-decoration:underline}
+@media (max-width:760px){.pbfeat__in{grid-template-columns:1fr;gap:var(--s-lg)}.pbfeat__cover{max-width:220px}}
+.ggroup{margin-top:var(--s-xl)}
+.ggroup:first-child{margin-top:0}
+.ggroup__title{font-family:var(--f-display);font-weight:360;font-size:1.9rem;letter-spacing:-.02em;margin-bottom:var(--s-md);padding-bottom:.6rem;border-bottom:1px solid var(--line-soft)}
+.gcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-md)}
+@media (max-width:760px){.gcards{grid-template-columns:1fr}}
+.gcard{display:flex;gap:1.1rem;align-items:flex-start;padding:1.5rem;background:#fff;border:1px solid var(--line-soft);transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.gcard:hover{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+.gcard__icon{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--cream-2);border:1px solid var(--gold-deep);color:var(--navy)}
+.gcard:hover .gcard__icon{background:var(--navy-3);color:var(--gold)}
+.gcard__meta{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold-deep)}
+.gcard h3{font-family:var(--f-display);font-weight:400;font-size:1.35rem;line-height:1.15;letter-spacing:-.01em;margin:.35rem 0 .45rem;color:inherit}
+.gcard p{font-size:.93rem;opacity:.85}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -222,81 +247,132 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<section class="pbfeat" id="playbook">
+  <div class="wrap pbfeat__in">
+    <a href="../assets/houston-crash-playbook.pdf" target="_blank" rel="noopener"><img class="pbfeat__cover" src="../assets/playbook-cover.jpg" alt="Cover of the Houston Crash Playbook" width="560" height="725" loading="eager"></a>
+    <div>
+      <span class="pbfeat__eyebrow">Start here · Free download</span>
+      <h2>The Houston Crash Playbook</h2>
+      <p>Our most complete guide, in one 15-page PDF: what to do in the first 7 days after a Texas car accident, what to avoid, who pays the bills, and a worksheet to fill in at the scene. No email needed.</p>
+      <a href="../assets/houston-crash-playbook.pdf" class="btn btn--gold btn--lg pbfeat__btn" target="_blank" rel="noopener">Download the free Playbook (PDF)</a>
+      <p class="pbfeat__small">Also in <a href="../assets/houston-crash-playbook-es.pdf" target="_blank" rel="noopener">Espa&ntilde;ol</a> and <a href="../assets/houston-crash-playbook-vi.pdf" target="_blank" rel="noopener">Ti&#7871;ng Vi&#7879;t</a>.</p>
+      <p class="pbfeat__small">Want one useful tip a month from Vu Nguyen? <a href="https://lp.constantcontactpages.com/sl/fsVlJef" rel="noopener">Join the free newsletter</a>.</p>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
-    <div class="areas">
-    <a class="area" href="first-24-hours-after-accident.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Accident response guide · 9 min read</span>
-      <h2 style="margin-top: auto;">What to Do in the First 24 Hours After a Houston Car Accident</h2>
-      <p>Hour-by-hour guide to the first 24 hours after a Houston car accident — what to do at the scene, at the ER, with the insurance company, and …</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-18-wheeler-crash-evidence.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Truck crash evidence guide · 9 min read</span>
-      <h2 style="margin-top: auto;">Evidence After an 18-Wheeler Crash in Texas</h2>
-      <p>After an 18-wheeler crash, most of the evidence is in the trucking company&#x27;s hands. Here is what records exist, how long federal rules…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-non-subscriber-workers-comp.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Texas labor law guide · 11 min read</span>
-      <h2 style="margin-top: auto;">Texas Non-Subscriber Workers' Comp Explained</h2>
-      <p>Unlike every other state, Texas lets employers opt out of workers' compensation. Here's what non-subscriber status means for injured workers…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="uber-lyft-insurance-explained.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Rideshare insurance guide · 8 min read</span>
-      <h2 style="margin-top: auto;">How Uber and Lyft Insurance Works After a Houston Crash</h2>
-      <p>Uber and Lyft insurance coverage depends on which phase of the ride you were in. Up to $1M in liability coverage is available — but only in …</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-hit-and-run.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Hit and run guide · 8 min read</span>
-      <h2 style="margin-top: auto;">Hit and Run in Texas</h2>
-      <p>What to do after a hit and run in Texas: the first steps, the driver&#x27;s legal duty to stop under Transportation Code Chapter 550, reporting…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-dram-shop-law.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Dram shop law guide · 10 min read</span>
-      <h2 style="margin-top: auto;">Texas Dram Shop Law Guide</h2>
-      <p>Texas dram shop law lets drunk-driver crash victims sue the bar or restaurant that over-served the driver. Here's how liability is proven, w…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-statute-of-limitations.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Deadlines & time limits · 8 min read</span>
-      <h2 style="margin-top: auto;">Texas Personal Injury Statute of Limitations</h2>
-      <p>The Texas personal injury statute of limitations is generally two years from the date of injury. But exceptions, tolling rules, and governme…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-premises-liability.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Premises liability guide · 9 min read</span>
-      <h2 style="margin-top: auto;">Injured in a Store or on Someone Else&#x27;s Property in Texas</h2>
-      <p>If you were hurt in a store or on someone else&#x27;s property in Texas, your claim depends on why you were there and what the owner knew about…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-comparative-fault.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Texas fault rules · 7 min read</span>
-      <h2 style="margin-top: auto;">Texas Modified Comparative Fault</h2>
-      <p>Texas follows a modified comparative fault system with a 51% bar. If you're 50% or less at fault, you can recover — reduced by your percenta…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="how-to-read-texas-crash-report.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Crash report guide · 7 min read</span>
-      <h2 style="margin-top: auto;">How to Read a Texas Peace Officer's Crash Report (Form CR-3)</h2>
-      <p>The Texas Peace Officer's Crash Report (CR-3) is the foundation of almost every injury claim. Here's a field-by-field walkthrough of what ea…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-uninsured-underinsured-motorist-coverage.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Uninsured driver guide · 8 min read</span>
-      <h2 style="margin-top: auto;">Hit by an Uninsured or Underinsured Driver in Texas</h2>
-      <p>Uninsured and underinsured motorist (UM/UIM) coverage pays when the driver who hit you has no insurance or not enough. Here is what Texas…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="insurance-adjuster-tactics.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Insurance tactics guide · 9 min read</span>
-      <h2 style="margin-top: auto;">Insurance Adjuster Tactics</h2>
-      <p>Insurance adjusters are trained to reduce or deny your claim. A Texas injury attorney breaks down the most common tactics — delayed response…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
+    <div class="ggroup">
+      <h2 class="ggroup__title">Right after a crash</h2>
+      <div class="gcards">
+      <a class="gcard" href="first-24-hours-after-accident.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <line x1="10" x2="14" y1="2" y2="2" /> <line x1="12" x2="15" y1="14" y2="11" /> <circle cx="12" cy="14" r="8" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Accident response guide · 9 min read</span>
+          <h3>What to Do in the First 24 Hours After a Houston Car Accident</h3>
+          <p>An hour-by-hour plan for the scene, the ER and the first call from an insurance company.</p>
+        </span>
+      </a>
+      <a class="gcard" href="how-to-read-texas-crash-report.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Crash report guide · 7 min read</span>
+          <h3>How to Read a Texas Peace Officer's Crash Report (Form CR-3)</h3>
+          <p>A field-by-field walkthrough of the police report behind almost every injury claim.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-hit-and-run.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" /> <path d="M7 14h.01" /> <path d="M17 14h.01" /> <rect width="18" height="8" x="3" y="10" rx="2" /> <path d="M5 18v2" /> <path d="M19 18v2" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Hit and run guide · 8 min read</span>
+          <h3>Hit and Run in Texas</h3>
+          <p>The first steps to take, what the law requires of the driver who left, and how your own coverage can pay.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-18-wheeler-crash-evidence.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /> <path d="M15 18H9" /> <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /> <circle cx="17" cy="18" r="2" /> <circle cx="7" cy="18" r="2" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Truck crash evidence guide · 9 min read</span>
+          <h3>Evidence After an 18-Wheeler Crash in Texas</h3>
+          <p>What records the trucking company holds, how long federal rules require it to keep them, and how to preserve them.</p>
+        </span>
+      </a>
+      </div>
+    </div>
+    <div class="ggroup">
+      <h2 class="ggroup__title">Insurance and fault</h2>
+      <div class="gcards">
+      <a class="gcard" href="insurance-adjuster-tactics.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49" /> <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /> <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /> <path d="m2 2 20 20" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Insurance tactics guide · 9 min read</span>
+          <h3>Insurance Adjuster Tactics</h3>
+          <p>The most common ways adjusters delay, reduce or deny a claim, and how to respond to each.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-uninsured-underinsured-motorist-coverage.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="M9 12h6" /> <path d="M12 9v6" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Uninsured driver guide · 8 min read</span>
+          <h3>Hit by an Uninsured or Underinsured Driver in Texas</h3>
+          <p>How your own policy can pay when the driver who hit you has no insurance or not enough.</p>
+        </span>
+      </a>
+      <a class="gcard" href="uber-lyft-insurance-explained.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Rideshare insurance guide · 8 min read</span>
+          <h3>How Uber and Lyft Insurance Works After a Houston Crash</h3>
+          <p>Which insurance applies depends on what the driver was doing in the app when the crash happened.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-comparative-fault.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <line x1="19" x2="5" y1="5" y2="19" /> <circle cx="6.5" cy="6.5" r="2.5" /> <circle cx="17.5" cy="17.5" r="2.5" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Texas fault rules · 7 min read</span>
+          <h3>Texas Modified Comparative Fault</h3>
+          <p>How Texas splits blame, and why being found 51% at fault means recovering nothing.</p>
+        </span>
+      </a>
+      </div>
+    </div>
+    <div class="ggroup">
+      <h2 class="ggroup__title">Deadlines and other claims</h2>
+      <div class="gcards">
+      <a class="gcard" href="texas-statute-of-limitations.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 2v3" /> <path d="M17 15.5v1.7l1 .625" /> <path d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935" /> <path d="M3 9h9.873" /> <path d="M8 2v3" /> <circle cx="17" cy="17" r="5" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Deadlines & time limits · 8 min read</span>
+          <h3>Texas Personal Injury Statute of Limitations</h3>
+          <p>The two-year deadline, the exceptions that change it, and the shorter notice rules for claims against the government.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-dram-shop-law.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M17 11h1a3 3 0 0 1 0 6h-1" /> <path d="M9 12v6" /> <path d="M13 12v6" /> <path d="M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5" /> <path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Dram shop law guide · 10 min read</span>
+          <h3>Texas Dram Shop Law Guide</h3>
+          <p>When a bar or restaurant that over-served a drunk driver can be held responsible for the crash.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-premises-liability.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" /> <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" /> <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Premises liability guide · 9 min read</span>
+          <h3>Injured in a Store or on Someone Else&#x27;s Property in Texas</h3>
+          <p>Why your claim depends on the reason you were on the property and what the owner knew about the danger.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-non-subscriber-workers-comp.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Texas labor law guide · 11 min read</span>
+          <h3>Texas Non-Subscriber Workers' Comp Explained</h3>
+          <p>What it means when a Texas employer has opted out of workers' comp, and how an injured worker can sue.</p>
+        </span>
+      </a>
+      </div>
     </div>
   </div>
 </section>
@@ -309,16 +385,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="tel:+17138429442" class="btn btn--primary btn--lg">(713) 842-9442</a>
       <a href="../consultation.html" class="btn btn--ghost btn--lg">Start online case review</a>
     </div>
-  </div>
-</section>
-<section class="nl-band" id="playbook" style="background:#f5f7fb;border-top:1px solid #dfe4ec;padding:2.75rem 0;text-align:center;">
-  <div class="wrap">
-    <p style="margin:0 0 0.4rem 0;font-size:0.78rem;letter-spacing:0.14em;font-weight:700;color:#a8802a;">FREE DOWNLOAD</p>
-    <h2 style="margin:0 0 0.6rem 0;font-size:1.6rem;">The Houston Crash Playbook</h2>
-    <p style="margin:0 auto 1.25rem auto;max-width:56ch;opacity:0.85;">A 15-page guide to the first 7 days after a Texas car accident: what to do, what to avoid, who pays the bills, and a worksheet to fill in at the scene. No email needed.</p>
-    <a href="../assets/houston-crash-playbook.pdf" class="btn btn--primary" target="_blank" rel="noopener">Download the free Playbook (PDF)</a>
-    <p style="margin:0.9rem 0 0 0;font-size:0.88rem;opacity:0.8;">Also in <a href="../assets/houston-crash-playbook-es.pdf" target="_blank" rel="noopener">Espa&ntilde;ol</a> and <a href="../assets/houston-crash-playbook-vi.pdf" target="_blank" rel="noopener">Ti&#7871;ng Vi&#7879;t</a>.</p>
-    <p style="margin:0.5rem 0 0 0;font-size:0.88rem;opacity:0.8;">Want one useful tip a month from Vu Nguyen? <a href="https://lp.constantcontactpages.com/sl/fsVlJef" rel="noopener">Join the free newsletter</a>.</p>
   </div>
 </section>
 <footer class="ftr"><div class="wrap"><div class="ftr__grid">

@@ -132,6 +132,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   ]
 }
 </script>
+<style>
+/* Guides index: featured playbook and grouped guide cards */
+.pbfeat{background:var(--navy);color:var(--cream);padding:var(--s-xl) 0}
+.pbfeat__in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:var(--s-xl);align-items:center}
+.pbfeat__cover{display:block;width:100%;height:auto;box-shadow:0 18px 40px rgba(0,0,0,.45);border:1px solid rgba(239,211,114,.35)}
+.pbfeat h2{font-family:var(--f-display);font-weight:360;font-size:clamp(2rem,4vw,3rem);line-height:1.05;letter-spacing:-.02em;margin:.6rem 0 var(--s-sm);color:var(--cream)}
+.pbfeat p{max-width:58ch;opacity:.9}
+.pbfeat__eyebrow{font-size:.78rem;letter-spacing:.14em;font-weight:700;text-transform:uppercase;color:var(--gold)}
+.pbfeat__btn{margin-top:var(--s-md)}
+.pbfeat__small{font-size:.88rem;opacity:.8;margin-top:.7rem}
+.pbfeat__small a{color:var(--gold);text-decoration:underline}
+@media (max-width:760px){.pbfeat__in{grid-template-columns:1fr;gap:var(--s-lg)}.pbfeat__cover{max-width:220px}}
+.ggroup{margin-top:var(--s-xl)}
+.ggroup:first-child{margin-top:0}
+.ggroup__title{font-family:var(--f-display);font-weight:360;font-size:1.9rem;letter-spacing:-.02em;margin-bottom:var(--s-md);padding-bottom:.6rem;border-bottom:1px solid var(--line-soft)}
+.gcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-md)}
+@media (max-width:760px){.gcards{grid-template-columns:1fr}}
+.gcard{display:flex;gap:1.1rem;align-items:flex-start;padding:1.5rem;background:#fff;border:1px solid var(--line-soft);transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.gcard:hover{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+.gcard__icon{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--cream-2);border:1px solid var(--gold-deep);color:var(--navy)}
+.gcard:hover .gcard__icon{background:var(--navy-3);color:var(--gold)}
+.gcard__meta{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold-deep)}
+.gcard h3{font-family:var(--f-display);font-weight:400;font-size:1.35rem;line-height:1.15;letter-spacing:-.01em;margin:.35rem 0 .45rem;color:inherit}
+.gcard p{font-size:.93rem;opacity:.85}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -198,57 +223,100 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<section class="pbfeat" id="playbook">
+  <div class="wrap pbfeat__in">
+    <a href="../../assets/houston-crash-playbook-es.pdf" target="_blank" rel="noopener"><img class="pbfeat__cover" src="../../assets/playbook-cover-es.jpg" alt="Portada del Manual de Choques de Houston" width="560" height="725" loading="eager"></a>
+    <div>
+      <span class="pbfeat__eyebrow">Empiece aquí · Descarga gratis</span>
+      <h2>Manual de Choques de Houston</h2>
+      <p>Nuestra guía más completa, en un PDF de 15 páginas: qué hacer en los primeros 7 días después de un choque en Texas, qué evitar, quién paga las cuentas y una hoja para llenar en el lugar del choque. No necesita dar su correo.</p>
+      <a href="../../assets/houston-crash-playbook-es.pdf" class="btn btn--gold btn--lg pbfeat__btn" target="_blank" rel="noopener">Descargar el Manual gratis (PDF)</a>
+      <p class="pbfeat__small">Tambi&eacute;n en <a href="../../assets/houston-crash-playbook.pdf" target="_blank" rel="noopener">English</a> y <a href="../../assets/houston-crash-playbook-vi.pdf" target="_blank" rel="noopener">Ti&#7871;ng Vi&#7879;t</a>.</p>
+      <p class="pbfeat__small">&iquest;Quiere un consejo &uacute;til al mes? <a href="https://lp.constantcontactpages.com/sl/CdVkknh" rel="noopener">Suscr&iacute;base al bolet&iacute;n gratis</a> (en ingl&eacute;s).</p>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
-    <div class="areas">
-    <a class="area" href="first-24-hours-after-accident.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Guía de respuesta ante accidentes · 9 min de lectura</span>
-      <h2 style="margin-top: auto;">Qué Hacer en las Primeras 24 Horas Después de un Accidente de Auto en Houston</h2>
-      <p>Guía hora a hora de las primeras 24 horas después de un accidente de auto en Houston — qué hacer en el lugar del accidente, en la sala de emergencias, con la compañía de seguros, y …</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-non-subscriber-workers-comp.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Guía de derecho laboral de Texas · 11 min de lectura</span>
-      <h2 style="margin-top: auto;">Compensación Laboral para Empleadores No Suscritos en Texas, Explicada</h2>
-      <p>A diferencia de todos los demás estados, Texas permite que los empleadores opten por no participar en la compensación para trabajadores. Esto es lo que significa el estatus de no suscriptor para los trabajadores lesionados…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="uber-lyft-insurance-explained.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Guía de seguros de viajes compartidos · 8 min de lectura</span>
-      <h2 style="margin-top: auto;">Cómo Funciona el Seguro de Uber y Lyft Después de un Accidente en Houston</h2>
-      <p>La cobertura de seguro de Uber y Lyft depende de la fase del viaje en que usted se encontraba. Hay disponible hasta $1M en cobertura de responsabilidad — pero solo en …</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-dram-shop-law.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Guía de ley dram shop · 10 min de lectura</span>
-      <h2 style="margin-top: auto;">Guía sobre la Ley Dram Shop de Texas</h2>
-      <p>La ley dram shop de Texas permite que las víctimas de accidentes causados por conductores ebrios demanden al bar o restaurante que sirvió alcohol en exceso al conductor. Así es como se prueba la responsabilidad, w…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-statute-of-limitations.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Plazos y límites de tiempo · 8 min de lectura</span>
-      <h2 style="margin-top: auto;">Estatuto de Limitaciones para Lesiones Personales en Texas</h2>
-      <p>El estatuto de limitaciones para lesiones personales en Texas es, en general, de dos años a partir de la fecha de la lesión. Sin embargo, las excepciones, las reglas de suspensión del plazo y el gobierno…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="texas-comparative-fault.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Reglas de culpa en Texas · 7 min de lectura</span>
-      <h2 style="margin-top: auto;">Culpa Comparativa Modificada en Texas</h2>
-      <p>Texas sigue un sistema de culpa comparativa modificada con una barrera del 51%. Si usted tiene el 50% o menos de culpa, puede recuperar una indemnización — reducida por su porcentaje…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="how-to-read-texas-crash-report.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Guía del informe de accidente · 7 min de lectura</span>
-      <h2 style="margin-top: auto;">Cómo leer el Informe de Accidente del Oficial de Paz de Texas (Formulario CR-3)</h2>
-      <p>El Informe de Accidente del Oficial de Paz de Texas (CR-3) es la base de casi toda reclamación por lesiones. Aquí encontrará una explicación campo por campo de lo que ca…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
-    <a class="area" href="insurance-adjuster-tactics.html" style="min-height: 260px;">
-      <span class="t-eyebrow t-eyebrow--gold" style="font-size:0.72rem;">Guía de tácticas de seguros · 9 min de lectura</span>
-      <h2 style="margin-top: auto;">Tácticas de los Ajustadores de Seguros</h2>
-      <p>Los ajustadores de seguros están capacitados para reducir o negar su reclamación. Un abogado de lesiones de Texas explica las tácticas más comunes — respuesta demorada…</p>
-      <span class="area__arrow"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-    </a>
+    <div class="ggroup">
+      <h2 class="ggroup__title">Justo después de un choque</h2>
+      <div class="gcards">
+      <a class="gcard" href="first-24-hours-after-accident.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <line x1="10" x2="14" y1="2" y2="2" /> <line x1="12" x2="15" y1="14" y2="11" /> <circle cx="12" cy="14" r="8" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Guía de respuesta ante accidentes · 9 min de lectura</span>
+          <h3>Qué Hacer en las Primeras 24 Horas Después de un Accidente de Auto en Houston</h3>
+          <p>Un plan hora por hora para el lugar del choque, la sala de emergencias y la primera llamada de la aseguradora.</p>
+        </span>
+      </a>
+      <a class="gcard" href="how-to-read-texas-crash-report.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Guía del informe de accidente · 7 min de lectura</span>
+          <h3>Cómo leer el Informe de Accidente del Oficial de Paz de Texas (Formulario CR-3)</h3>
+          <p>Una explicación campo por campo del informe policial que sirve de base a casi todo reclamo por lesiones.</p>
+        </span>
+      </a>
+      </div>
+    </div>
+    <div class="ggroup">
+      <h2 class="ggroup__title">Seguros</h2>
+      <div class="gcards">
+      <a class="gcard" href="insurance-adjuster-tactics.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49" /> <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /> <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /> <path d="m2 2 20 20" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Guía de tácticas de seguros · 9 min de lectura</span>
+          <h3>Tácticas de los Ajustadores de Seguros</h3>
+          <p>Las maneras más comunes en que los ajustadores demoran, reducen o niegan un reclamo, y cómo responder a cada una.</p>
+        </span>
+      </a>
+      <a class="gcard" href="uber-lyft-insurance-explained.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Guía de seguros de viajes compartidos · 8 min de lectura</span>
+          <h3>Cómo Funciona el Seguro de Uber y Lyft Después de un Accidente en Houston</h3>
+          <p>Qué seguro aplica depende de lo que el conductor estaba haciendo en la aplicación cuando ocurrió el choque.</p>
+        </span>
+      </a>
+      </div>
+    </div>
+    <div class="ggroup">
+      <h2 class="ggroup__title">Plazos, culpa y otros reclamos</h2>
+      <div class="gcards">
+      <a class="gcard" href="texas-statute-of-limitations.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 2v3" /> <path d="M17 15.5v1.7l1 .625" /> <path d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935" /> <path d="M3 9h9.873" /> <path d="M8 2v3" /> <circle cx="17" cy="17" r="5" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Plazos y límites de tiempo · 8 min de lectura</span>
+          <h3>Estatuto de Limitaciones para Lesiones Personales en Texas</h3>
+          <p>El plazo de dos años, las excepciones que lo cambian y los avisos más cortos para reclamos contra el gobierno.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-comparative-fault.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <line x1="19" x2="5" y1="5" y2="19" /> <circle cx="6.5" cy="6.5" r="2.5" /> <circle cx="17.5" cy="17.5" r="2.5" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Reglas de culpa en Texas · 7 min de lectura</span>
+          <h3>Culpa Comparativa Modificada en Texas</h3>
+          <p>Cómo Texas reparte la culpa, y por qué tener el 51% de la culpa significa no recibir nada.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-dram-shop-law.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M17 11h1a3 3 0 0 1 0 6h-1" /> <path d="M9 12v6" /> <path d="M13 12v6" /> <path d="M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5" /> <path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Guía de ley dram shop · 10 min de lectura</span>
+          <h3>Guía sobre la Ley Dram Shop de Texas</h3>
+          <p>Cuándo un bar o restaurante que sirvió de más a un conductor ebrio puede ser responsable del choque.</p>
+        </span>
+      </a>
+      <a class="gcard" href="texas-non-subscriber-workers-comp.html">
+        <span class="gcard__icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /> </svg></span>
+        <span>
+          <span class="gcard__meta">Guía de derecho laboral de Texas · 11 min de lectura</span>
+          <h3>Compensación Laboral para Empleadores No Suscritos en Texas, Explicada</h3>
+          <p>Qué significa que un empleador de Texas no tenga compensación laboral, y cómo puede demandar un trabajador lesionado.</p>
+        </span>
+      </a>
+      </div>
     </div>
   </div>
 </section>
