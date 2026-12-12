@@ -23,6 +23,7 @@ LANGS = {
     "es": "Spanish as spoken by Mexican and Central American families in Houston (formal 'usted')",
     "vi": "Vietnamese as spoken by Vietnamese families in Houston (polite, natural, not word-for-word)",
 }
+TAGLINE = {"es": "Firma de Abogados de Lesiones"}  # fixed wording for the line under the logo
 INLINE = {"a", "strong", "em", "b", "i", "span", "br", "sup", "sub", "small", "u", "mark", "abbr", "code"}
 TOKEN = re.compile(r"(<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)", re.S | re.I)
 META = re.compile(
@@ -354,6 +355,8 @@ def main(translator=call_model):
                 continue
             out, total, kept = translate_page(slug, lang, translator, translated_paths)
             dest.parent.mkdir(parents=True, exist_ok=True)
+            if lang in TAGLINE:  # the line under the logo is fixed wording, not left to the translator
+                out = re.sub(r'(class="(?:hdr|ftr)__lockup-tagline"[^>]*>)[^<]+(<)', lambda m: m.group(1) + TAGLINE[lang] + m.group(2), out)
             dest.write_text(out, encoding="utf-8")
             new_urls.append(page_url(lang, slug))
             print(f"[translate] {lang}/{SECTION}/{slug}.html: {total} text blocks, {kept} left in English")
