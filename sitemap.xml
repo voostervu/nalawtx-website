@@ -1902,5 +1902,23 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://nalawtx.com/blog/gaps-in-medical-treatment-can-sink-your-texas-injury-claim</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nalawtx.com/es/blog/gaps-in-medical-treatment-can-sink-your-texas-injury-claim</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nalawtx.com/vi/blog/gaps-in-medical-treatment-can-sink-your-texas-injury-claim</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
 </urlset>

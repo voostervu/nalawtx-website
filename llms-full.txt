@@ -1735,6 +1735,90 @@ Negligence per se means that when a defendant violates a safety regulation desig
 Yes. Carriers are federally required to audit driver logs, monitor hours compliance, and refuse to dispatch an over-hours driver. When a company pressures drivers to push past legal limits, it can bear liability alongside the driver. Federal law also requires carriers to carry minimum liability insurance of $750,000 for most freight and $1,000,000 or more for hazardous materials.
 Under Texas Civil Practice & Remedies Code § 16.003, you generally have two years from the date of your injury to file a personal injury lawsuit. However, critical evidence like ELD data disappears after six months, and dashcam footage can be overwritten within weeks. Waiting until the legal deadline can mean losing your strongest evidence long before you file.
 
+## Gaps in Medical Treatment Can Sink Your Texas Injury Claim
+Source: https://nalawtx.com/blog/gaps-in-medical-treatment-can-sink-your-texas-injury-claim
+
+Missing a few doctor appointments after a crash can hand the insurance company a powerful argument to deny or shrink your claim. Here's exactly how treatment gaps are used against you, and what you can do about it.
+By Vu Nguyen, Founder & Managing Partner · Updated December 12, 2026
+You were hurt in a wreck on I-10 near Katy Mills. You went to the ER that night, got checked out, and were told to follow up with your doctor. Life got complicated. You had to work. Your car was totaled. The co-pays felt impossible. Three weeks passed before you saw another doctor.
+To you, that three-week gap was a survival problem. To an insurance adjuster reviewing your claim, it's something else entirely: evidence that you weren't really hurt.
+That's not an exaggeration. It's one of the most reliable tools adjusters use to cut settlements or deny claims outright. Understanding how it works, and why Texas law gives adjusters some real ammunition here, is the first step to protecting yourself.
+
+### What "Gap in Treatment" Actually Means
+In personal injury claims, a treatment gap is any significant period of time where you stopped receiving medical care for your injuries. There's no hard rule on how long counts as a "gap." Two weeks of silence in your medical records can raise questions. Thirty or sixty days of nothing, and an adjuster will cite it in almost every negotiation.
+What counts isn't just the length of time. It's the absence of documentation. If you weren't seeing a doctor, there's nothing in your records showing you were still in pain, still recovering, still dealing with the consequences of that crash.
+That blank space in your records becomes the other side's story: that you healed up and moved on, and your current complaints are either exaggerated or unrelated to the accident.
+
+### Why Insurance Companies Love Treatment Gaps
+Adjusters are trained to look for gaps the moment they pull your medical records. It's not subtle. Many insurance companies have internal claims-handling guidelines that specifically instruct adjusters to flag periods of no treatment as a basis for reducing settlement offers.
+A gap in treatment isn't just an inconvenience for your claim. In the hands of a skilled adjuster or defense attorney, it becomes a narrative: you got better, you stopped going, the accident wasn't that serious.
+The argument goes like this: if you were truly in pain and your injuries were as serious as you say, you would have kept seeing doctors. The fact that you didn't, they'll argue, suggests the injury resolved on its own. Or that whatever you're experiencing now is a new problem that has nothing to do with the crash.
+At the negotiation table, that argument translates into a lowball offer. At trial, it becomes a central theme for the defense. Either way, it's a problem you don't want to hand them.
+
+### What Texas Law Says, and How It Works Against You
+Texas law doesn't have a specific statute that penalizes injured people for treatment gaps. But Texas does recognize the concept of mitigation of damages : the legal principle that an injured person has a duty to take reasonable steps to minimize their losses after an accident.
+In plain terms: you can't sit back and let your injuries get worse, then expect the other driver's insurance company to pay for all of it. Texas courts have consistently held that an injured person who fails to seek reasonable medical care may have their recoverable damages reduced to account for the harm that could have been avoided.
+So if you broke your arm in a Houston crash, didn't get it set for two months, and it healed improperly, requiring a more expensive corrective surgery, the defense will argue that some portion of that additional cost falls on you, not them.
+Beyond mitigation, Texas's modified comparative fault rule can compound the problem. Under Texas Civil Practice & Remedies Code § 33.001, your recovery is reduced by your percentage of fault, and if you're found more than 51% at fault, you recover nothing. Gaps in treatment won't typically change who caused the accident, but they can feed into arguments about whether you made your injuries worse. That's a contributory angle some defense teams explore.
+You can read more about how Texas fault rules affect injury claims in our post on Texas's 51% fault rule.
+
+### The Real Reasons People Skip Treatment, and Why They Still Hurt Your Claim
+Here's what makes this issue genuinely unfair: the most common reasons people stop going to the doctor after an injury are completely understandable. And none of them protect you in a claims dispute.
+
+#### No health insurance
+Roughly one in five working-age Texans lacks health insurance, one of the highest uninsured rates in the country. When you're hurt and uninsured, emergency care is scary enough. Follow-up visits, specialist appointments, MRIs, the costs pile up fast. Many people stop going because they can't afford to keep going.
+The adjuster reviewing your file doesn't see your bank account. They see the gap.
+
+#### Thinking the pain will go away on its own
+Soft tissue injuries (sprains, strains, whiplash) often don't peak until days or even weeks after a crash. People leave the ER feeling shaken but okay, then wake up two weeks later with neck pain they can't shake. By then, there's already a treatment gap in the record, and the delayed onset of symptoms looks suspicious to an adjuster even though it's completely normal.
+
+#### Work and life don't stop
+Taking time off for doctor appointments isn't always possible. If you're hourly, every appointment costs you money. If you're a caregiver or a single parent, logistics get complicated fast. This is especially true for clients in Houston's outer neighborhoods. Getting from Alief or Pasadena to a specialist inside the Loop takes time most people don't have on a weekday afternoon.
+
+#### "I didn't want to seem like I was faking it"
+Some people actively avoid going to the doctor too often because they're worried it looks like they're building a case. This instinct, while understandable, produces the opposite effect. Consistent, documented treatment is exactly what supports a legitimate claim.
+
+### How Adjusters Actually Use Gaps in Negotiation
+When an adjuster writes up an evaluation of your claim, they build a narrative. A well-documented claim, where you saw a doctor promptly after the accident, followed up regularly, and have records showing your pain level, your treatment, and your functional limitations, tells a clear story.
+A claim with gaps tells a different story. The adjuster's evaluation might read something like: "Claimant presented to Memorial Hermann ER on date of loss. No follow-up treatment until 32 days later. Injuries appear to have resolved prior to gap. Current complaints not supported by contemporaneous medical records."
+That's not conjecture. That's the kind of language that shows up in claim evaluations and gets used to justify cutting your offer significantly. And if the adjuster shares that evaluation with their litigation team, it becomes a roadmap for how the defense attorney will depose your treating physician.
+We've written separately about how adjusters use early contact and recorded statements to build their case. If you haven't read it, the post on the recorded statement trap explains the playbook in detail.
+
+### What You Can Do Right Now to Protect Your Claim
+If you're still in the early stages of your claim, the best thing you can do is keep your appointments. Consistent treatment does two things at once: it documents your injuries, and it gives you a better shot at actually recovering.
+But what if you've already got a gap? Here's how to think about it.
+
+#### Get back into treatment, now
+A gap isn't automatically fatal to a claim. What matters is what you do next. Getting back into consistent care, with documentation of why there was a gap (financial hardship, inability to get an appointment, out of state caring for a family member), can help your attorney explain the break in context.
+The worst thing you can do after a gap is nothing. If you're still hurting, and many injury victims are still dealing with pain months or even years after a crash, your records need to reflect that.
+
+#### Tell your doctor why you stopped
+When you go back to your doctor after a gap, be honest about why you stopped coming. Medical records are legal documents, and what your doctor writes in your chart matters. "Patient reports financial hardship prevented earlier follow-up" is a legitimate clinical notation. It doesn't eliminate the gap, but it explains it.
+
+#### Understand what a gap does to your timeline
+Under Texas Civil Practice & Remedies Code § 16.003, you generally have two years from the date of the accident to file a personal injury lawsuit. A treatment gap doesn't shorten that deadline. But it can complicate how much of that two-year window you can actually use effectively. Waiting too long to restart treatment makes it even harder to connect your current symptoms to the original accident.
+See our detailed breakdown of Texas personal injury deadlines if you're unsure where you stand.
+
+#### Talk to an attorney before the gap becomes a bigger problem
+An experienced Houston injury attorney can review your records, assess what the gap means in the context of your specific case, and help you build a response to the argument the adjuster is going to make. The earlier that happens, the better.
+
+### What Happens If You Had a Pre-Existing Condition
+Treatment gaps interact badly with pre-existing conditions. If you had a prior back injury, for example, and you stop going to the doctor for six weeks after your crash, the adjuster's argument shifts: your current back pain isn't from the accident, it's from the old injury, and your gap proves you weren't seriously hurt in the new one.
+Texas law actually protects you here through what's called the eggshell plaintiff rule : the principle that defendants take their victims as they find them, meaning pre-existing conditions don't eliminate a claim. But that protection only works if your medical records clearly show that the accident aggravated or worsened the pre-existing condition. Gaps make that documentation much harder to establish.
+We cover this in detail in our post on pre-existing conditions and Texas injury claims.
+
+### A Word About Liens and Deferred Treatment
+One option some injury attorneys explore for clients without insurance is a medical lien, an arrangement where a healthcare provider agrees to treat you now and collect payment from your settlement later. This isn't available everywhere and not every provider participates, but in Houston's large medical system (Texas Medical Center, Memorial Hermann, CHI St. Luke's, and many clinics in between), lien-based treatment relationships do exist.
+This isn't something to arrange on your own. If the financial barrier is what's stopping you from getting care, that's exactly the kind of situation to discuss with an attorney early. It's part of what a free consultation is for.
+The gap in your records doesn't have to define your claim. But the longer you wait to address it, medically and legally, the harder it becomes to close.
+
+### The Bottom Line
+Insurance companies don't miss gaps in treatment. Their adjusters are trained to find them, document them, and use them to argue that your injuries weren't serious, weren't caused by the accident, or have already healed. Texas law on mitigation of damages gives that argument some real legal footing.
+The straightforward answer is to keep your treatment consistent from day one. See a doctor promptly after a crash, even if you feel okay. Keep your follow-up appointments. If something prevents you from going, document the reason and get back in as soon as you can.
+If you're dealing with a claim where there's already a gap, the conversation you need to have is with a licensed attorney who can look at your actual records and tell you where you stand. Don't put that off.
+Our team at Nguyen & Associates handles car accident claims and other serious injury cases across Houston and throughout Texas. If you've got questions about your claim, including what a treatment gap might mean for it, a free case review is a good place to start.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
 ## Hit by an Amazon, FedEx, or UPS Truck in Texas? Who Actually Pays
 Source: https://nalawtx.com/blog/hit-by-amazon-fedex-ups-delivery-truck-in-texas-who-pays
 
@@ -3601,6 +3685,11 @@ Source: https://nalawtx.com/blog/texas-burn-injury-lawsuit-damages-how-courts-ca
 
 A serious burn injury doesn't end when you leave the hospital. This post breaks down exactly how Texas law values what you've lost: past medical bills, future surgeries, permanent scarring, and the parts of your life that don't show up on a bill.
 By Vu Nguyen, Founder & Managing Partner · Updated December 12, 2026
+Texas law allows burn injury victims to claim both economic damages (medical bills, lost wages, future care costs) and non-economic damages (pain, mental anguish, disfigurement, and physical impairment). There is no statutory cap on non-economic damages in ordinary personal injury cases against private defendants. The full value of a burn claim often becomes clear only after the acute phase of treatment ends.
+- Texas recognizes disfigurement and physical impairment as separate compensable damages, not just pain and suffering.
+- No statutory cap applies to non-economic damages in standard burn cases against private defendants.
+- A life care planner projects future medical costs, often the cornerstone of a serious burn case.
+- Under Texas Civil Practice & Remedies Code § 16.003, most burn injury claims must be filed within two years.
 You're out of the burn unit. The skin grafts are healing. And now you're staring at medical bills, a job you can't return to yet, and a face or body that looks different than it did before someone else's negligence changed everything. The acute emergency is over. The long aftermath is just beginning.
 Burn injury claims are among the most complex in Texas personal injury law. Not because liability is hard to prove, but because the damages are so layered. There's what you've already paid, what you'll pay for years to come, what you've lost that can't be billed, and what a jury is asked to put a dollar figure on even though no dollar figure feels right. This post walks through each piece.
 
@@ -3667,7 +3756,7 @@ These arguments can be countered with evidence: accident reconstruction, fire or
 ### The Statute of Limitations: Don't Wait
 Under Texas Civil Practice & Remedies Code § 16.003, most personal injury claims in Texas must be filed within two years of the date of the injury. Burn injury cases are no exception.
 Two years sounds like a lot. It isn't, once you account for the time needed to stabilize your condition, establish the full scope of future medical needs, retain experts, investigate the cause of the accident, and build the damages case. Filing a lawsuit that hasn't been fully investigated and documented puts you at a disadvantage.
-There are also specific situations that shorten the window. If a government entity. say, the City of Houston or Harris County. contributed to the accident, the Texas Tort Claims Act requires a formal notice of claim within six months of the injury date. Miss that deadline, and the claim against the government may be gone entirely.
+There are also specific situations that shorten the window. The Texas Tort Claims Act sets a default six-month notice-of-claim requirement for government entities, but individual governmental units may have shorter deadlines under their own charters or ordinances. For example, the City of Houston's charter requires formal notice within 90 days of the injury — shorter than the state default. Miss that deadline, and the claim against the government may be gone entirely.
 If you're still in recovery, the last thing you want to be thinking about is a legal deadline. That's exactly why early contact with an attorney matters. Not so they can rush you, but so the clock is watched while you focus on healing.
 
 ### What Insurance Companies Do With Burn Claims
@@ -3692,6 +3781,12 @@ One of the things that makes burn injury claims complicated is that the same typ
 A worker burned in a Houston refinery explosion may have a third-party lawsuit against a contractor or equipment manufacturer, entirely separate from any workers' comp claim. A passenger burned in a commercial truck accident on US-290 may have claims against the driver, the trucking company, and the truck's maintenance contractor simultaneously. A tenant burned in an apartment fire may face a property owner claiming the sprinkler system met code, which requires a fire code expert to rebut.
 The legal path depends on the facts. What doesn't change is the damages framework. and the importance of building a complete damages picture before settling.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+Texas law lets you claim economic damages like past and future medical expenses and lost earning capacity, plus non-economic damages including pain and suffering, mental anguish, disfigurement, and physical impairment. Disfigurement is recognized as its own separate category of harm, distinct from pain and suffering. Both visible scarring and contracture scars that restrict joint movement can qualify.
+In ordinary personal injury cases against private defendants such as truck drivers, property owners, or product manufacturers, Texas does not impose a statutory cap on non-economic damages. However, if a health care provider's negligence caused or worsened your burns, Texas Civil Practice & Remedies Code § 74.301 caps non-economic damages against that provider. The type of defendant determines whether a cap applies.
+Under Texas Civil Practice & Remedies Code § 16.003, most personal injury claims must be filed within two years of the injury date. If a government entity contributed to the accident, the Texas Tort Claims Act sets a default six-month notice-of-claim window, but individual entities may impose shorter deadlines under their own charters or ordinances — the City of Houston, for instance, requires notice within 90 days of the injury. Missing these deadlines can eliminate your right to recover.
+Texas follows a modified comparative fault rule under Texas Civil Practice & Remedies Code § 33.001, which reduces your damages by your percentage of fault. For example, if you were 20% at fault, your award is reduced by 20%. If you are found more than 50% at fault, you recover nothing, so defendants often raise comparative fault arguments in burn cases.
 
 ## What Houston Injury Victims Need to Know About Contingency Fees
 Source: https://nalawtx.com/blog/texas-contingency-fees-how-personal-injury-lawyers-get-paid
