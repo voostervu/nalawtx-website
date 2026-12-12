@@ -3596,6 +3596,103 @@ Your written notice generally needs to include the date and specific location of
 It depends on which road was involved. TxDOT maintains state highways and most interstates like I-10 and I-45. The City of Houston handles most streets inside city limits, including major corridors like Westheimer. Harris County is responsible for roads in unincorporated areas outside city limits. Sending your notice to the wrong entity, even on time, may not protect your claim.
 Yes. If another driver's negligence also contributed to your crash, you may have claims against both that driver and the governmental entity responsible for the road. Texas uses a modified comparative fault system, so your recovery is reduced by your share of fault, and you can only recover if you were less than 51% responsible. Keep in mind that different deadlines apply — the six-month TTCA notice for the government and the two-year statute of limitations under Texas Civil Practice & Remedies Code § 16.003 for private parties.
 
+## Burns, Scarring, and Disfigurement Claims in Texas: How Courts Calculate Long-Term Damages
+Source: https://nalawtx.com/blog/texas-burn-injury-lawsuit-damages-how-courts-calculate-what
+
+A serious burn injury doesn't end when you leave the hospital. This post breaks down exactly how Texas law values what you've lost: past medical bills, future surgeries, permanent scarring, and the parts of your life that don't show up on a bill.
+By Vu Nguyen, Founder & Managing Partner · Updated December 12, 2026
+You're out of the burn unit. The skin grafts are healing. And now you're staring at medical bills, a job you can't return to yet, and a face or body that looks different than it did before someone else's negligence changed everything. The acute emergency is over. The long aftermath is just beginning.
+Burn injury claims are among the most complex in Texas personal injury law. Not because liability is hard to prove, but because the damages are so layered. There's what you've already paid, what you'll pay for years to come, what you've lost that can't be billed, and what a jury is asked to put a dollar figure on even though no dollar figure feels right. This post walks through each piece.
+
+### Where Burn Injuries Happen in Houston and Texas
+Serious burns don't come from just one kind of accident. Around Houston, they happen across multiple contexts, and each one creates a different legal path.
+Truck and car accidents. Post-collision fires are more common than most people think, especially in crashes involving vehicles carrying fuel or flammable cargo on I-10, I-45, or the Ship Channel corridor. A commercial truck accident that ignites a fuel tank can cause catastrophic burns to everyone in the smaller vehicle.
+Oilfield and refinery accidents. Harris County has some of the country's highest concentrations of petrochemical facilities. Flare-ups, pipeline ruptures, and equipment failures at plants along the Houston Ship Channel injure workers every year. If a third party. not your direct employer. contributed to the accident, you may have options beyond workers' compensation.
+Premises fires. Faulty wiring, missing sprinkler systems, landlords who ignored fire code violations. If a property owner's negligence caused the fire that burned you, that's a premises liability case.
+Defective products. Gas grills, space heaters, electrical appliances, and industrial equipment that malfunction and ignite can support a products liability claim against the manufacturer or distributor.
+The source of the burn shapes the legal theory, the defendants, and the available insurance coverage. But the damages framework under Texas law applies across all of them.
+
+### How Texas Law Categorizes Damages
+Texas divides personal injury damages into two main buckets: economic damages and non-economic damages. You need to understand both before you can understand why burn cases are so different from a typical soft-tissue crash.
+
+#### Economic damages. the costs you can document
+Economic damages are losses with a price tag attached. They include past and future medical expenses, lost wages you've already missed, and lost earning capacity going forward. In a burn case, these numbers get large fast.
+A single hospitalization for serious burns. debridement, grafting, wound care, infection management. routinely runs into six figures even before rehabilitation. The University of Texas Medical Branch in Galveston runs one of the country's premier burn centers, and patients transferred there from Houston-area hospitals face weeks-long stays. That's before a single follow-up procedure.
+Then come the future costs. Burn scars don't stay the same. They contract. They restrict movement. They require revision surgeries, physical therapy to maintain range of motion, compression garments that must be replaced regularly, and sometimes psychological treatment. A life care planner. an expert witness who projects future medical needs and their costs. is a standard part of any serious burn case. Courts allow juries to consider these projected costs as economic damages.
+
+#### Non-economic damages. the losses that don't come with a bill
+Non-economic damages cover pain and suffering, mental anguish, disfigurement, and physical impairment. In Texas, there is no statutory cap on non-economic damages in ordinary personal injury cases against private defendants. (Medical malpractice cases are different. There, Texas Civil Practice & Remedies Code § 74.301 caps non-economic damages against health care providers. If a hospital's negligence caused or worsened your burns, that cap becomes relevant.)
+For cases involving truck drivers, oilfield contractors, property owners, and product manufacturers, you're in standard tort territory. Non-economic damages can be substantial in a burn case for reasons we'll get to below.
+Economic damages cover what you can document. Non-economic damages cover what you can't. That doesn't make them speculative. Texas juries take disfigurement and permanent impairment seriously.
+
+### Disfigurement as Its Own Category of Harm
+Texas law specifically recognizes disfigurement as a separate element of damages, distinct from pain and suffering. This matters enormously in burn cases.
+Disfigurement means permanent alteration of your appearance. Burn scars on the face, neck, hands, or other visible areas qualify. So do contracture scars. the tight, rope-like scarring that forms across joints. even when they're not visible in everyday clothing.
+Courts have long recognized that disfigurement affects more than self-image. It affects how employers perceive you, how strangers interact with you, how you feel moving through the world. Research on burn survivors consistently documents higher rates of social withdrawal, employment discrimination, and relationship strain.
+When a jury is asked to put a number on disfigurement, there is no formula. Jurors hear from the injured person, see photographs taken at different stages of healing, sometimes hear from plastic surgeons about the permanence and visibility of scarring. The award is meant to represent fair and reasonable compensation for a real loss. Not a punitive hit to the defendant, but genuine recognition that something was permanently taken.
+
+### Physical Impairment: When Scarring Affects What You Can Do
+Disfigurement is about appearance. Physical impairment. another separately listed category under Texas law. is about function.
+Burn scars across a knee, elbow, or shoulder often cause contracture: the scar tissue pulls the skin tight, limiting the joint's range of motion. A carpenter who can no longer fully extend his arm. A warehouse worker whose knee doesn't bend past a certain angle. A parent who can't lift their child without pain. These functional limitations are compensable in Texas as physical impairment damages.
+The distinction between impairment and lost earning capacity matters here. Lost earning capacity is an economic damage. a wage-based calculation of what you can no longer earn. Physical impairment is non-economic. It captures the loss to your daily life, your recreational activities, your ability to do things that have no wage attached to them. Both can be claimed. They're different losses.
+
+### Pain and Mental Anguish. and Why Burn Cases Push These Higher
+Burn treatment is, by any measure, among the most painful experiences a human being can survive. Wound debridement. the process of removing dead tissue. is performed repeatedly during recovery and is described by burn survivors as extraordinarily painful even with medication. Physical therapy to prevent contracture requires pushing through pain. The process of healing is not a passive one.
+Texas allows recovery for past pain and suffering (what you've already endured) and future pain and suffering (what you will continue to experience). In a burn case with significant scarring, future physical discomfort. itching, hypersensitivity, pain from temperature changes. is well-documented and compensable.
+Mental anguish is a separate element. Texas courts require more than general unhappiness; the standard is a high degree of mental pain and distress, something beyond ordinary grief or disappointment. Burn survivors frequently meet this standard. PTSD diagnoses, clinical depression, anxiety disorders, and body dysmorphia are documented at elevated rates in the burn survivor population. Treatment records from psychiatrists and licensed counselors become important evidence.
+Jurors in Harris County courts can and do award substantial sums for pain and mental anguish in catastrophic burn cases. The key is documentation: medical records, mental health treatment records, and testimony that shows the full human cost of the injury.
+
+### Future Medical Expenses: The Number Most Defendants Underestimate
+Insurance adjusters and defense lawyers often try to settle burn cases shortly after the acute hospitalization ends. before the full picture of future medical needs is clear. This is not an accident. It's a strategy.
+Here's what a future medical projection in a serious burn case might include:
+- Scar revision surgeries. Multiple procedures over years to improve function and appearance. Each requires anesthesia, a surgical team, a recovery period.
+- Compression garments. Custom-fitted garments worn 23 hours a day for one to two years post-injury to minimize scar formation. They wear out and must be replaced.
+- Ongoing physical and occupational therapy. To maintain range of motion and functional capacity, especially around joints.
+- Psychological treatment. Therapy and sometimes medication for PTSD, depression, or adjustment disorders.
+- Dermatological care. Scarred skin requires lifelong sun protection and specialized moisturizers; it burns more easily and doesn't regulate temperature the way normal skin does.
+- Pain management. Neuropathic pain. nerve-related burning or hypersensitivity. is common in burn scars and may require long-term management.
+A life care planner projects these costs over your expected lifetime and assigns dollar figures based on current and projected medical pricing. This expert's testimony is often the cornerstone of a serious burn case's damages presentation. If the defendant's side challenges these projections, they typically hire their own life care planner. The jury decides whose projection is more credible.
+
+### Lost Wages and Lost Earning Capacity
+These two are related but distinct.
+Lost wages covers the income you've already missed while you were hospitalized, recovering, or attending medical appointments. If you have pay stubs, tax returns, and an employer's confirmation of your salary or hourly rate, documenting past lost wages is relatively straightforward.
+Lost earning capacity looks forward. It asks: given the permanent effects of your injuries, what will you likely earn over the rest of your working life compared to what you would have earned without the injury? In a burn case, this calculation can be significant if the injuries affect your hands (the tools of almost every trade), your ability to tolerate heat or outdoor environments, or your appearance in customer-facing roles.
+Economists and vocational rehabilitation experts testify on earning capacity in serious cases. They review your work history, education, age, and the medical evidence about your functional limitations to build a projection the jury can evaluate.
+
+### Comparative Fault: What Happens If You Were Partly to Blame
+Texas follows a modified comparative fault rule, meaning your damages are reduced by your percentage of responsibility for the accident. If you were 20% at fault for a car fire because you ran a red light, a jury would reduce your damages by 20%. Under Texas Civil Practice & Remedies Code § 33.001, if you're found more than 50% at fault, you recover nothing.
+In burn cases, defendants and their insurers frequently raise comparative fault arguments. In a premises fire, they might claim you ignored a warning. In a truck accident, they might argue your driving contributed to the collision. Understanding how Texas's 51% fault rule works is important going into any case.
+These arguments can be countered with evidence: accident reconstruction, fire origin experts, eyewitness testimony. The goal is to build the clearest possible picture of what actually caused the burn.
+
+### The Statute of Limitations: Don't Wait
+Under Texas Civil Practice & Remedies Code § 16.003, most personal injury claims in Texas must be filed within two years of the date of the injury. Burn injury cases are no exception.
+Two years sounds like a lot. It isn't, once you account for the time needed to stabilize your condition, establish the full scope of future medical needs, retain experts, investigate the cause of the accident, and build the damages case. Filing a lawsuit that hasn't been fully investigated and documented puts you at a disadvantage.
+There are also specific situations that shorten the window. If a government entity. say, the City of Houston or Harris County. contributed to the accident, the Texas Tort Claims Act requires a formal notice of claim within six months of the injury date. Miss that deadline, and the claim against the government may be gone entirely.
+If you're still in recovery, the last thing you want to be thinking about is a legal deadline. That's exactly why early contact with an attorney matters. Not so they can rush you, but so the clock is watched while you focus on healing.
+
+### What Insurance Companies Do With Burn Claims
+Insurers know burn cases are expensive. That's precisely why they move quickly.
+Expect contact from an adjuster early, sometimes while you're still hospitalized. They may frame the conversation as routine: just getting information, checking on you, making sure your needs are met. What they're doing is building a file and looking for statements that limit the company's exposure.
+They will likely make an early settlement offer before the full scope of your future medical needs is clear. That offer will be framed as generous. It almost certainly won't account for decades of scar revision surgeries, lost earning capacity, and the non-economic losses a Texas jury would be allowed to consider.
+Once you accept a settlement and sign a release, that's it. You can't go back and ask for more when you need another surgery five years later. The finality of a settlement is exactly why the timing matters so much in burn cases. You want someone in your corner who knows what future costs look like before you sign anything.
+
+### Proving the Non-Economic Side of the Case
+Courts don't issue a price list for pain. Juries determine non-economic damages based on what they hear and see. That means how the case is presented matters.
+Evidence that tends to carry weight in burn disfigurement cases includes:
+- Photographs documenting the injury at each stage: immediately after the accident, during treatment, and at various points in recovery
+- Video of daily life activities affected by the injury. a spouse's cellphone footage of a loved one struggling with tasks they once did easily
+- Testimony from the injured person about daily pain, sleep disruption, the experience of looking in the mirror, and interactions with people who react differently to visible scarring
+- Testimony from family members who've witnessed the change
+- Mental health treatment records and testimony from treating therapists or psychiatrists
+- Expert testimony from plastic surgeons on permanence and the limits of what future procedures can repair
+None of this happens automatically. It's assembled, organized, and presented by an attorney who understands how Harris County juries and Texas appellate courts think about these damages. If you're considering resolving your case without that representation, understand what you're giving up. Not just negotiating leverage, but the ability to build this record at all.
+
+### Burn Cases Span Multiple Practice Areas
+One of the things that makes burn injury claims complicated is that the same type of injury can arise from completely different legal contexts, each with different defendants, different insurance coverage, and different legal standards.
+A worker burned in a Houston refinery explosion may have a third-party lawsuit against a contractor or equipment manufacturer, entirely separate from any workers' comp claim. A passenger burned in a commercial truck accident on US-290 may have claims against the driver, the trucking company, and the truck's maintenance contractor simultaneously. A tenant burned in an apartment fire may face a property owner claiming the sprinkler system met code, which requires a fire code expert to rebut.
+The legal path depends on the facts. What doesn't change is the damages framework. and the importance of building a complete damages picture before settling.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
 ## What Houston Injury Victims Need to Know About Contingency Fees
 Source: https://nalawtx.com/blog/texas-contingency-fees-how-personal-injury-lawyers-get-paid
 
