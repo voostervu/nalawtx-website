@@ -23,7 +23,7 @@ LANGS = {
     "es": "Spanish as spoken by Mexican and Central American families in Houston (formal 'usted')",
     "vi": "Vietnamese as spoken by Vietnamese families in Houston (polite, natural, not word-for-word)",
 }
-TAGLINE = {"es": "Firma de Abogados de Lesiones"}  # fixed wording for the line under the logo
+TAGLINE = {"es": "Firma de Abogados de Lesiones", "vi": "Công ty Luật Thương Tích"}  # fixed wording for the line under the logo
 INLINE = {"a", "strong", "em", "b", "i", "span", "br", "sup", "sub", "small", "u", "mark", "abbr", "code"}
 TOKEN = re.compile(r"(<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)", re.S | re.I)
 META = re.compile(
