@@ -180,6 +180,18 @@ def rewrite_links(token, lang, translated_paths):
         rel = os.path.relpath(target.rstrip("/"), page_dir(lang)) + ("/" if target.endswith("/") else "")
         return f'{attr}="{rel}{sep}{frag}"'
 
+    def fix_srcset(m):
+        # srcset holds one or more "url descriptor" entries separated by commas
+        parts = []
+        for entry in m.group(1).split(","):
+            bits = entry.strip().split(" ", 1)
+            if not bits[0]:
+                continue
+            url = re.match(r'x="([^"]*)"', fix(re.match(r'(x)="([^"]*)"', f'x="{bits[0]}"'))).group(1)
+            parts.append(url + (" " + bits[1] if len(bits) > 1 else ""))
+        return m.group(0).split("=", 1)[0] + '="' + ", ".join(parts) + '"'
+
+    token = re.sub(r'\b(?:image)?srcset="([^"]*)"', fix_srcset, token)
     return re.sub(r'\b(href|src)="([^"]*)"', fix, token)
 
 
