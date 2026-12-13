@@ -2,8 +2,10 @@ name: Blog Agent
 
 on:
   schedule:
-    - cron: "37 13 * * 1"     # every Monday (permanent weekly post)
-    - cron: "37 13 * * 3,5"   # Wed + Fri catch-up posts, auto-stop after Dec 18, 2026
+    # GitHub starts this repo's scheduled runs 5 to 17 hours late, so these are set for just after
+    # midnight Houston time. Even a very late start still lands on the intended day.
+    - cron: "7 6 * * 1"       # every Monday (permanent weekly post)
+    - cron: "7 6 * * 3,5"     # Wed + Fri catch-up posts, auto-stop after Dec 18, 2026
   workflow_dispatch: {}
 
 concurrency:
@@ -45,9 +47,18 @@ jobs:
           # Catch-up window: Wed/Fri scheduled runs stop on their own after Dec 18, 2026.
           # Monday runs and manual runs are never affected.
           # Decided by which schedule fired, not by today's weekday: GitHub can start a Monday run many hours late.
-          if [ "${{ github.event.schedule }}" = "37 13 * * 3,5" ] && [ "$(date -u +%Y%m%d)" -gt "20261218" ]; then
+          if [ "${{ github.event.schedule }}" = "7 6 * * 3,5" ] && [ "$(date -u +%Y%m%d)" -gt "20261218" ]; then
             echo "Catch-up window is over. Skipping this extra run."
             exit 0
+          fi
+          # A late scheduled run must not publish a second post on a day one already went out
+          # (for example after a manual run). Manual runs are never skipped.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            RECENT="$(git log origin/main --since='20 hours ago' --diff-filter=A --name-only --format= -- 'blog/*.html' | grep -v '^$' | head -1 || true)"
+            if [ -n "$RECENT" ]; then
+              echo "::notice::A post was already published in the last 20 hours ($RECENT). Skipping this scheduled run."
+              exit 0
+            fi
           fi
           python .github/scripts/ceo.py
           # Point the new post's canonical tag at its real URL and list it in the sitemap.

@@ -1,10 +1,10 @@
 name: Blog Researcher
 
 on:
-  # Saturday afternoons at 6pm Central (00:00 UTC Sunday).
+  # Saturday mornings, Houston time.
   # Topics get queued before Monday's blog generation cycle.
   schedule:
-    - cron: "23 0 * * 0"
+    - cron: "23 12 * * 6"   # Saturday morning Houston time; even a 17-hour-late start finishes before Monday's post
   # Allow manual triggers for testing.
   workflow_dispatch: {}
 
