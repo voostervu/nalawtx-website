@@ -1740,6 +1740,11 @@ Source: https://nalawtx.com/blog/gaps-in-medical-treatment-can-sink-your-texas-i
 
 Missing a few doctor appointments after a crash can hand the insurance company a powerful argument to deny or shrink your claim. Here's exactly how treatment gaps are used against you, and what you can do about it.
 By Vu Nguyen, Founder & Managing Partner · Updated December 12, 2026
+A gap in medical treatment gives insurance adjusters a ready-made argument that your injuries weren't serious or have already healed. Texas law on mitigation of damages can reduce what you recover if you failed to seek reasonable care. Getting back into consistent, documented treatment as soon as possible is the most important step you can take.
+- Even a two-week gap in medical records can raise red flags with adjusters; thirty or sixty days often leads to a reduced settlement offer.
+- Texas's mitigation of damages principle means failing to seek reasonable care can reduce the damages you're allowed to recover.
+- If you had a gap, returning to treatment and telling your doctor why you stopped can help explain the break in your records.
+- Medical liens, arranged through an attorney, may let uninsured patients receive care now and pay from a settlement later.
 You were hurt in a wreck on I-10 near Katy Mills. You went to the ER that night, got checked out, and were told to follow up with your doctor. Life got complicated. You had to work. Your car was totaled. The co-pays felt impossible. Three weeks passed before you saw another doctor.
 To you, that three-week gap was a survival problem. To an insurance adjuster reviewing your claim, it's something else entirely: evidence that you weren't really hurt.
 That's not an exaggeration. It's one of the most reliable tools adjusters use to cut settlements or deny claims outright. Understanding how it works, and why Texas law gives adjusters some real ammunition here, is the first step to protecting yourself.
@@ -1818,6 +1823,12 @@ The straightforward answer is to keep your treatment consistent from day one. Se
 If you're dealing with a claim where there's already a gap, the conversation you need to have is with a licensed attorney who can look at your actual records and tell you where you stand. Don't put that off.
 Our team at Nguyen & Associates handles car accident claims and other serious injury cases across Houston and throughout Texas. If you've got questions about your claim, including what a treatment gap might mean for it, a free case review is a good place to start.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+Adjusters are trained to find gaps in your medical records and use them to argue your injuries weren't serious or have already healed. That blank space in your records can justify a lowball settlement offer or, at trial, become a central theme for the defense. The longer the gap, the stronger that argument becomes.
+Texas doesn't have a specific statute that punishes treatment gaps, but the state does recognize a duty to mitigate damages. Texas courts have held that an injured person who fails to seek reasonable medical care may have their recoverable damages reduced to account for harm that could have been avoided. Texas Civil Practice & Remedies Code § 33.001 can compound the problem if gaps feed into arguments that you made your injuries worse.
+Get back into care as soon as possible and be honest with your doctor about why you stopped — that reason can be noted in your medical records as a legitimate clinical notation. A gap isn't automatically fatal to a claim, but doing nothing after a gap is the worst option. Speaking with an attorney early gives you the best chance to address the gap in the context of your specific case.
+Financial hardship is one of the most common reasons people skip follow-up care, but adjusters reviewing your file see only the gap, not your bank account. Some injury attorneys can help arrange lien-based treatment, where a healthcare provider treats you now and collects payment from your settlement later. That option is worth discussing with an attorney early, before the gap in your records grows.
 
 ## Hit by an Amazon, FedEx, or UPS Truck in Texas? Who Actually Pays
 Source: https://nalawtx.com/blog/hit-by-amazon-fedex-ups-delivery-truck-in-texas-who-pays
@@ -3787,6 +3798,82 @@ Texas law lets you claim economic damages like past and future medical expenses 
 In ordinary personal injury cases against private defendants such as truck drivers, property owners, or product manufacturers, Texas does not impose a statutory cap on non-economic damages. However, if a health care provider's negligence caused or worsened your burns, Texas Civil Practice & Remedies Code § 74.301 caps non-economic damages against that provider. The type of defendant determines whether a cap applies.
 Under Texas Civil Practice & Remedies Code § 16.003, most personal injury claims must be filed within two years of the injury date. If a government entity contributed to the accident, the Texas Tort Claims Act sets a default six-month notice-of-claim window, but individual entities may impose shorter deadlines under their own charters or ordinances — the City of Houston, for instance, requires notice within 90 days of the injury. Missing these deadlines can eliminate your right to recover.
 Texas follows a modified comparative fault rule under Texas Civil Practice & Remedies Code § 33.001, which reduces your damages by your percentage of fault. For example, if you were 20% at fault, your award is reduced by 20%. If you are found more than 50% at fault, you recover nothing, so defendants often raise comparative fault arguments in burn cases.
+
+## When a Texas Chemical Plant Explosion Kills a Worker: What the $1.6 Billion Pecos Verdict Means for Your Family
+Source: https://nalawtx.com/blog/texas-chemical-plant-explosion-wrongful-death-what-families
+
+In April 2026, a Starr County jury handed down one of the largest wrongful death verdicts in U.S. history: $1.6 billion, after a fatal explosion at a chemical facility in Pecos, Texas. If your family lost someone in an industrial explosion, here's what that verdict reveals about your rights.
+By Vu Nguyen, Founder & Managing Partner · Updated December 15, 2026
+The phone call every family dreads. A plant manager or HR representative telling you there's been an explosion. That your husband, your wife, your father didn't make it.
+Then the calls shift. Workers' comp. Insurance adjusters. Company representatives saying they're "here to help." Before you've even planned a funeral, the machinery designed to limit what the company pays you has already started moving.
+What happened in Pecos, Texas earlier this year tells a different story. It's about what's actually possible when a family refuses to accept a lowball settlement and takes a chemical company's gross negligence to a jury.
+
+### What Happened in Pecos. and Why It Matters to Harris County Families
+In April 2026, a Starr County jury returned a verdict of approximately $1.6 billion in a wrongful death lawsuit stemming from a fatal explosion at a chemicals facility in Pecos, Texas. The verdict is widely reported as one of the largest workplace wrongful death awards in U.S. history.
+Pecos is in West Texas, far from the Houston Ship Channel and the dense cluster of refineries and chemical plants that run along the Texas Gulf Coast from Pasadena to Deer Park, La Porte, and Baytown. But the legal principles at play in that Starr County courtroom apply equally to every industrial facility in Harris County and the surrounding petrochemical corridor.
+The size of the verdict wasn't an accident. It reflected something specific: a jury that found the company didn't just make a mistake. It acted with gross negligence. That distinction changes everything about what a family can recover.
+
+### Ordinary Negligence vs. Gross Negligence: Why the Difference Is Worth Billions
+Under Texas law, there are two levels of fault that matter in an industrial death case.
+Ordinary negligence means someone failed to use reasonable care. A valve wasn't inspected on schedule. A contractor wasn't given adequate safety information. These failures can absolutely support a wrongful death claim, but they typically produce what lawyers call "compensatory damages," which are designed to replace what the family actually lost.
+Gross negligence is something more serious. Under the Texas Civil Practice & Remedies Code, gross negligence means the company knew its conduct involved an extreme risk of serious harm, was aware of that risk, and proceeded anyway with conscious indifference to the safety of the people working there. It's the difference between a company that made a bad decision and a company that knew the danger and didn't care.
+When a jury finds gross negligence, Texas law allows it to add punitive (exemplary) damages on top of the compensatory award. Punitive damages aren't meant to compensate the family. They're meant to punish the company and send a message to every other industrial operator in Texas. That's where the staggering numbers in cases like the Pecos verdict come from.
+Punitive damages exist for one reason: to make it economically painful for a company to treat worker safety as an acceptable business risk.
+Texas Civil Practice & Remedies Code § 41.001 sets the definitions and standard for exemplary damages, and § 41.008 places caps on them in many cases. Those caps have exceptions, though. In cases involving gross negligence that results in death, the caps can be significantly higher, and certain categories of conduct may push past them entirely. An attorney who handles industrial death cases will know exactly how the cap analysis applies to your facts.
+
+### Workers' Comp Won't Get Your Family There. Here's Why.
+Texas is the only state in the country where most private employers can opt out of workers' compensation insurance entirely. In the petrochemical industry, though, most large operators do carry it. That coverage pays out a portion of lost wages and medical expenses, but it has a strict ceiling. It does not pay for pain and suffering, loss of companionship, or any form of punitive damages.
+When a worker dies in a Texas chemical plant, the workers' comp death benefit pays the surviving spouse and children a weekly benefit based on the worker's wages, subject to statutory limits. For a 42-year-old process technician supporting three kids, those benefits will almost certainly fall far short of what the family actually loses over a lifetime.
+The critical thing to understand: accepting workers' comp does not automatically mean you give up a civil lawsuit. Texas law generally allows the employer who carries workers' comp to claim immunity from a civil suit, but that immunity does not extend to third parties. And in an industrial explosion, there are almost always third parties involved.
+We covered this in depth in our post on Houston refinery injuries and third-party lawsuits. The same framework applies to chemical plant explosions throughout the Texas Gulf Coast region.
+
+### Who Else Can Be Held Responsible. Beyond the Employer
+Industrial explosions are rarely caused by a single failure. They typically involve a chain of decisions made by multiple companies. Each one of those companies may be a potential defendant in a civil lawsuit, and none of them are protected by the employer's workers' comp immunity.
+Here are the third parties that come up most often in Texas chemical plant and refinery explosion cases:
+- Equipment manufacturers. If a pressure relief valve, compressor, heat exchanger, or other piece of equipment failed because it was defectively designed or manufactured, the maker of that equipment can be sued under Texas products liability law, regardless of where the company is headquartered.
+- Maintenance contractors. Many plants outsource maintenance, inspection, and turnaround work to outside contractors. If a contractor's negligence contributed to the explosion, through improper repairs, failure to follow safe work procedures, or inadequate training of their own workers, that contractor is exposed to civil liability.
+- Engineering and inspection firms. Companies hired to inspect pressure vessels, process piping, or safety systems have professional duties. A failure to identify and report a known hazard can support a negligence claim.
+- Chemical suppliers. If a supplier delivered a product with incorrect labeling, an undisclosed hazard, or an impure formulation that contributed to the explosion, they may bear liability.
+- The property owner. When the facility is leased or operated under contract, the property owner may be separately liable depending on what they knew and what safety obligations they retained.
+Identifying all of these defendants requires fast, thorough investigation. That's one reason why getting an attorney involved early matters so much in industrial death cases.
+
+### What Your Family Can Actually Recover in a Texas Wrongful Death Lawsuit
+Texas wrongful death law, found primarily in the Texas Civil Practice & Remedies Code §§ 71.001 through 71.012, allows the surviving spouse, children, and parents of the deceased to sue. (Siblings, grandparents, and other relatives are not covered, a limitation we explained in our post on how Texas divides wrongful death damages.)
+In a chemical plant explosion case, the compensatory damages that may be available include:
+- Lost financial support. The income the worker would have provided to the family over the remainder of their working life. For a skilled refinery operator, process engineer, or instrument technician on the Houston Ship Channel, this number can be substantial. An economist will typically be retained to calculate it properly.
+- Loss of companionship and society. Texas allows spouses and children to recover for the loss of love, comfort, companionship, and guidance. This is a real category of damages, not a placeholder. Juries take it seriously.
+- Mental anguish. The grief, trauma, and emotional suffering of surviving family members is compensable under Texas law.
+- Medical expenses. If the worker survived for any period after the explosion before dying, the medical costs during that period can be recovered.
+- Funeral and burial expenses. These are recoverable directly.
+Then, if the evidence supports a gross negligence finding, there are punitive damages on top of all of that. The Pecos jury's $1.6 billion verdict almost certainly included a substantial punitive component, a jury's statement that the company's conduct was not just careless but consciously, inexcusably reckless.
+
+### The Survival Claim: Separate From Wrongful Death, and Often Overlooked
+Texas law also recognizes what's called a survival action, a separate claim that belongs to the deceased worker's estate, not to the family members personally.
+Under Texas Civil Practice & Remedies Code § 71.021, the estate can sue for the damages the worker themselves experienced before death: the physical pain and suffering, the mental anguish, any lost wages in the period between the explosion and death, and medical expenses. In an industrial explosion where a worker survived for hours or days while being treated at a Galveston or Houston burn center, places like the Joseph M. Still Burn Center or UTHealth, the survival claim can be significant on its own.
+These two claims, wrongful death and survival, are often filed together but proceed on different legal tracks. Missing either one is a costly mistake.
+
+### Why Chemical Plant Cases Are Different From Other Wrongful Death Cases
+Industrial explosions create unique evidentiary and legal challenges that don't exist in a standard car accident case.
+The scene is controlled by the company. After an explosion at a facility on the Houston Ship Channel or in Pasadena, the plant operator controls access to the incident site. Physical evidence, including damaged equipment, process control data, maintenance logs, and operator logs, is in their possession from the first moment. If that evidence is altered, lost, or destroyed after the company has reason to believe litigation is coming, there may be a spoliation claim. But you have to move fast to preserve it.
+Regulatory investigations create both opportunity and risk. After a major industrial explosion, OSHA and potentially the EPA and U.S. Chemical Safety and Hazard Investigation Board (CSB) will investigate. Those investigations produce reports, findings, and sometimes citations that can be powerful evidence of negligence. But regulators also sometimes reach conclusions that companies will try to use to minimize liability. An attorney needs to be watching these proceedings from early on.
+The defendants have expert teams already assembled. Large chemical companies and their insurers have experienced defense lawyers, accident reconstruction experts, and industrial hygienists on call. They begin building their defense the same day the explosion happens. Families who wait weeks or months to retain counsel are starting the race behind.
+The two-year clock is running. Texas Civil Practice & Remedies Code § 16.003 sets the general statute of limitations for personal injury and wrongful death claims at two years from the date of death. That deadline is real and hard to extend. We explained how these deadlines work in our post on Texas personal injury deadlines, but in industrial explosion cases, the practical deadline for preserving evidence and identifying defendants is much shorter than two years.
+
+### What the Pecos Verdict Actually Signals to Industry
+A $1.6 billion verdict doesn't just compensate one family. It lands on the desk of every safety director and risk manager at every chemical plant in Texas. It gets discussed in board meetings. It changes the internal calculus about what shortcuts are worth taking.
+That's exactly what punitive damages are designed to do. When a company in Reeves County or Starr County or Harris County treats a known safety hazard as an acceptable cost of doing business, the Texas civil justice system gives juries the power to make that calculation financially untenable.
+The Pecos verdict is a data point that the Texas civil justice system works, when families have the right legal team and the willingness to take the case all the way to a jury.
+Not every case goes to trial. Many resolve in settlements, sometimes for significant sums, before a jury ever hears the evidence. But verdicts like the one in Pecos are part of what makes those settlements possible. Companies settle cases seriously when they know a jury may be the alternative.
+
+### What to Do If Your Family Lost Someone in a Texas Industrial Explosion
+The steps that matter most happen in the first days and weeks. Not months from now.
+Write down everything. What your loved one told you about working conditions at the plant. Any complaints they made about unsafe equipment or ignored safety concerns. Any near-misses they mentioned. This information fades fast, and it may be critical later.
+Preserve any documents they kept at home. Pay stubs, texts from supervisors, any paperwork the plant sent home with them. Don't delete anything from their phone.
+Be careful with what the company offers. If a company representative contacts you with condolences and paperwork, especially any paperwork that asks for your signature, don't sign anything without an attorney reviewing it first. Some documents that look like routine administrative forms can affect your legal rights.
+Understand what the workers' comp check means. Accepting a workers' comp death benefit check is not automatically a waiver of your civil claims against third parties. But the specifics matter. An attorney should review your situation before you make any decisions.
+Get a lawyer who handles industrial deaths. This is not the same as a general personal injury practice. Petrochemical corridor cases, plants along the Ship Channel, facilities in Baytown, La Porte, Deer Park, Texas City, require specific knowledge of OSHA process safety management regulations, CSB investigation procedures, and the expert witnesses who can explain industrial failures to a jury.
+Our firm serves families throughout Harris County and the surrounding area. If your family is dealing with the aftermath of an industrial explosion, a free case review is the right first step.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
 
 ## What Houston Injury Victims Need to Know About Contingency Fees
 Source: https://nalawtx.com/blog/texas-contingency-fees-how-personal-injury-lawyers-get-paid
