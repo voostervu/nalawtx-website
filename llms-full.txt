@@ -5612,6 +5612,14 @@ Waiting hurts in a few other ways:
 - Diminished value. A car that has been wrecked and repaired is usually worth less than one that never was. You need the repair records to prove it. We explain how in our article on Texas diminished value claims.
 - The deadline. Texas Civil Practice and Remedies Code § 16.003 generally gives you two years to file suit over damage to your property. That's the same window that applies to most injury claims, and it goes faster than people expect.
 
+### What if the car is totaled?
+Sometimes the inspection ends with bad news: fixing the car would cost about as much as the car is worth, or more. The insurance company then calls it a total loss and pays you the car's market value instead of the repair bill. The Texas Department of Insurance explains the basics in My car was totaled! Now what?
+Three things to do before you sign the title over:
+- Get the photos and the estimate anyway. A totaled car is strong evidence of a hard hit, but only if someone documented it. Once the insurer takes the car, it usually goes to a salvage auction and you won't see it again.
+- Check their number. Ask the adjuster for the report they used to value your car. Then look up what similar cars are selling for near you, with the same year, trim and mileage. If their number is low, send them what you found.
+- Empty it out. Take your plates, toll tag, garage remote, paperwork and anything in the trunk.
+And if someone was badly hurt in the crash, the warning from earlier counts double here. Talk to a lawyer before the car leaves for the salvage yard.
+
 ### You pick the shop. Not the insurance company.
 At some point the adjuster will probably mention a "preferred" or "network" shop. Some of them do good work, and you're free to use one. You're just as free not to.
 Texas Insurance Code § 1952.301 says an insurer can't require you to have your car repaired at a particular shop. That goes for your own insurance company and for the other driver's. The Texas Department of Insurance has told insurers the same thing in plain terms: they can't do it directly or indirectly, and they can't make you choose from their list. It's in TDI's bulletin on repair facilities.
