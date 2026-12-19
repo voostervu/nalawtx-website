@@ -4523,6 +4523,11 @@ Source: https://nalawtx.com/blog/texas-exemplary-damages-cap-after-may-2026-ruli
 
 A unanimous May 2026 ruling reshaped how the exemplary damages cap works when multiple defendants are on the hook. If you're in a trucking crash, a premises liability case, or any multi-party claim, the ceiling on what you can collect just got a lot more complicated. And potentially a lot lower.
 By Vu Nguyen, Founder & Managing Partner · Updated December 18, 2026
+A unanimous May 2026 Texas Supreme Court ruling in K&K Inez Properties v. Kolle changed how the exemplary damages cap under Texas Civil Practice & Remedies Code § 41.008 works in multi-defendant cases. Instead of one cap calculated from total economic damages, each defendant now gets their own cap based only on their proportionate share of economic damages. This can significantly reduce the total punitive damages a plaintiff can collect.
+- The cap on exemplary damages now applies defendant by defendant, not to the total award across all defendants.
+- Each defendant's cap is calculated from their proportionate share of economic damages, not the full amount.
+- Defendants may push fault onto co-defendants to shrink their own exemplary damages exposure under the new formula.
+- Compensatory damages like medical bills and lost wages are not affected by this ruling.
 Punitive damages, called exemplary damages in Texas, exist to punish defendants who act with gross negligence or malice. They're separate from the compensation you get for your medical bills, lost wages, and pain. They're the law's way of saying: what you did was not just careless, it was outrageous.
 Texas law has capped those damages since 1995. The formula has been in the Texas Civil Practice & Remedies Code for decades. But on May 22, 2026, the Texas Supreme Court issued a unanimous decision in K&K Inez Properties v. Kolle that changed how that cap is calculated when more than one defendant is found liable. The ruling is already affecting how attorneys in Harris County and across Texas value and litigate multi-defendant injury cases.
 If your case involves an 18-wheeler with a negligent driver and a negligent carrier, a premises liability claim against two property owners, or any scenario where a jury is assigning blame to multiple parties, you need to understand this.
@@ -4582,6 +4587,12 @@ K&K Inez Properties fits that pattern. The Court found that applying the cap def
 For Houston plaintiffs, the exemplary damages fight is now won or lost largely at the fault-allocation stage of trial. How much blame lands on the defendant who acted most egregiously determines the ceiling for punitive recovery from that party. Litigating fault percentages is no longer just about compensatory damages. It's about the punitive ceiling too.
 If your injury case involves multiple defendants and conduct that could meet the gross negligence standard, talk with an attorney who has worked through the post- K&K Inez Properties math. The analysis is different now. The strategy has to be too.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+In K&K Inez Properties v. Kolle, decided May 22, 2026, the Texas Supreme Court ruled that the exemplary damages cap under § 41.008 applies separately to each defendant based on their individual share of economic damages. Before this ruling, plaintiffs could argue the cap should be calculated from the total economic damages awarded across the whole case. Now each defendant's cap is calculated from their fraction of that total, which can meaningfully lower the combined punitive recovery.
+Under Texas Civil Practice & Remedies Code § 41.008, exemplary damages are capped at the greater of $200,000 or two times the economic damages plus noneconomic damages not to exceed $750,000. Economic damages include things like medical bills and lost wages, while noneconomic damages cover pain and suffering. After K&K Inez Properties, the economic damages figure used in that formula is each defendant's proportionate share, not the full award.
+No. The K&K Inez Properties decision only affects the cap on exemplary damages, which are meant to punish outrageous conduct. Compensatory damages covering medical bills, lost wages, and pain and suffering are not capped the same way and are not affected by this ruling. Your right to recover those losses remains unchanged.
+Houston injury cases often involve multiple defendants, such as a truck driver and a motor carrier, or a tenant and a property management company. Under the new ruling, each defendant's punitive exposure is calculated from only their assigned percentage of fault. This shifts settlement strategy and means your legal team must model the defendant-by-defendant cap math, and preserve strong evidence of gross negligence against defendants with the largest fault shares.
 
 ## Texas Insurance Bad Faith: When Your Own Insurer Breaks the Law
 Source: https://nalawtx.com/blog/texas-insurance-bad-faith-what-houston-claimants-can-recover
@@ -5564,3 +5575,65 @@ No. There is no statute, regulation, or insurance rule that requires you to give
 You can say: 'Thank you for calling. I'm not going to give a recorded statement at this time. If you need information from me, please put your request in writing and I'll respond through my attorney.' You do not need to argue or explain further. If the adjuster pushes back, repeat your line and end the call.
 Insurance companies contact injured people within the first 72 hours because that window is when you are most likely to be medicated, disoriented, or unaware of the full extent of your injuries. Symptoms from concussions and soft-tissue damage often do not appear for one to three days. The goal is to lock you into a statement before you understand how serious your injuries are.
 Giving an early recorded statement does not ruin your case. An attorney can work around an unhelpful statement using subsequent medical records, witness testimony, dashcam footage, and other evidence. The most important step is to get an attorney involved now, before the adjuster follows up with a quick settlement offer or other pressure tactics.
+
+## Why Your Car Needs a Shop Inspection After a Houston Crash, Even If It Drives Fine
+Source: https://nalawtx.com/blog/why-your-car-needs-a-shop-inspection-after-a-houston-crash
+
+A scuffed bumper can hide bent structure, a damaged suspension or safety sensors that no longer work. Here is why a prompt inspection protects you on the road and in your claim.
+By Vu Nguyen, Founder & Managing Partner · Updated December 19, 2026
+A car that looks fine after a crash can still have damage to its frame, suspension or safety systems. Getting it to a mechanic or body shop quickly protects your safety and your claim.
+- Hidden damage is common. Shops often find more once the bumper and panels come off.
+- A written estimate and photos are evidence of how hard the impact was.
+- Texas law lets you choose your own repair shop. The insurer cannot require one.
+- In a serious crash, talk to a lawyer before the car is repaired, sold or scrapped.
+You got hit on the Katy Freeway or in a parking lot off Westheimer. The other driver's insurer has a claim number for you, the car still starts, and the damage looks like a scuffed bumper. It is tempting to keep driving it and deal with the repair later.
+That is usually a mistake, for two reasons. The first is safety. The second is that the condition of your car is evidence, and evidence gets harder to use the longer you wait.
+
+### Damage you can't see from the driver's seat
+Modern bumpers are plastic covers over foam absorbers, metal reinforcement bars and mounting brackets. The cover can pop back into shape while the parts behind it stay bent or cracked. The same is true deeper in the car. A hit that barely marks a fender can shift suspension and steering parts, knock the alignment out, crack a radiator support or damage the structure the car relies on in the next crash.
+Signs that something is wrong include the car pulling to one side, a steering wheel that sits off-center, new vibrations or noises, uneven gaps around doors or the trunk, and warning lights on the dash. But a lack of symptoms does not mean a lack of damage. Much of it only shows up when a technician removes parts and puts the car on a lift.
+
+#### Safety sensors are part of the damage now
+Most late-model cars carry cameras and radar behind the windshield, grille and bumpers. They run automatic emergency braking, blind spot warnings and lane keeping. After a collision these often need to be recalibrated, and that step goes wrong more often than people expect.
+The Insurance Institute for Highway Safety surveyed owners who had these systems repaired. About half said they had problems with the features after the repair was finished. Among drivers whose repairs followed crash damage, the share was close to three-quarters. You can read the IIHS summary of the study. The lesson for a crash victim is simple: ask the shop whether your car has these systems and get the calibration results in writing.
+
+### The inspection is also evidence
+Insurance adjusters often argue that light vehicle damage means a light impact, and that a light impact could not have hurt you. A proper estimate answers that argument with facts. It lists every damaged part, the labor to fix it, and photographs of what the technician found once the car was opened up. A bumper cover that cost $400 to repaint tells one story. A bent reinforcement bar, a shifted frame rail and a $6,000 repair bill tell another.
+Your car may also hold electronic evidence. Most newer passenger vehicles have an event data recorder. Under federal rules in 49 CFR Part 563, it captures information such as vehicle speed in the seconds before and during a crash. In Texas, Transportation Code § 547.615 generally keeps anyone other than the vehicle's owner from pulling that data without the owner's consent or a court order.
+If someone was seriously hurt or fault is disputed, talk to a lawyer before the car is repaired, sold or released to a salvage yard. Once it is fixed or crushed, that evidence is gone.
+
+### Why waiting hurts your property damage claim
+The longer you drive a damaged car, the easier it is for an insurer to say the problem came from something else: a pothole, normal wear, a second incident. A dated inspection close to the crash closes that gap.
+Timing matters in three other ways:
+- Supplements. The insurer's first estimate is often written from photos. When the shop finds more damage, it sends the insurer a supplement. That process cannot start until a shop has the car.
+- Diminished value. A repaired car is usually worth less than one that was never wrecked. Proving that loss takes repair records. Our article on Texas diminished value claims explains how.
+- The deadline. Texas Civil Practice and Remedies Code § 16.003 generally gives you two years to file suit over damage to your property, the same period that applies to most injury claims.
+
+### You choose the shop, not the insurance company
+Insurers often steer people to a "preferred" or "network" shop. You can use one if you like it, but you do not have to. Texas Insurance Code § 1952.301 bars an insurer from requiring that repairs be made by a particular shop. The Texas Department of Insurance has told insurers they may not do this directly or indirectly, and may not make you pick from a list. See TDI's bulletin on repair facilities.
+Pick a shop that will write a detailed estimate, document what it finds, and deal with the insurer on supplements. For a walk-through from the repair side, The Reserve Garage + Collision, a collision and mechanical repair shop near the Galleria, has a step-by-step guide on what to do after a car accident in Houston. It covers estimates, hidden damage and how to check the finished repair before you drive away.
+
+### What to ask the shop for
+Whichever shop you choose, ask for these and keep copies:
+- An itemized written estimate, and every supplement that follows it
+- Photos of the damage before and after parts are removed
+- Diagnostic scan reports from before and after the repair
+- The alignment printout, if the suspension or steering was checked
+- Calibration records for cameras, radar and other safety sensors
+- The final invoice, showing which parts were replaced and what kind of parts were used
+Take your own photos before you drop the car off. Get all four sides, close-ups of the damage, the odometer and anything inside the car that broke or deployed.
+
+### Before you authorize repairs
+Give the insurance company a fair chance to look at the car. If you repair it before the at-fault driver's insurer has inspected it or declined to, you hand them a reason to dispute the bill. Tell the adjuster where the car is and ask in writing when they will inspect it.
+If the car is not safe to drive, do not drive it. Have it towed to the shop you chose and keep the receipt. Storage lots charge by the day, so move it out of a tow yard quickly.
+
+### Don't let the car distract you from your own care
+The same logic applies to your body. Injuries that seem minor on day one can turn out to be serious, and a delay in seeing a doctor gives an insurer the same argument a delay in fixing the car does. Our guide to the first 24 hours after an accident covers the steps, and our article on gaps in medical treatment explains why timing matters so much.
+If you were hurt in a Houston crash and are not sure what to do about the car, the insurer or your own injuries, a free case review takes about 20 minutes and costs you nothing.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+No. Texas Insurance Code § 1952.301 bars an insurer from requiring you to use a particular repair shop, and the Texas Department of Insurance has told insurers they may not do so directly or indirectly, including by limiting you to a list. The insurer can suggest a shop, but the choice is yours.
+Yes. Damage to the frame, suspension, steering, cooling system and safety sensors is often hidden behind panels and bumper covers that look intact. A shop can find it with a teardown, a diagnostic scan and an alignment check. Finding it early also makes it easier to show the damage came from the crash.
+If anyone was seriously hurt, or fault is disputed, talk to a lawyer before the car is repaired, sold or sent to a salvage yard. The vehicle and the data stored in it can be evidence. In a minor crash with no injuries, you can usually go ahead once the damage has been photographed and the insurer has had a chance to inspect it.
+If the other driver caused the crash, their liability insurance should pay the reasonable cost of repairing your car, and inspection and diagnostic charges are usually part of that repair bill. Ask the shop up front what it charges if you decide not to have the work done there.
