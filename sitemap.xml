@@ -1992,5 +1992,23 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://nalawtx.com/blog/houston-bus-accident-suing-metro-vs-a-private-bus-company</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nalawtx.com/es/blog/houston-bus-accident-suing-metro-vs-a-private-bus-company</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nalawtx.com/vi/blog/houston-bus-accident-suing-metro-vs-a-private-bus-company</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
 </urlset>
