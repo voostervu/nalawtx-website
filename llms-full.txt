@@ -1990,6 +1990,121 @@ Texas law does not require adult cyclists to wear helmets, so not wearing one do
 Yes. Your own auto insurance policy's uninsured/underinsured motorist (UM/UIM) coverage may apply even though you were on a bicycle rather than in a car, because under Texas law that coverage generally follows you as a person. There are conditions and policy-specific limits, so it's important to speak with an attorney before contacting any insurance company. Some homeowner's or renter's insurance policies may also provide relevant coverage.
 No. You are not legally required to give a recorded statement to the other driver's insurance company. Adjusters use early recorded statements to look for anything that suggests you were uncertain about your own position or actions, which can be used later to push your fault percentage higher. The post recommends declining politely until you have spoken with an attorney.
 
+## Suing METRO vs. a Private Bus Company After a Houston Bus Accident: The Rules Are Not the Same
+Source: https://nalawtx.com/blog/houston-bus-accident-suing-metro-vs-a-private-bus-company
+
+If a Houston bus injured you, the single most important fact is who owned that bus. A government-operated METRO vehicle triggers a strict 6-month notice deadline and damage caps that don't apply to private companies. Most injured passengers don't find out until it's too late.
+By Vu Nguyen, Founder & Managing Partner · Updated December 21, 2026
+You were riding a METRO bus on the Northwest Transit Center route. The driver ran a red light at the intersection of Westheimer and Gessner, the bus lurched, and you hit the floor. Your shoulder is torn. Your back hurts every day now. Someone at the hospital told you to "just sue the city."
+Here's the problem: METRO isn't the city. And even if it were, you can't just sue. Texas law has an entire separate rulebook for claims against government entities, including the Metropolitan Transit Authority of Harris County. That rulebook has a deadline running in the background from the moment you were hurt, whether you know about it or not.
+Miss that deadline and your claim disappears. Not reduced. Gone.
+This post breaks down how Texas law treats bus accident claims differently depending on who owns the bus, what METRO's specific rules are, how private bus companies compare, and what you need to do right now if you were hurt.
+
+### First: What Kind of Bus Was It?
+Before anything else, you need to identify the operator. This determines every deadline, every cap, and every legal theory available to you.
+In the Houston metro area, you might have been on:
+- A METRO bus or METROBus route. operated by the Metropolitan Transit Authority of Harris County, a governmental entity
+- A METRO-contracted paratransit vehicle. METROLift rides are sometimes contracted to private companies operating under METRO's authority
+- A private charter or tour bus. companies like Lone Star Tours, national charter operators, or event shuttles
+- A private shuttle or employer bus. a company running employees to a worksite, a hotel running airport transfers, a casino shuttle
+- A school district bus. a separate category with its own sovereign immunity rules (covered in our post on Houston school bus accidents )
+The bus number, the logo on the side, your ticket or pass, and any incident report should tell you who you're dealing with. If you're unsure, an attorney can find out quickly. It matters enormously.
+
+### Suing METRO: The Texas Tort Claims Act Changes Everything
+METRO is a governmental entity under Texas law. That means it generally has what's called sovereign immunity. a legal doctrine that historically protected governments from being sued at all. The Texas Tort Claims Act (TTCA), codified at Texas Civil Practice & Remedies Code § 101.001 et seq., carves out limited exceptions where injured people can sue government entities. Bus accidents fall into one of those exceptions.
+But the TTCA gives back with one hand and takes away with the other. It allows the lawsuit, then imposes special rules designed to protect the government.
+
+#### The 6-Month Notice Deadline
+Under Texas Civil Practice & Remedies Code § 101.101, you must give the government entity written formal notice of your claim within six months of the incident. This is not the same as filing a lawsuit. It's a preliminary written notice that tells METRO: a specific incident happened, here's the date and location, here's the nature of your injury, and you intend to pursue a claim.
+Miss that six-month window and METRO can. and almost certainly will. argue your entire claim is barred. Texas courts have largely upheld this. The notice requirement exists so government entities can investigate incidents while evidence is still fresh. The fact that you didn't know about the requirement is not, by itself, a valid excuse.
+The six-month notice deadline runs from the date of the incident. Not from the date you got your diagnosis. Not from the date you hired a lawyer. The clock starts the day you were hurt.
+There is one narrow exception: if you can show METRO had actual notice of the incident within that six-month window, the formal written notice requirement may be satisfied. For example, if a METRO driver filed an internal incident report documenting your injury, a court might find that METRO had actual notice. But relying on that exception is risky. File formal written notice regardless.
+
+#### The Damage Caps
+Even if your claim succeeds, the TTCA caps what you can recover. Under Texas law, claims against a unit of government are capped at $250,000 per person and $500,000 per occurrence for personal injury claims. Property damage is capped separately.
+What does that mean in practice? If you suffered a catastrophic spinal injury worth $3 million against a private defendant, your recovery against METRO is capped at $250,000. That's a significant constraint. It's also one reason identifying additional liable parties matters so much in government bus crashes. More on that below.
+
+#### The Standard Two-Year Lawsuit Deadline Still Applies
+Beyond the six-month notice deadline, you still have the standard two-year statute of limitations under Texas Civil Practice & Remedies Code § 16.003 to actually file your lawsuit. But the six-month notice deadline comes first. Miss the notice, and it doesn't matter that you filed suit within two years. Your claim is likely gone.
+
+#### No Punitive Damages Against METRO
+The TTCA also bars punitive damages (also called exemplary damages) against government entities. So even if a METRO driver's conduct was reckless or grossly negligent, you cannot ask a Harris County jury to punish METRO beyond your actual losses. For private companies, that option exists.
+
+### Suing a Private Bus Company: Harder to Find, But No Caps
+A private charter bus company, shuttle operator, or private transit provider is not a government entity. The TTCA doesn't apply. That changes things significantly, in both directions.
+
+#### No Notice Deadline
+There is no six-month preliminary notice requirement for private companies. The standard two-year statute of limitations for personal injury claims applies. You still shouldn't wait. evidence disappears, witnesses forget, security footage gets overwritten. but you're not operating under the government's compressed notice window.
+
+#### No Damage Caps
+Private bus companies face uncapped liability for negligence. If a court or jury finds the company responsible for your injuries, the damages available to you are limited only by what you can prove: medical bills, lost wages, future care costs, pain and suffering, diminished quality of life. For serious injuries, that can be substantial.
+
+#### Potential for Punitive Damages
+If a private bus company's conduct rises to the level of gross negligence. say, they knowingly kept a driver on the road with a suspended commercial license, or they skipped required safety inspections. Texas law allows for exemplary damages under Texas Civil Practice & Remedies Code § 41.003. Those caps have their own complexity (we covered the 2026 Texas Supreme Court ruling on exemplary damages in a separate post), but the door is open.
+
+#### Multiple Layers of Insurance
+Commercial bus operators are required under federal and Texas law to carry significant liability insurance. Interstate charter buses operating under FMCSA authority must carry a minimum of $5 million in liability coverage. Texas-only intrastate operators have different minimums depending on the number of passengers. These policies are typically larger than what you'd see in a standard car accident, which matters when injuries are severe.
+Private bus companies usually have deep insurance policies. The challenge isn't necessarily the coverage. It's proving the company's negligence, which requires fast action to preserve evidence before it disappears.
+
+### Who Else Might Be Liable?
+Whether the bus was government-owned or private, other parties may share responsibility. In METRO cases especially, finding other liable defendants helps you work around the damage caps.
+
+#### The Bus Driver Individually
+METRO drivers acting within the scope of their employment are generally covered by METRO's governmental immunity. If a driver was doing something outside the scope of their duties, or in a truly egregious situation, individual claims are worth exploring with an attorney.
+Private bus drivers are employees of private companies. Claims against them individually are possible, though practically the company's insurance is usually where recovery comes from.
+
+#### Other Drivers
+Many serious bus accidents involve a collision with another vehicle. If a car ran a red light and hit the bus, that driver is a private defendant with no caps, no notice requirements, and standard tort rules. This is often the most direct path to full compensation, especially in METRO cases where the TTCA caps apply to METRO but not to the third-party driver who caused the crash.
+
+#### Vehicle Manufacturers
+If a bus accident was caused by a mechanical failure. brake failure, tire blowout, steering defect. the bus manufacturer or a component manufacturer could face a products liability claim. These claims run entirely outside the TTCA and are not subject to government immunity.
+
+#### Road Design and Maintenance
+Houston's roads, particularly along heavily traveled corridors like US-59, I-45 at the downtown split, or the feeder roads along Beltway 8, have known design and maintenance issues. If a defective road contributed to the crash, TxDOT or Harris County could be a defendant, again under the TTCA framework.
+
+### What Passengers on the Bus Can Claim
+If you were a passenger. not a driver, not a pedestrian, but a paying rider on the bus. your legal position is actually relatively strong. As a passenger, you typically did nothing to cause the accident. Texas's modified comparative fault rules, which reduce your recovery based on your share of blame, rarely apply to bus passengers.
+What you can claim depends on your injuries and the defendant, but generally includes:
+- Past and future medical expenses
+- Lost wages and lost earning capacity
+- Physical pain and mental anguish
+- Physical impairment and disfigurement
+- Out-of-pocket costs tied to the injury
+Remember that against METRO, these are subject to the $250,000 per-person cap. Against private defendants, there is no cap.
+
+### What to Do If You Were Hurt on a Houston Bus
+The steps you take in the first days matter more in bus accident cases than almost any other type of injury claim. The deadlines are shorter, and the institutional defendants move fast to protect themselves.
+Get medical attention immediately. Your health comes first. Document every treatment, every diagnosis, every referral. If your injuries are serious, Ben Taub Hospital or Memorial Hermann's trauma centers are equipped to handle major trauma. Document that you sought care promptly.
+Get the incident information in writing. METRO is required to document accidents involving injury. Ask for the incident report number. Write down the bus route number, the bus number (posted inside the vehicle), the time, the location, and the driver's name if you can get it.
+Collect witness information. Fellow passengers, bystanders at the stop, drivers of nearby vehicles. Names and phone numbers. This evidence disappears fast.
+Preserve your evidence. Keep your METRO card or ticket stub. Photograph your injuries. If you have a Transit Watch app record or any digital trail of your trip, preserve it.
+Contact an attorney before the six-month window closes. If METRO was involved, the clock is ticking on the notice deadline from day one. An attorney will draft and serve the formal written notice, investigate the crash, and identify all potentially liable parties. For private bus accidents, the urgency is about evidence preservation rather than a government notice deadline, but waiting still costs you.
+Do not give a recorded statement to METRO's claims department or any insurance adjuster without speaking to an attorney first. We covered the recorded statement trap in detail in a separate post. The same tactics apply here, and bus company claims departments are experienced at using early statements against claimants.
+
+### A Quick Comparison: METRO vs. Private Bus Claims
+Here's how the key legal differences stack up side by side:
+- Preliminary notice deadline: METRO. 6 months from incident. Private company. none.
+- Lawsuit filing deadline: Both. 2 years from incident under Texas Civil Practice & Remedies Code § 16.003.
+- Damage caps: METRO. $250,000 per person. Private company. none.
+- Punitive damages: METRO. not available. Private company. available for gross negligence.
+- Insurance minimums: METRO. self-insured governmental entity. Private interstate buses. federal minimum $5 million liability; Texas intrastate minimums vary.
+- Negligence standard: Both. driver and operator must exercise reasonable care; bus companies owe a heightened duty as common carriers.
+
+### The Common Carrier Duty: Why Bus Companies Are Held to a Higher Standard
+Both METRO and private bus companies are common carriers. entities that transport members of the public for compensation. Under Texas law, common carriers owe passengers a heightened duty of care. They are not simply required to act "reasonably." They must exercise the highest degree of care consistent with the practical operation of the vehicle.
+What this means in practice: a bus driver who brakes too hard, accelerates erratically, or fails to secure a passenger in a wheelchair before moving may be held to a stricter standard than a regular driver would be. The bus company itself, whether METRO or a private operator, has obligations to train drivers properly, maintain vehicles in safe condition, and supervise operations.
+When you're building a claim against a private bus company, the common carrier duty is a powerful tool. It raises the floor on what qualifies as negligence.
+
+### What About METROLift and Contracted Paratransit?
+METROLift, Houston's paratransit service for passengers with disabilities, is officially a METRO service. But METRO contracts with private companies to operate some of these routes. This creates a real question: if you were hurt in a METROLift vehicle operated by a private contractor, are you dealing with METRO's governmental immunity rules or the private company's uncapped liability?
+The answer depends on the specifics of the contract and the nature of the contractor's relationship with METRO. In some situations, a contractor operating under METRO's direction may share in governmental immunity. In others, the contractor is a purely private entity. This is exactly the kind of question that requires a lawyer to untangle quickly, before notice deadlines run.
+
+### Act Fast. The Six-Month Clock Doesn't Care Whether You Knew About It.
+The most common reason METRO bus injury claims fail is the six-month notice deadline. Not because the claims were weak. Not because there was no negligence. Because the injured person spent the first several months dealing with their injuries, their medical bills, their insurance company, and nobody told them they had a government notice deadline running in the background.
+By the time they found an attorney, the window had closed.
+If you were hurt on a Houston bus, any bus, the safest thing you can do is contact a Houston bus accident attorney right away. Even if you're not sure who owns the bus. Even if you're not sure you have a case. The consultation is free, and knowing which deadline applies to you costs nothing.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
 ## Houston Hit-and-Run Victims Can Still Get Compensated. Even When the Driver Is Never Found.
 Source: https://nalawtx.com/blog/houston-hit-and-run-victims-how-to-get-compensated
 
