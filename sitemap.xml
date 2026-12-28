@@ -2010,5 +2010,23 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://nalawtx.com/blog/when-the-retailer-or-shipper-not-just-the-truck-driver-is</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nalawtx.com/es/blog/when-the-retailer-or-shipper-not-just-the-truck-driver-is</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nalawtx.com/vi/blog/when-the-retailer-or-shipper-not-just-the-truck-driver-is</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
 </urlset>

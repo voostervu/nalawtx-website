@@ -1995,6 +1995,11 @@ Source: https://nalawtx.com/blog/houston-bus-accident-suing-metro-vs-a-private-b
 
 If a Houston bus injured you, the single most important fact is who owned that bus. A government-operated METRO vehicle triggers a strict 6-month notice deadline and damage caps that don't apply to private companies. Most injured passengers don't find out until it's too late.
 By Vu Nguyen, Founder & Managing Partner · Updated December 21, 2026
+Who owned the bus determines everything. A METRO bus accident triggers a strict 6-month written notice deadline and a $100,000 per-person damage cap under the Texas Tort Claims Act. Private bus companies face no notice deadline and no damage caps, though the standard two-year lawsuit deadline applies to both.
+- METRO bus claims require formal written notice within 6 months of the incident — missing it likely kills your claim entirely.
+- Damages against METRO are capped at $100,000 per person; private bus companies face no such cap.
+- Punitive damages are unavailable against METRO but are possible against private bus companies for gross negligence.
+- Both METRO and private operators are common carriers, held to a heightened duty of care toward passengers.
 You were riding a METRO bus on the Northwest Transit Center route. The driver ran a red light at the intersection of Westheimer and Gessner, the bus lurched, and you hit the floor. Your shoulder is torn. Your back hurts every day now. Someone at the hospital told you to "just sue the city."
 Here's the problem: METRO isn't the city. And even if it were, you can't just sue. Texas law has an entire separate rulebook for claims against government entities, including the Metropolitan Transit Authority of Harris County. That rulebook has a deadline running in the background from the moment you were hurt, whether you know about it or not.
 Miss that deadline and your claim disappears. Not reduced. Gone.
@@ -2021,8 +2026,8 @@ The six-month notice deadline runs from the date of the incident. Not from the d
 There is one narrow exception: if you can show METRO had actual notice of the incident within that six-month window, the formal written notice requirement may be satisfied. For example, if a METRO driver filed an internal incident report documenting your injury, a court might find that METRO had actual notice. But relying on that exception is risky. File formal written notice regardless.
 
 #### The Damage Caps
-Even if your claim succeeds, the TTCA caps what you can recover. Under Texas law, claims against a unit of government are capped at $250,000 per person and $500,000 per occurrence for personal injury claims. Property damage is capped separately.
-What does that mean in practice? If you suffered a catastrophic spinal injury worth $3 million against a private defendant, your recovery against METRO is capped at $250,000. That's a significant constraint. It's also one reason identifying additional liable parties matters so much in government bus crashes. More on that below.
+Even if your claim succeeds, the TTCA caps what you can recover. METRO is a metropolitan transit authority — a unit of local government, not a municipality — so under Texas Civil Practice & Remedies Code § 101.023, claims against it are capped at $100,000 per person and $300,000 per occurrence for personal injury claims. Property damage is capped separately.
+What does that mean in practice? If you suffered a catastrophic spinal injury worth $3 million against a private defendant, your recovery against METRO is capped at $100,000. That's a significant constraint. It's also one reason identifying additional liable parties matters so much in government bus crashes. More on that below.
 
 #### The Standard Two-Year Lawsuit Deadline Still Applies
 Beyond the six-month notice deadline, you still have the standard two-year statute of limitations under Texas Civil Practice & Remedies Code § 16.003 to actually file your lawsuit. But the six-month notice deadline comes first. Miss the notice, and it doesn't matter that you filed suit within two years. Your claim is likely gone.
@@ -2070,7 +2075,7 @@ What you can claim depends on your injuries and the defendant, but generally inc
 - Physical pain and mental anguish
 - Physical impairment and disfigurement
 - Out-of-pocket costs tied to the injury
-Remember that against METRO, these are subject to the $250,000 per-person cap. Against private defendants, there is no cap.
+Remember that against METRO, these are subject to the $100,000 per-person cap. Against private defendants, there is no cap.
 
 ### What to Do If You Were Hurt on a Houston Bus
 The steps you take in the first days matter more in bus accident cases than almost any other type of injury claim. The deadlines are shorter, and the institutional defendants move fast to protect themselves.
@@ -2085,7 +2090,7 @@ Do not give a recorded statement to METRO's claims department or any insurance a
 Here's how the key legal differences stack up side by side:
 - Preliminary notice deadline: METRO. 6 months from incident. Private company. none.
 - Lawsuit filing deadline: Both. 2 years from incident under Texas Civil Practice & Remedies Code § 16.003.
-- Damage caps: METRO. $250,000 per person. Private company. none.
+- Damage caps: METRO. $100,000 per person / $300,000 per occurrence (unit of local government under Texas Civil Practice & Remedies Code § 101.023). Private company. none.
 - Punitive damages: METRO. not available. Private company. available for gross negligence.
 - Insurance minimums: METRO. self-insured governmental entity. Private interstate buses. federal minimum $5 million liability; Texas intrastate minimums vary.
 - Negligence standard: Both. driver and operator must exercise reasonable care; bus companies owe a heightened duty as common carriers.
@@ -2104,6 +2109,12 @@ The most common reason METRO bus injury claims fail is the six-month notice dead
 By the time they found an attorney, the window had closed.
 If you were hurt on a Houston bus, any bus, the safest thing you can do is contact a Houston bus accident attorney right away. Even if you're not sure who owns the bus. Even if you're not sure you have a case. The consultation is free, and knowing which deadline applies to you costs nothing.
 This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
+
+### Common questions
+You must serve formal written notice on METRO within 6 months of the incident under Texas Civil Practice & Remedies Code § 101.101. After that, you still have the standard two-year deadline under Texas Civil Practice & Remedies Code § 16.003 to file the actual lawsuit. Missing the 6-month notice deadline will likely bar your entire claim, even if you file suit within two years.
+Yes. METRO is a metropolitan transit authority — a unit of local government under Texas law — so personal injury claims against it are capped at $100,000 per person and $300,000 per occurrence under Texas Civil Practice & Remedies Code § 101.023. This applies no matter how serious your injuries are. Private bus companies are not subject to these caps.
+There is no preliminary government notice requirement for private bus companies. The standard two-year statute of limitations for personal injury claims under Texas Civil Practice & Remedies Code § 16.003 applies. You should still act quickly, because evidence like security footage and witness recollections can disappear fast.
+METROLift is officially a METRO service, but some routes are operated by private contractors. Whether governmental immunity rules or uncapped private liability applies depends on the specifics of the contractor's relationship with METRO. Because the 6-month notice deadline may still apply, you should consult an attorney as soon as possible to avoid missing any deadlines.
 
 ## Houston Hit-and-Run Victims Can Still Get Compensated. Even When the Driver Is Never Found.
 Source: https://nalawtx.com/blog/houston-hit-and-run-victims-how-to-get-compensated
@@ -5690,6 +5701,97 @@ No. There is no statute, regulation, or insurance rule that requires you to give
 You can say: 'Thank you for calling. I'm not going to give a recorded statement at this time. If you need information from me, please put your request in writing and I'll respond through my attorney.' You do not need to argue or explain further. If the adjuster pushes back, repeat your line and end the call.
 Insurance companies contact injured people within the first 72 hours because that window is when you are most likely to be medicated, disoriented, or unaware of the full extent of your injuries. Symptoms from concussions and soft-tissue damage often do not appear for one to three days. The goal is to lock you into a statement before you understand how serious your injuries are.
 Giving an early recorded statement does not ruin your case. An attorney can work around an unhelpful statement using subsequent medical records, witness testimony, dashcam footage, and other evidence. The most important step is to get an attorney involved now, before the adjuster follows up with a quick settlement offer or other pressure tactics.
+
+## When the Company That Hired the Truck Driver, Not Just the Carrier, Is Liable for Your Houston Crash
+Source: https://nalawtx.com/blog/when-the-retailer-or-shipper-not-just-the-truck-driver-is
+
+A retailer or shipper who contracts out deliveries can still be on the hook when that truck causes a crash. Here's how Texas law reaches past the carrier to the company whose logo is on the freight.
+By Vu Nguyen, Founder & Managing Partner · Updated December 28, 2026
+Most people assume a truck accident lawsuit is simple: the driver hit you, so you sue the driver and the trucking company. That assumption misses a lot of potential defendants, and a lot of insurance coverage.
+In January 2026, a wrongful death lawsuit was filed in Texas naming H-E-B, one of the state's largest grocery retailers, along with two contracted carriers, Parkway Transit and Scrappy Trucking, after a fatal crash on US-87. The lawsuit is a clear illustration of a legal theory that gets overlooked in most trucking accident cases: the shipper or retailer who hired the carrier can face direct liability, even when it never touched the truck.
+If you were hurt by a commercial truck on I-10, I-45, the Beltway, or any Texas highway, the carrier's insurance may not be the only pool of coverage available to you. Understanding who else can be held responsible changes the entire picture of your claim.
+
+### The Supply Chain Behind Every Delivery Truck
+Big retailers and large shippers rarely own their entire fleet. Instead, they contract with independent trucking companies, carriers, to move their goods. Sometimes there's a freight broker in the middle arranging the match between shipper and carrier. The driver may be an employee of the carrier, or an owner-operator running under the carrier's authority.
+So on a typical Houston-area delivery run, you might have four separate companies involved: the retailer whose product is on the truck, a freight broker who booked the load, the motor carrier that holds the FMCSA operating authority, and the individual driver behind the wheel.
+When a crash happens, each of those parties has its own legal exposure. Most accident victims, and even some attorneys, stop at the carrier and driver. That's where the deeper analysis begins. Not ends.
+
+### Why "Independent Contractor" Isn't a Shield for Shippers
+The first argument you'll hear from any retailer or shipper named in a trucking case is this: "We didn't employ that driver. We hired an independent carrier. Their negligence, not ours."
+Texas courts don't always accept that defense. There are several legal theories that can hold a shipper or retailer responsible regardless of whether the driver was an employee or an independent contractor.
+
+#### Negligent Selection and Hiring
+Under Texas law, a company that hires an independent contractor to perform inherently dangerous work, and commercial trucking qualifies, has a duty to use reasonable care in selecting that contractor. If the shipper or retailer hired a carrier with a known history of safety violations, suspended operating authority, or failed inspections, they may have been negligent before the truck ever left the dock.
+The Federal Motor Carrier Safety Administration (FMCSA) publishes safety ratings and inspection data for every registered carrier through its Safety and Fitness Electronic Records (SAFER) system. It's publicly accessible. A shipper who ignored red flags in that database, or simply never checked, has a harder time claiming it did nothing wrong.
+Hiring a carrier with a poor FMCSA safety record isn't just a business mistake. Under Texas negligent-hiring law, it can be the negligence that makes the shipper directly liable for what happens on the road.
+
+#### Negligent Entrustment
+Negligent entrustment, in plain terms, means letting someone use something dangerous when you know or should know they're unfit to use it safely. Texas courts have extended that principle to commercial relationships. When a shipper or retailer hands its freight to a carrier it had reason to doubt, it can share liability for the resulting harm.
+This theory is closely related to negligent hiring but focuses specifically on the act of handing over the load, not just the decision to form the relationship in the first place.
+
+#### Retained Control
+The independent-contractor defense falls apart when the hiring company kept meaningful control over how the work was done. Control can look like requiring specific delivery windows that pressure drivers to speed or skip rest breaks, dictating routing, mandating the driver use certain equipment, or supervising loading in ways that created an unsafe condition.
+When a retailer's distribution center loads the trailer, deciding how freight is stacked, how weight is distributed, whether tie-downs are used, and the load shifts on I-610 and causes a rollover, the retailer's involvement in that loading process is direct evidence of retained control.
+
+#### The Carmack Amendment Exception and Direct Liability
+Federal freight law, specifically the Carmack Amendment, can complicate shipper liability in some contexts. But Carmack governs cargo damage between shippers and carriers. It does not preempt state personal injury tort claims brought by third parties injured in a crash. If you were hurt in the crash, Texas negligence law, not federal freight law, governs your claim against the shipper.
+
+### Loading and Cargo Securement: When the Shipper Creates the Danger
+Some of the most direct shipper liability cases don't involve negligent hiring at all. They involve what happens before the truck leaves the warehouse.
+Federal Motor Carrier Safety Regulations, the FMCSR rules that govern commercial trucking, impose specific requirements on how cargo must be secured. But those federal rules bind the carrier. The shipper's obligations under state tort law are separate: if you loaded the cargo unsafely and that unsafe load caused the crash, Texas negligence law reaches you directly.
+Overloaded trailers, improperly balanced axle weights, unsecured flatbed loads, and failed blocking and bracing are all loading-side problems. When the evidence shows the shipper's dock workers created those conditions, the shipper stands in front of its own liability. It doesn't get to point at the driver.
+On Houston highways, overweight trucks are a documented problem. TxDOT weighs commercial vehicles at fixed and portable weigh stations throughout Harris County and surrounding areas. A post-crash weight ticket showing a vehicle was operating at illegal gross weight is powerful evidence, and it points backward to whoever was responsible for loading.
+
+### What the H-E-B / US-87 Lawsuit Tells Us
+The January 2026 wrongful death case filed in Texas naming H-E-B, Parkway Transit, and Scrappy Trucking is not an isolated legal novelty. It reflects a pattern that has been developing in Texas trucking litigation for years.
+When a large retailer with significant logistics operations contracts with smaller carriers, carriers that may have thinner insurance, more variable driver oversight, and less solid safety programs than a large company's internal fleet, the retailer benefits from the cost savings. The families of crash victims end up absorbing the risk difference.
+Courts and juries have increasingly recognized this dynamic. The legal system's answer is negligent hiring and negligent entrustment claims that force the shipper or retailer to answer for who it chose to put on the road carrying its freight.
+None of this means every crash involving a contracted carrier results in retailer liability. The facts matter enormously. But it means that any serious investigation of a commercial truck crash in Texas has to include a full look at the contractual chain above the driver.
+
+### Freight Brokers: The Middle Party Nobody Thinks to Sue
+When a freight broker arranged the load, its liability is a live question under both federal and Texas law. For years, brokers argued that FMCSA regulations exempted them from personal injury liability because they're arranging transportation, not performing it. The U.S. Supreme Court's 2023 decision in Ye v. GlobalTranz Enterprises clarified that federal law does not categorically preempt state negligence claims against freight brokers.
+That means a freight broker who matched a shipper with a carrier it knew, or should have known, had serious safety problems can face its own negligence claim under Texas law. Brokers typically carry errors-and-omissions insurance, and larger brokers carry significantly more coverage than smaller carriers.
+If a broker was involved in arranging the load that caused your crash, that entity belongs in your attorney's investigation from day one.
+
+### How to Build a Shipper or Retailer Liability Case in Texas
+These cases don't build themselves. The evidence that proves a shipper or retailer was negligent is often held by that shipper or retailer, in emails, contracts, carrier vetting records, and loading documentation. Getting it requires acting fast.
+
+#### Preserve the Evidence Before It Disappears
+Commercial trucking litigation in Texas requires aggressive early preservation. Driver logbooks and electronic logging device (ELD) data must be requested within weeks. Carriers are typically required to maintain them for only six months under federal regulations. But shipper-side evidence has its own destruction risks: loading records, carrier vetting files, dispatch communications, and delivery contracts can all be overwritten or purged through ordinary business records retention cycles.
+A formal litigation hold letter sent to every potentially liable party, the driver, the carrier, the shipper, and the broker, stops that clock. That letter needs to go out before evidence walks out the door.
+
+#### Obtain the Carrier's FMCSA Safety Record
+Pull the carrier's SAFER profile, CSA scores, out-of-service rates, and inspection history. This is public information. If the carrier had a pattern of driver or vehicle violations, the question becomes: did the shipper check? When did they last vet this carrier? What was their process?
+Contracts between shippers and carriers sometimes contain indemnity clauses and insurance requirements. Those documents reveal what standards the shipper expected, and whether it actually verified compliance.
+
+#### Reconstruct the Loading
+If cargo securement or loading is at issue, the investigation needs a commercial trucking expert who can reconstruct how the trailer was loaded and whether it complied with federal and industry standards. Photographs from the crash scene, weight tickets, and bill of lading documentation are starting points. Witness accounts from dock workers can fill in what the records don't show.
+
+#### Name All Defendants Early
+Under Texas Civil Practice & Remedies Code § 33.004, a defendant can designate responsible third parties, including the shipper and broker, to apportion fault. If you don't name them as defendants first, the defense will try to shift blame onto parties who aren't in the lawsuit and can't be made to pay. Getting all parties into the case from the start is the right move.
+
+### Insurance Coverage: Why It Matters Who You Name
+A small independent carrier may carry the FMCSA minimum insurance, $750,000 for most general freight operations. That sounds like a lot until you price a catastrophic injury or a wrongful death claim involving lost lifetime income and long-term care needs.
+Large retailers and shippers carry commercial general liability policies that often run into the tens of millions of dollars. Freight brokers carry their own coverage. When you identify and name all responsible parties, you access all available coverage, not just the carrier's minimum.
+This isn't about being aggressive for its own sake. It's about making sure the person who was hurt, or the family that lost someone, is actually made whole, to the extent the law allows.
+
+### What to Do If a Delivery Truck Hit You in Houston
+The steps in the immediate aftermath of any truck crash are the same as any serious accident. Get medical attention. Document the scene if you're able. Don't give a recorded statement to any insurance adjuster, including the carrier's insurer, before you've spoken with an attorney. Insurance adjusters move fast after commercial crashes, and anything you say will be used to minimize your claim.
+Beyond those basics, a commercial truck crash involving a retailer or shipper requires specific early moves:
+- Write down or photograph everything you can identify about the truck: company names, DOT numbers, any branding on the trailer. Those identifiers are how investigators trace the carrier and the shipper quickly.
+- Request a copy of the police report as soon as it's available. Harris County crash reports are filed with TxDOT and can be obtained through the Texas Department of Transportation's online crash records system.
+- Contact an attorney who handles commercial trucking cases before the evidence clock starts running. The six-month window on ELD data is real, and it starts the day of the crash.
+
+### Texas's Proportionate Liability Rules Apply Here Too
+Texas uses a modified comparative fault system. If you are found to share some percentage of fault for the crash, your recovery is reduced by that percentage. If your share of fault exceeds 50%, you recover nothing. This is called the 51% bar rule under Texas Civil Practice & Remedies Code § 33.001.
+When multiple defendants are involved, the driver, the carrier, the shipper, the broker, fault gets allocated among all of them. Under Texas law, each defendant is generally responsible for its own proportionate share of damages. There are exceptions for certain joint tortfeasors, but the basic framework means that the more parties you identify, the more accurately fault can be assigned. And the less likely any single defendant can minimize its exposure by pointing at someone who isn't in the room.
+In a multi-defendant trucking case, naming every responsible party isn't just good strategy. It's how the Texas proportionate liability system is supposed to work, with everyone who caused the harm at the table.
+
+### The Bottom Line
+A truck with an H-E-B logo on the trailer, or an Amazon delivery van, or a Sysco food service truck on the Southwest Freeway, represents a supply chain, not just a vehicle. When that truck causes a crash, the full chain of responsibility runs upward from the driver through the carrier, the broker, and sometimes all the way to the retailer or shipper whose freight it was carrying.
+Texas law has the tools to hold every link in that chain accountable. Using those tools requires knowing they exist, acting quickly enough to preserve evidence, and working with attorneys who understand commercial trucking litigation, not just basic car accident claims.
+If a commercial truck hit you or a family member anywhere in the Houston area, on IH-10 near Katy, on US-59 through Sugar Land, on IH-45 in Galveston County, or anywhere else in Texas, the question of who is liable may have a longer answer than you expect.
+This article provides general information about Texas law, not legal advice for your specific situation. Every case is different. If you've been injured in Houston or anywhere in Texas, talk with a licensed attorney about the facts of yours. Free case review here, or call (713) 842-9442.
 
 ## Why Your Car Needs a Shop Inspection After a Houston Crash, Even If It Drives Fine
 Source: https://nalawtx.com/blog/why-your-car-needs-a-shop-inspection-after-a-houston-crash
